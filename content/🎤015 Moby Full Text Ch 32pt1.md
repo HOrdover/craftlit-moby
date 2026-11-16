@@ -2,13 +2,12 @@
 tags: [moby-dick, full-text, shownotes]
 ---
 
-
-| [[🎤014 Moby Full Text Chs29-30\|PREVIOUS chapter]] |     |     | [[016 Moby Full Text Chs33\|NEXT chapter]] |
-| --------------------------------------------------- | --- | --- | ------------------------------------------ |
+| [[🎤014 Moby Full Text Ch31\|PREVIOUS]] |  |  | [[🎤016 Moby Full Text Ch32pt2\|NEXT]] |
+| --- | --- | --- | --- |
 
 ## Contents
 [[#CHAPTER 32. Cetology. (sec. 1)]]
-[[#Footnotes]]
+[[#FOOTNOTES]]
 
 # 5:29:43
 ![[IMG_2819.webp]]
@@ -48,19 +47,19 @@ Be it known that, waiving all argument, I take the good old fashioned ground tha
 Next: how shall we define the whale, by his obvious externals, so as conspicuously to label him for all time to come? To be short, then, a whale is _a spouting fish with a horizontal tail_. There you have him. However contracted, that definition is the result of expanded meditation. A walrus spouts much like a whale, but the walrus is not a fish, because he is amphibious. But the last term of the definition is still more cogent, as coupled with the first. Almost any one must have noticed that all the fish familiar to landsmen have not a flat, but a vertical, or up-and-down tail. Whereas, among spouting fish the tail, though it may be similarly shaped, invariably assumes a horizontal position.
 
 By the above definition of what a whale is, I do by no means exclude from the leviathanic brotherhood any sea creature hitherto identified with the whale by the best informed Nantucketers; nor, on the other hand, link with it any fish hitherto authoritatively regarded as alien.[^26] Hence, all the smaller, spouting, and horizontal tailed fish must be included in this ground-plan of Cetology. Now, then, come the grand divisions of the entire whale host.[^27]
-  
+
 [[#Contents]]
 
-| [[🎤014 Moby Full Text Chs29-30]] |     |     | [[016 Moby Full Text Chs33\|NEXT chapter]] |
-| --------------------------------- | --- | --- | ------------------------------------------ |
+| [[🎤014 Moby Full Text Ch31\|PREVIOUS]] |  |  | [[🎤016 Moby Full Text Ch32pt2\|NEXT]] |
+| --- | --- | --- | --- |
 
-  
 ==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
 
-→ [Return to Moby-Dick Index](🧠-Index_of_MOBY)
+→ [[MOBY/index|Return to Moby-Dick Index]]
 
 ---
-## Footnotes
+
+## FOOTNOTES
 
 [^1]: weedy = thin
 [^2]: genera = how organisms with characteristics in common can be grouped.

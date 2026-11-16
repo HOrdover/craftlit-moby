@@ -2,13 +2,12 @@
 tags: [moby-dick, full-text, shownotes, Queen-Mab, dreams, Stubb, foreshadowing]
 ---
 
-
-| [[🎤013 Moby Full Text Chs29-30\|PREVIOUS chapter]] |     |     | [[🎤015 Moby Full Text Ch 32pt1\|NEXT chapter]] |
-| --------------------------------------------------- | --- | --- | --------------------------------------------- |
+| [[🎤013 Moby Full Text Chs29-30\|PREVIOUS]] |  |  | [[🎤015 Moby Full Text Ch 32pt1\|NEXT]] |
+| --- | --- | --- | --- |
 
 ## Contents
 [[#CHAPTER 31. Queen Mab.]]
-[[#Footnotes]]
+[[#FOOTNOTES]]
 
 ## CHAPTER 31. [Queen Mab.](https://chopbard.libsyn.com/05-its-the-mercutio-show)[^1]
 
@@ -28,20 +27,19 @@ Says I, on second thoughts, ‘I guess I won’t kick you, old fellow.’ ‘Wis
 If ye see a white one, split your lungs for him!”
 
 “What do you think of that now, Flask? ain’t there a small drop of something queer about that, eh? A white whale—did ye mark that, man? Look ye—there’s something special in the wind. Stand by for it, Flask. Ahab has that that’s bloody on his mind.[^14] But, mum; he comes this way.”
-  
+
 [[#Contents]]
 
-| [[🎤013 Moby Full Text Chs29-30\|PREVIOUS chapter]] |     |     | [[🎤015 Moby Full Text Ch 32pt1\|NEXT chapter]] |
-| --------------------------------------------------- | --- | --- | --------------------------------------------- |
+| [[🎤013 Moby Full Text Chs29-30\|PREVIOUS]] |  |  | [[🎤015 Moby Full Text Ch 32pt1\|NEXT]] |
+| --- | --- | --- | --- |
 
-  
 ==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
 
-→ [Return to Moby-Dick Index](🧠-Index_of_MOBY)
+→ [[MOBY/index|Return to Moby-Dick Index]]
 
+---
 
-
-## Footnotes
+## FOOTNOTES
 
 [^1]: Queen Mab - recall I.iv.54 Romeo & Juliet, Mercutio’s speech about Romeo’s dreaming as having been visited by Queen Mab, the fairies midwife. So, here, we know right away that Stubb is going to talk about a dream.
 [^2]: There is a reason Melville uses the word “accosted” - check out how long Stubb goes before you hear from Flask. 

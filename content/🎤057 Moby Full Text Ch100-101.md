@@ -11,8 +11,8 @@ date created: 2026, Aug, Sunday, 12:00:00 pm
 date modified: 2026, Aug, Sunday, 12:00:00 pm
 ---
 
-| [[🎤056 Moby Full Text Ch99\|PREVIOUS]] |     |     | NEXT |
-| ---------------------------------------- | --- | --- | ---- |
+| [[🎤056 Moby Full Text Ch99\|PREVIOUS]] |  |  | [[🎤058 Moby Full Text Ch102-103\|NEXT]] |
+| --- | --- | --- | --- |
 
 ## Contents
 
@@ -145,24 +145,26 @@ The quantity of beer, too, is very large, 10,800 barrels. Now, as those polar fi
 
 But no more; enough has been said to show that the old Dutch whalers of two or three centuries ago were high livers; and that the English whalers have not neglected so excellent an example. For, say they, when cruising in an empty ship, if you can get nothing better out of the world, get a good dinner out of it, at least. And this empties the decanter.
 
+[[#Contents]]
+
+| [[🎤056 Moby Full Text Ch99\|PREVIOUS]] |  |  | [[🎤058 Moby Full Text Ch102-103\|NEXT]] |
+| --- | --- | --- | --- |
+
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+
+→ [[MOBY/index|Return to Moby-Dick Index]]
+
 ---
 
-# FOOTNOTES
+## FOOTNOTES
 
 ## Chapter 100
 
 [^1]: **Huzzar's surcoat:** A hussar was a light cavalry soldier, originally from Hungary, famous for their ornate, braided uniforms — including the *dolman*, a jacket worn slung off one shoulder and flowing behind, fastened by cords across the chest. Captain Boomer's empty sleeve streaming behind him like a hussar's dolman is both a precise visual image and a quietly gallant one: he wears his loss with military dash rather than shame.
-
 [^2]: **A white arm of sperm whale bone, terminating in a wooden head like a mallet:** The ivory prosthetic arm with its club-hammer head is Boomer's own invention and, characteristically, a practical one — he had it built to knock things (and people) with if needed. It is the physical emblem of his personality: pragmatic, cheerful, and slightly dangerous. The visual of the two captains crossing their ivory limb and leg "like two sword-fish blades" is one of the most striking images in the novel — a greeting that is simultaneously a salute, a duel, and a black joke.
-
 [^3]: **Dr. Bunger:** Bunger's name is almost certainly a pun — a "bunger" in 19th-century slang was a bung-stopper, something used to plug a barrel. Given that his primary accomplishment in this chapter is pouring rum toddies into his patient while claiming to be treating him severely, the name fits perfectly. He is also described as "late of the reverend clergy" — a defrocked or lapsed clergyman turned ship's surgeon, which was not an unusual career path and adds another layer to the comedy of his pompous medical pronouncements. His theory that Moby Dick's attacks are mere "awkwardness" rather than malice is the rational, naturalistic counterpoint to Ahab's cosmic interpretation — and it's not entirely wrong.
-
 [^4]: **Samuel Enderby and Sons:** [Samuel Enderby & Sons](https://en.wikipedia.org/wiki/Samuel_Enderby_%26_Sons) was a real and historically significant London whaling firm, founded around 1775 by Samuel Enderby (1717–1797). Everything Melville says about their history is essentially accurate: their ship the *Amelia* was indeed the first vessel to hunt sperm whales in the Pacific, rounding Cape Horn in 1788 (Melville says 1778 — a small error). The firm sponsored genuine voyages of exploration, combining commercial whaling with geographic discovery. Samuel Enderby himself was the grandfather of Major-General Charles George Gordon — "Gordon of Khartoum" — a connection Melville could not have known. The actual ship *Samuel Enderby* was a real vessel: MEL notes it was among the Enderby company ships that carried colonists to the Auckland Islands in 1849, just two years before *Moby-Dick* was published.
-
 [^5]: **The Amelia and the opening of the Pacific whaling grounds:** This is accurate history. Before the Enderby firm's Pacific venture, all commercial whaling by Europeans had been confined to the Atlantic and Arctic. The discovery that sperm whales could be hunted in the Pacific opened up the entire oceanic hunting ground that makes *Moby-Dick* possible as a story. Without Enderby's Amelia, there is no Nantucket sperm whale fleet, no Pequod, no voyage. Ishmael's praise of the Enderbies is entirely sincere.
-
 [^6]: **Flip:** A traditional British and American tavern drink — a mixture of beer, rum or brandy, and sugar, heated with a red-hot iron poker thrust into the mug until it foams. The poker caramelized the sugar and took the chill off, producing a warming, slightly scorched sweetness. It was enormously popular in 18th and early 19th century maritime culture. Ishmael's description of drinking flip at ten gallons an hour while the squall hit and the crew had to be swung aloft in bowlines is one of the funniest passages in the book.
-
 [^7]: **Anti-scorbutic:** Something that prevents or cures scurvy — the vitamin C deficiency disease that plagued long-distance sailors for centuries, caused by lack of fresh fruit and vegetables on extended voyages. Hard biscuit was not effective against scurvy but was jokingly classified as "anti-scorbutic" because it was, at least, food. Fresh bread would have been a genuine rarity after weeks at sea, and Ishmael's recommendation to eat it in a dark corner — so you can't see its condition — is a wry comment on the state of ship's bread after months in a locker.
-
 [^8]: **"Dan Coopman" / Dr. Snodhead / the College of Santa Claus and St. Pott's:** All invented — pure Melvillian deadpan. There is no such Dutch volume, no such translator, no such college. Dr. Snodhead and the College of Santa Claus and St. Pott's are comic inventions designed to give mock-scholarly authority to what is actually a comic inventory of Dutch gluttony. The joke works because Melville surrounds it with real historical detail: the Spitzbergen fishery, the Greenland whale grounds, the Esquimaux and train oil are all accurate. The absurdity is sandwiched between facts so that it reads like a footnote gone briefly insane.

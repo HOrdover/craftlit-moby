@@ -14,8 +14,8 @@ date modified: 2026, May, Monday, 11:27:30 am
 title: Footnotes
 ---
 
-| [[🎤044 Moby Full Text Ch79-80\|PREVIOUS]] |     |     | [[🎤046 Moby Full Text Ch82-83]] |
-| ------------------------------------------ | --- | --- | ----------------------------- |
+| [[🎤044 Moby Full Text Ch79-80\|PREVIOUS]] |  |  | [[🎤046 Moby Full Text Ch82-83\|NEXT]] |
+| --- | --- | --- | --- |
 
 ## Contents
 
@@ -123,9 +123,18 @@ Oh! many are the Fin-Backs, and many are the Dericks, my friend.
 ---
 *Is this the creature: "Is this the Leviathan of the Bible?" In the book of Job, God tests Job’s faith by allowing Satan to inflict upon him a series of misfortunes. Job withstands the afflictions (although not without some periods of doubt), and in the book’s penultimate Chapter 41, God challenges the presumption that prideful humans can ever capture the uncapturable (and crocodilian) creature, called “leviathan.” In describing the seemingly impossible capture of a harpooned whale that has plunged deep into the sea to escape its human predators, Ishmael quotes directly, at the end of this sentence, from five verses of Job 41. The full text of those verses from the King James Version is as follows, with Ishmael's excisions noted here in brackets:7 Canst thou fill his skin with barbed irons? or his head with fish spears? [. . .] / 26 The sword of him that layeth at him cannot hold: the spear, the dart, nor the habergeon. / 27 He esteemeth iron as straw, [and brass as rotten wood.] / 28 The arrow cannot make him flee: [sling-stones are turned with him into stubble.] / 29 Darts are counted as stubble: he laugheth at the shaking of a spear.**
 
+[[#Contents]]
+
+| [[🎤044 Moby Full Text Ch79-80\|PREVIOUS]] |  |  | [[🎤046 Moby Full Text Ch82-83\|NEXT]] |
+| --- | --- | --- | --- |
+
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+
+→ [[MOBY/index|Return to Moby-Dick Index]]
+
 ---
 
-# Footnotes
+## FOOTNOTES
 
 [^1]: Jungfrau: this means "virgin" or "maiden" in German
 [^2]: Jungfrau, Derick De Deer, master, of Bremen: The Jungfrau (Virgin) is a ship from the German port of Bremen, skippered by a Dutch captain, whose name “De Deer” may be a play on “die deerne,” meaning wench, hussy, or woman of loose morals; the implication is that, given the ship’s name, its master Derick is a womanizer; [Bremen:](http://en.wikipedia.org/wiki/Bremen) a port city in northwestern Germany.

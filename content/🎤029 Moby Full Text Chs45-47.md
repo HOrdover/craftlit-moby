@@ -2,8 +2,8 @@
 tags: [moby-dick, full-text, shownotes, Specksynder]
 ---
 
-| [[🎤028 Moby Full Text Ch44\|PREVIOUS chapter]] |     |     | [[🎤030 Moby Full Text Chs48-49\|NEXT chapter]] |
-| ----------------------------------------------- | --- | --- | --------------------------------------------- |
+| [[🎤028 Moby Full Text Ch44\|PREVIOUS]] |  |  | [[🎤030 Moby Full Text Chs48-49\|NEXT]] |
+| --- | --- | --- | --- |
 
 ## Contents
 *(emphasis added by Heather)*
@@ -134,17 +134,18 @@ But at this critical instant a sudden exclamation was heard that took every eye 
 
 Back to [[#Contents]]
 
- ==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+[[#Contents]]
 
+| [[🎤028 Moby Full Text Ch44\|PREVIOUS]] |  |  | [[🎤030 Moby Full Text Chs48-49\|NEXT]] |
+| --- | --- | --- | --- |
 
-| [[🎤028 Moby Full Text Ch44\|PREVIOUS chapter]] |     |     | [[🎤030 Moby Full Text Chs48-49\|NEXT chapter]] |
-| ----------------------------------------------- | --- | --- | --------------------------------------------- |
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
 
-→ [[MOBY/index|Return to Moby-Dick Index]]|
+→ [[MOBY/index|Return to Moby-Dick Index]]
 
 ---
 
-# Footnotes
+## FOOTNOTES
 
 [^1]: Rinaldo Rinaldini: the bandit-hero of a series of German novels very popular around 1800. Rinaldini was a sort of Corsican Robin Hood
 [^2]: [Cambyses:](http://en.wikipedia.org/wiki/Cambyses_II) one of the kings of ancient Persia

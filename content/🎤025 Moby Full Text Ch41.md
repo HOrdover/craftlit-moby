@@ -2,9 +2,8 @@
 tags: [moby-dick, full-text, shownotes, Specksynder]
 ---
 
-
-| [[🎤024 Moby Full Text Ch40]] |     |     | [[Clippings/Zcript-Testing-1/026 Moby Interlude-a Retrospective\|NEXT chapter]] |
-| ------------------------------ | --- | --- | ------------------------------------------ |
+| [[🎤024 Moby Full Text Ch40\|PREVIOUS]] |  |  | [[🎤026 Moby Interlude-a Retrospective\|NEXT]] |
+| --- | --- | --- | --- |
 
 ## Contents
 
@@ -62,8 +61,18 @@ The report of his undeniable delirium at sea was likewise popularly ascribed to 
 
 Here, then, was this grey-headed, ungodly old man, chasing with curses a Job’s whale[^37] round the world, at the head of a crew, too, chiefly made up of mongrel renegades, and castaways, and cannibals—morally enfeebled also, by the incompetence of mere unaided virtue or right-mindedness in Starbuck, the invulnerable jollity of indifference and recklessness in Stubb, and the pervading mediocrity in Flask. Such a crew, so officered, seemed specially picked and packed by some infernal fatality to help him to his monomaniac revenge. How it was that they so aboundingly responded to the old man’s ire—by what evil magic their souls were possessed, that at times his hate seemed almost theirs; the White Whale as much their insufferable foe as his; how all this came to be—what the White Whale was to them, or how to their unconscious understandings, also, in some dim, unsuspected way, he might have seemed the gliding great demon of the seas of life,—all this to explain, would be to dive deeper than Ishmael can go. The subterranean miner that works in us all, how can one tell whither leads his shaft by the ever shifting, muffled sound of his pick? Who does not feel the irresistible arm drag? What skiff in tow of a seventy-four[^38] can stand still? ***For one, I gave myself up to the abandonment of the time and the place; but while yet all a-rush to encounter the whale, could see naught in that brute but the deadliest ill.***
 
+[[#Contents]]
+
+| [[🎤024 Moby Full Text Ch40\|PREVIOUS]] |  |  | [[🎤026 Moby Interlude-a Retrospective\|NEXT]] |
+| --- | --- | --- | --- |
+
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+
+→ [[MOBY/index|Return to Moby-Dick Index]]
+
 ---
-# Footnotes
+
+## FOOTNOTES
 
 [^1]: Clinch: secure a nail by driving it until the point sticks out and then bending the point down with a hammer
 [^2]: haunted: Ishmael’s word and references to the Northwest Passage are adapted in this chapter from John Ramsay McCulloch’s “Commercial Dictionary” and [[🎤000-MOBY START|“From ‘Something’ unpublished,” in “Extracts.]]

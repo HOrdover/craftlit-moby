@@ -10,16 +10,19 @@ tags:
   - moby-dick
   - shownotes
 date created: 2026, Oct, Monday, 8:41:55 pm
-date modified: 2026, Oct, Tuesday, 12:32:35 am
+date modified: 2026, Oct, Tuesday, 1:36:32 am
 ---
 
-[[🎤060 Moby Full Text Ch106-108|PREVIOUS]] | [[🎤062 Moby Full Text Ch111-112|NEXT]]
+| [[🎤060 Moby Full Text Chs106-108\|PREVIOUS]] |  |  | [[🎤062 Moby Full Text Chs111-113\|NEXT]] |
+| --- | --- | --- | --- |
 
 **[The Map of the Pequod's Journey**](http://www.powermobydick.com/images/Path_of_Pequod_full.jpg) - see Chapters 23, 29, 51, 52, 58, 87, 109, 111, 114, 118, 126
+
 ## Contents
 
 - [[#CHAPTER 109. Ahab and Starbuck in the Cabin.]]
 - [[#CHAPTER 110. Queequeg in His Coffin.]]
+- [[#FOOTNOTES]]
 
 ---
 
@@ -107,6 +110,14 @@ Now, there is this noteworthy difference between savage and civilized; that whil
 
 With a wild whimsiness, he now used his coffin for a sea-chest; and emptying into it his canvas bag of clothes, set them in order there. Many spare hours he spent, in carving the lid with all manner of grotesque figures and drawings; and it seemed that hereby he was striving, in his rude way, to copy parts of the twisted tattooing on his body.[^7] And this tattooing had been the work of a departed prophet and seer of his island, who, by those hieroglyphic marks, had written out on his body a complete theory of the heavens and the earth, and a mystical treatise on the art of attaining truth; so that Queequeg in his own proper person was a riddle to unfold; a wondrous work in one volume; but whose mysteries not even himself could read, though his own live heart beat against them; and these mysteries were therefore destined in the end to moulder away with the living parchment whereon they were inscribed, and so be unsolved to the last. And this thought it must have been which suggested to Ahab that wild exclamation of his, when one morning turning away from surveying poor Queequeg--"Oh, devilish tantalization of the gods!"
 
+[[#Contents]]
+
+| [[🎤060 Moby Full Text Chs106-108\|PREVIOUS]] |  |  | [[🎤062 Moby Full Text Chs111-113\|NEXT]] |
+| --- | --- | --- | --- |
+
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+
+→ [[MOBY/index|Return to Moby-Dick Index]]
 
 ---
 

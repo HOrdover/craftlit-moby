@@ -2,14 +2,14 @@
 tags: [moby-dick, full-text, shownotes]
 ---
 
+| [[🎤009 Moby Full Text Chs17-19\|PREVIOUS]] |  |  | [[🎤011 Moby-Full Text Chs23-25\|NEXT]] |
+| --- | --- | --- | --- |
 
-[[🎤009 Moby Full Text Chs17-19|PREVIOUS chapter]]                                  [[🎤011 Moby-Full Text Chs23-25|NEXT chapter]]     
- 
 ## Contents
 - [[#CHAPTER 20. All Astir.]]
 - [[#CHAPTER 21. Going Aboard.]]
 - [[#CHAPTER 22. Merry Christmas.]]
-- [[#Footnotes]]
+- [[#FOOTNOTES]]
  
 any *emphasis added by Heather*
 
@@ -169,15 +169,18 @@ Ship and boat diverged; the cold, damp night breeze blew between; a screaming gu
 
 Back up to [[#Contents]]
 
-[[🎤009 Moby Full Text Chs17-19|PREVIOUS chapter]]                                  [[🎤011 Moby-Full Text Chs23-25|NEXT chapter]]     
- 
+[[#Contents]]
+
+| [[🎤009 Moby Full Text Chs17-19\|PREVIOUS]] |  |  | [[🎤011 Moby-Full Text Chs23-25\|NEXT]] |
+| --- | --- | --- | --- |
+
 ==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
 
-→ [Return to Moby-Dick Index](🧠-Index_of_MOBY)
+→ [[MOBY/index|Return to Moby-Dick Index]]
 
 ---
-# Footnotes
 
+## FOOTNOTES
 
 [^1]: We put our things in the hold below, (trappings)
 [^2]: There are fishmongers—fish sellers—there are also costermongers (costard = cooking apple) —fruit and veg sellers from their street carts

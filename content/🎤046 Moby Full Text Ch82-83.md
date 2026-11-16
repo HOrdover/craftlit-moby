@@ -13,8 +13,8 @@ date modified: 2026, May, Monday, 2:41:16 pm
 title: Footnotes
 ---
 
-| [[🎤045 Moby Full Text Ch81\|PREVIOUS]] |     |     | [[media/604180ff-3f37-49da-8b25-5c4140ca4c97.jpg\|NEXT]] |
-| --------------------------------------- | --- | --- | -------------------------------------------------------- |
+| [[🎤045 Moby Full Text Ch81\|PREVIOUS]] |  |  | [[🎤047 Moby Full Text Ch84-85\|NEXT]] |
+| --- | --- | --- | --- |
 
 ## Contents
 
@@ -56,7 +56,18 @@ But was there no other way for the whale to land the prophet within that short d
 
 But all these foolish arguments of old Sag-Harbor only evinced his foolish pride of reason—a thing still more reprehensible in him, seeing that he had but little learning except what he had picked up from the sun and the sea. I say it only shows his foolish, impious pride, and abominable, devilish rebellion against the reverend clergy. For by a Portuguese Catholic priest, this very idea of Jonah’s going to Nineveh via the Cape of Good Hope was advanced as a signal magnification of the general miracle. And so it was. Besides, to this day, the highly enlightened Turks devoutly believe in the historical story of Jonah. And some three centuries ago, an English traveller in old Harris’s Voyages, speaks of a Turkish Mosque built in honor of Jonah, in which Mosque was a miraculous lamp that burnt without any oil.
 
-# Footnotes
+[[#Contents]]
+
+| [[🎤045 Moby Full Text Ch81\|PREVIOUS]] |  |  | [[🎤047 Moby Full Text Ch84-85\|NEXT]] |
+| --- | --- | --- | --- |
+
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+
+→ [[MOBY/index|Return to Moby-Dick Index]]
+
+---
+
+## FOOTNOTES
 
 [^1]: [Andromeda:](http://en.wikipedia.org/wiki/Andromeda_%28mythology%29) Perseus's wife, whom he won by saving from a sea monster
 [^2]: Arkite: from [Arqa,](http://en.wikipedia.org/wiki/Arqa) an ancient city in what is now northern Lebanon

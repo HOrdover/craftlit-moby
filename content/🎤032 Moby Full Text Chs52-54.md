@@ -9,13 +9,14 @@ tags:
   - town-ho
 ---
 
+| [[🎤031 Moby Full Text Chs50-51\|PREVIOUS]] |  |  | [[🎤033 Moby Full Text Chs55-57\|NEXT]] |
+| --- | --- | --- | --- |
 
-| [[🎤031 Moby Full Text Chs50-51\|PREVIOUS]] |     |     | [[033 Moby Full Text Ch 50\|NEXT chapter]] |
-| ------------------------------------------- | --- | --- | ------------------------------------------ |
 ## Contents
 [[#CHAPTER 52. The Albatross.]]
 [[#CHAPTER 53. The Gam.]]
 [[#CHAPTER 54. The Town-Ho’s Story.]]
+[[#NOTES]]
 [[#FOOTNOTES]]
 
 ## CHAPTER 52. The Albatross.
@@ -36,11 +37,9 @@ At that moment the two wakes were fairly crossed, and instantly, then, in accord
 
 Were this world an endless plain, and by sailing eastward we could for ever reach new distances, and discover sights more sweet and strange than any Cyclades[^6] or Islands of King Solomon,[^7] then there were promise in the voyage. But in pursuit of those far mysteries we dream of, or in tormented chase of that demon phantom that, some time or other, swims before all human hearts; while chasing such over this round globe, they either lead us on in barren mazes or midway leave us whelmed.
 
-
-
 ## CHAPTER 53. The Gam.
 
-The ostensible reason why Ahab did not go on board of the whaler we had spoken was this: the wind and sea betokened storms. But even had this not been the case, he would not after all, perhaps, have boarded her—judging by his subsequent conduct on similar occasions—if so it had been that, by the process of hailing, he had obtained a negative answer to the question he put. For, as it eventually turned out, he cared not to consort, even for five minutes, with any stranger captain[^8], except he could contribute some of that information he so absorbingly sought. But all this might remain inadequately estimated, were not something said here of the peculiar usages of whaling-vessels when meeting each other in foreign seas, and especially on a common cruising-ground.
+The ostensible reason why Ahab did not go on board of the whaler we had spoken was this: the wind and sea betokened storms. But even had this not been the case, he would not after all, perhaps, have boarded her—judging by his subsequent conduct on similar occasions—if so it had been that, by the process of hailing, he had obtained a negative answer to the question he put. For, as it eventually turned out, he cared not to consort, even for five minutes, with any stranger captain,[^8] except he could contribute some of that information he so absorbingly sought. But all this might remain inadequately estimated, were not something said here of the peculiar usages of whaling-vessels when meeting each other in foreign seas, and especially on a common cruising-ground.
 
 ![[IMG_3003.jpeg]]*Salisbury Plain, chalky land, Home of Stonehenge*
 
@@ -61,17 +60,15 @@ GAM. NOUN—_A social meeting of two_ (_or more_) _Whaleships, generally on a 
 
 There is another little item about Gamming which must not be forgotten here. All professions have their own little peculiarities of detail; so has the whale fishery. In a pirate, man-of-war, or slave ship, when the captain is rowed anywhere in his boat, he always sits in the stern sheets[^16] on a comfortable, sometimes cushioned seat there, and often steers himself with a pretty little milliner’s tiller[^17] decorated with gay cords and ribbons. But the whale-boat has no seat astern, no sofa of that sort whatever, and no tiller at all. High times indeed, if whaling captains were wheeled about the water on castors like gouty old aldermen in patent chairs. And as for a tiller, the whale-boat never admits of any such effeminacy; and therefore as in gamming a complete boat’s crew must leave the ship, and hence as the boat steerer or harpooneer is of the number, that subordinate is the steersman upon the occasion, and the captain, having no place to sit in, is pulled off to his visit all standing like a pine tree. And often you will notice that being conscious of the eyes of the whole visible world resting on him from the sides of the two ships, this standing captain is all alive to the importance of sustaining his dignity by maintaining his legs. Nor is this any very easy matter; for in his rear is the immense projecting steering oar[^18] hitting him now and then in the small of his back, the after-oar[^19] reciprocating by rapping his knees in front. He is thus completely wedged before and behind, and can only expand himself sideways by settling down on his stretched legs; but a sudden, violent pitch of the boat will often go far to topple him, because length of foundation is nothing without corresponding breadth. Merely make a spread angle of two poles, and you cannot stand them up. Then, again, it would never do in plain sight of the world’s riveted eyes, it would never do, I say, for this straddling captain to be seen steadying himself the slightest particle by catching hold of anything with his hands; indeed, as token of his entire, buoyant self-command, he generally carries his hands in his trowsers’ pockets; but perhaps being generally very large, heavy hands, he carries them there for ballast. Nevertheless there have occurred instances, well authenticated ones too, where the captain has been known for an uncommonly critical moment or two, in a sudden squall say—to seize hold of the nearest oarsman’s hair, and hold on there like grim death.
 
-
-
 ## CHAPTER 54. The Town-Ho’s Story.
 
 (_As told at the Golden Inn._)
 
 The Cape of Good Hope, and all the watery region round about there, is much like some noted four corners of a great highway, where you meet more travellers than in any other part.
 
-It was not very long after speaking the Goney that another homeward-bound whaleman, the Town-Ho,* was encountered. She was manned almost wholly by Polynesians. In the short gam that ensued she gave us strong news of Moby Dick. To some the general interest in the White Whale was now wildly heightened by a circumstance of the Town-Ho’s story, which seemed obscurely to involve with the whale a certain wondrous, inverted visitation of one of those so called judgments of God which at times are said to overtake some men. This latter circumstance, with its own particular accompaniments, forming what may be called the secret part of the tragedy about to be narrated, never reached the ears of Captain Ahab or his mates. For that secret part of the story was unknown to the captain of the Town-Ho himself. It was the private property of three confederate white seamen of that ship, one of whom, it seems, communicated it to Tashtego with Romish injunctions of secrecy, but the following night Tashtego rambled in his sleep, and revealed so much of it in that way, that when he was wakened he could not well withhold the rest. Nevertheless, so potent an influence did this thing have on those seamen in the Pequod who came to the full knowledge of it, and by such a strange delicacy, to call it so, were they governed in this matter, that they kept the secret among themselves so that it never transpired abaft[^22] the Pequod’s main-mast. Interweaving in its proper place this darker thread with the story as publicly narrated on the ship, the whole of this strange affair I now proceed to put on lasting record.
+It was not very long after speaking the Goney that another homeward-bound whaleman, the Town-Ho,* was encountered. She was manned almost wholly by Polynesians. In the short gam that ensued she gave us strong news of Moby Dick. To some the general interest in the White Whale was now wildly heightened by a circumstance of the Town-Ho’s story, which seemed obscurely to involve with the whale a certain wondrous, inverted visitation of one of those so called judgments of God which at times are said to overtake some men. This latter circumstance, with its own particular accompaniments, forming what may be called the secret part of the tragedy about to be narrated, never reached the ears of Captain Ahab or his mates. For that secret part of the story was unknown to the captain of the Town-Ho himself. It was the private property of three confederate white seamen of that ship, one of whom, it seems, communicated it to Tashtego with Romish injunctions of secrecy, but the following night Tashtego rambled in his sleep, and revealed so much of it in that way, that when he was wakened he could not well withhold the rest. Nevertheless, so potent an influence did this thing have on those seamen in the Pequod who came to the full knowledge of it, and by such a strange delicacy, to call it so, were they governed in this matter, that they kept the secret among themselves so that it never transpired abaft[^20] the Pequod’s main-mast. Interweaving in its proper place this darker thread with the story as publicly narrated on the ship, the whole of this strange affair I now proceed to put on lasting record.
 
-<**Melville’s Note: ***The ancient whale-cry[^20] upon first sighting a whale from the mast-head, still used by whalemen in hunting the famous Gallipagos terrapin.[^21]>
+<**Melville’s Note: ***The ancient whale-cry[^21] upon first sighting a whale from the mast-head, still used by whalemen in hunting the famous Gallipagos terrapin.[^22]>
 
 For my humor’s sake, I shall preserve the style in which I once narrated it at Lima, to a lounging circle of my Spanish friends, one saint’s eve, smoking upon the thick-gilt tiled piazza of the Golden Inn. Of those fine cavaliers, the young Dons, Pedro and Sebastian, were on the closer terms with me; and hence the interluding questions they occasionally put, and which are duly answered at the time.
 
@@ -290,17 +287,19 @@ For my humor’s sake, I shall preserve the style in which I once narrated it at
 
 “‘Let me remove my hat. Now, venerable priest, further into the light, and hold the Holy Book before me that I may touch it.
 
-“‘So help me Heaven, and on my honor the story I have told ye, gentlemen, is in substance and its great items, true. I know it to be true; it happened on this ball[^59]; I trod the ship; I knew the crew; I have seen and talked with Steelkilt since the death of Radney.’”
+“‘So help me Heaven, and on my honor the story I have told ye, gentlemen, is in substance and its great items, true. I know it to be true; it happened on this ball;[^59] I trod the ship; I knew the crew; I have seen and talked with Steelkilt since the death of Radney.’”
 Back to [[#Contents]]
 
- ==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+| [[🎤031 Moby Full Text Chs50-51\|PREVIOUS]] |  |  | [[🎤033 Moby Full Text Chs55-57\|NEXT]] |
+| --- | --- | --- | --- |
+
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
 
 → [[MOBY/index|Return to Moby-Dick Index]]
 
-
- [[🎤030 Moby Full Text Chs48-49|PREVIOUS chapter]]            [[031 Moby Full Text Ch 50\|NEXT chapter]] 
-
 ---
+
+## NOTES
 
 Salisbury Plain chalk art:
 - **[Westbury (Bratton) White Horse](https://www.google.com/search?q=Westbury+%28Bratton%29+White+Horse&ie=UTF-8&oe=UTF-8&hl=en-us&client=safari&ved=2ahUKEwjNwIOxgruSAxUYrYkEHb0AOP8QgK4QegQIAxAB):** Located on the edge of Salisbury Plain near Westbury, this is the most famous figure, thought to have been originally cut in the late 17th century and recut around 1778.
@@ -310,10 +309,9 @@ Salisbury Plain chalk art:
 
 These figures are part of a wider tradition of chalk hill carving in southern England, with many dating from the 18th century onwards, though some are much older. They are maintained by local conservation efforts to prevent them from being overgrown by grass.
 
-
-
 ---
-# Footnotes
+
+## FOOTNOTES
 
 [^1]: Crozetts: the Crozet Islands, five small, uninhabited islands 1,500 miles southeast of the Cape of Good Hope in the Indian Ocean, now a natural conservation area administered by France.
 [^2]: fullers: people who scour cloth during its manufacture (not a fun job, stomping on fleece in vats of aged urine to get the vm out).
@@ -334,9 +332,9 @@ These figures are part of a wider tradition of chalk hill carving in southern En
 [^17]: milliner’s tiller: used disparagingly, a little steering handle decorated as if by a ladies’ hat maker.
 [^18]: steering oar: the steering oar of a whaleboat is usually between 20 and 22 feet long
 [^19]: after-oar: the oar closest to the stern of the whaleboat
-[^20]: whale-cry: “Town-ho” derives from the Wampanoag Indian whaling cry, “townor,” indicating, despite Ishmael’s note, the second, not the first, sighting of a whale.
-[^21]: Gallipagos terrapin: The Galápagos Islands, 600 miles west of Ecuador in the Pacific Ocean, are the home of the giant tortoise (Melville's "terrapin") and site of the early researches of Charles Darwin (1809-1882) in biological evolution (1835).
-[^22]: never transpired abaft: that is, the secret never reached the officers, whose quarters are at the rear of the ship.
+[^20]: never transpired abaft: that is, the secret never reached the officers, whose quarters are at the rear of the ship.
+[^21]: whale-cry: “Town-ho” derives from the Wampanoag Indian whaling cry, “townor,” indicating, despite Ishmael’s note, the second, not the first, sighting of a whale.
+[^22]: Gallipagos terrapin: The Galápagos Islands, 600 miles west of Ecuador in the Pacific Ocean, are the home of the giant tortoise (Melville's "terrapin") and site of the early researches of Charles Darwin (1809-1882) in biological evolution (1835).
 [^23]: Leaked more
 [^24]: supposed a sword-fish had stabbed her: Although this sounds like a tall tale, such stabbings have actually occurred,
 [^25]: steered a course

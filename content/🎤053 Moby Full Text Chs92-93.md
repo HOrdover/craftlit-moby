@@ -1,6 +1,5 @@
 ---
 tags:
-
   - ambergris
   - castaway
   - pip
@@ -10,18 +9,15 @@ tags:
   - shownotes
 date created: 2026, Jun, Monday, 12:00:00 pm
 date modified: 2026, Jun, Monday, 12:00:00 pm
-
 ---
 
-| [[🎤052 Moby Full Text Ch90-91\|PREVIOUS]] |     |     | NEXT |
-| ------------------------------------------- | --- | --- | ---- |
+| [[🎤052 Moby Full Text Chs90-91\|PREVIOUS]] |  |  | [[🎤054 Moby Full Text Chs94-96\|NEXT]] |
+| --- | --- | --- | --- |
 
 ## Contents
 
 [[#CHAPTER 92. Ambergris.]]
-
 [[#CHAPTER 93. The Castaway.]]
-
 [[#FOOTNOTES]]
 
 ---
@@ -74,9 +70,20 @@ But it so happened, that those boats, without seeing Pip, suddenly spying whales
 
 For the rest, blame not Stubb too hardly. The thing is common in that fishery; and in the sequel of the narrative, it will then be seen what like abandonment befell myself.
 
+[[#Contents]]
+
+| [[🎤052 Moby Full Text Chs90-91\|PREVIOUS]] |  |  | [[🎤054 Moby Full Text Chs94-96\|NEXT]] |
+| --- | --- | --- | --- |
+
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+
+→ [[MOBY/index|Return to Moby-Dick Index]]
+
 ---
 
-# FOOTNOTES
+## FOOTNOTES
+
+The Greek term for this state is *theia mania* — divine madness — discussed by Plato in the *Phaedrus* as the condition of prophets, oracles, and poets who receive direct contact with the divine. The god-touched person appears insane to ordinary observers because they are operating on a frequency human reason cannot access. Pip's "madness" is exactly this: he has been granted an oracle's vision and can no longer function in the ordinary world. Crucially, Melville has set this up structurally. Ch. 23–24 ("The Lee Shore" / "The Advocate") establish the novel's central choice: the open sea versus the safety of land, with Bulkington as the figure who chooses the terrifying deep over the false comfort of shore — "in landlessness alone resides the highest truth." Ahab is the extreme version of that choice, taken to destruction. Pip is the collateral victim of it: left behind in the sea Bulkington chose, he receives the truth Bulkington sought. And Ch. 70 ("The Sphynx") prefigures the revelation: Ahab demands the severed whale's head tell him "the secret thing that is in thee" — the sphinx refuses to answer. Pip, alone in the infinite ocean, gets the answer Ahab was looking for. It nearly destroys him. Ahab would have wanted it anyway.
 
 [^1]: **Captain Coffin:** MEL confirms that Melville drew the Ch. 92 ambergris material directly from Thomas Beale's *Natural History of the Sperm Whale* (1839) — Melville's heavily annotated copy (purchased July 1850) was one of his primary research sources for the whole novel. The "Nantucket-born" detail was added by Melville himself; Beale's original does not specify the captain's origin. The Coffin family was the preeminent whaling dynasty of Nantucket — the name appears throughout the history of the fishery. Whether this is a specific documented individual or a representative Nantucket name Melville attached to Beale's anecdote is unclear.
 [^2]: **Pomatum:** A scented ointment used for dressing the hair, typically made from a fat base (originally apple pulp — *pomme* in French) infused with fragrant oils. A staple of 18th and 19th century grooming for both men and women. Ambergris was among the most prized ingredients for giving pomatum its scent and fixative power. The word is the root of *pomade*, still in use today.
@@ -87,11 +94,8 @@ For the rest, blame not Stubb too hardly. The thing is common in that fishery; a
 [^7]: **Smeerenberg:** [Smeerenburg](https://en.wikipedia.org/wiki/Smeerenburg) ("Blubber Town" in Dutch — *smeer* meaning fat or grease, *burg* meaning town), a Dutch whaling station established around 1619 on the island of Amsterdam in the Svalbard archipelago in the Arctic. At its peak in the 1630s it was a substantial seasonal settlement with rendering furnaces, storage buildings, and hundreds of workers processing the blubber of Greenland Right whales. It was abandoned by around 1660 as the local whale population was hunted to near-extinction. Its ruins are still visible today. Melville's "learned Fogo Von Slack" and his "great work on Smells" are entirely invented — pure comic invention. (like Simon Brett's "Blotto and Twinks" characters Chuck Wagon and Scott Free—Hemingway and Fitzgerald)
 [^8]: **The elephant redolent with myrrh led out to honor Alexander the Great:** This returns to the elephant-as-counterpart-to-the-whale motif from Ch. 86. The specific image — a jewel-tusked, myrrh-scented elephant presented to Alexander — comes from classical accounts of Indian royal ceremony, where elephants were decorated and perfumed for state occasions. Myrrh, one of the three gifts of the Magi, was among the most precious aromatic resins of the ancient world. Melville ends Ch. 92 exactly where he began Ch. 86's footnote on the elephant: with the largest land animal as the only creature whose fragrance can be compared to the largest sea creature.
 [^9]: wight - not white - wight - a thing or creature (often unlucky)
-[^10]: **Tolland County in Connecticut / the Alabama inconsistency:** MEL flags a genuine and unresolved textual inconsistency. In Ch. 27 ("Knights and Squires"), Pip is introduced as an "Alabama boy." Here in Ch. 93, he is from "his native Tolland County in Connecticut." These are two different states, one slave and one free. MEL's analysis: as Melville developed Pip's role in the final third of the novel — where he becomes a figure of divine madness and genuine spiritual depth — he needed Pip to be free, not enslaved. Connecticut's Gradual Emancipation Act of 1784 had reduced the slave population to near zero by Melville's era. The revision from Alabama to Connecticut quietly but significantly shifts Pip's legal and social status, even if Melville never corrected the earlier reference. It's worth noting on air: the contradiction isn't an error so much as a revision Melville made without cleaning up the original.
+[^10]: **Tolland County in Connecticut / the Alabama inconsistency:** MEL flags a genuine and unresolved textual inconsistency. In Ch. 27 ("Knights and Squires"), Pip is introduced as an "Alabama boy." Here in Ch. 93, he is from "his native Tolland County in Connecticut." These are two different states, one slave and one free. MEL's analysis: as Melville developed Pip's role in the final third of the novel — where he becomes a figure of divine madness and genuine spiritual depth — he needed Pip to be free, not enslaved. Connecticut's Gradual Emancipation Act of 1784 had reduced the slave population to near zero by Melville's era. The revision from Alabama to Connecticut quietly but significantly shifts Pip's legal and social status, even if Melville never corrected the earlier reference. 
 [^11]: **Poltroon:** An utter coward — from the Italian *poltrone*, a lazy person, derived from *poltrire*, to laze in bed. A strong term of contempt in the 19th century, stronger than "coward" alone. Tashtego's hatred of Pip for being a poltroon is the fishery's cultural logic made explicit: fear is contagious in a whaleboat, and a man who panics puts everyone at risk. The fishery had no tolerance for it and no vocabulary of compassion for it.
 [^12]: **"A whale would sell for thirty times what you would, Pip, in Alabama":** The most nakedly brutal line in the chapter, and one of the most in the novel. Stubb is invoking the Alabama slave market directly — calculating Pip's monetary value against a whale's. A prime sperm whale might yield 40–100 barrels of oil at roughly $1 a gallon, plus spermaceti and ambergris; a healthy enslaved person in Alabama in the 1840s–50s was valued at roughly $800–$1,500. The arithmetic is left to the reader. Melville does not editorialize — he lets Stubb say it plainly and moves on, which is more damning than commentary would be. The line also explains the Alabama/Connecticut inconsistency in footnote 9: a free Black man from Connecticut cannot be given a dollar value in an Alabama slave market. The geography of Pip's origin carries legal and moral weight.
 [^13]: Total perspective vortex
 [^14]: **"He saw God's foot upon the treadle of the loom":** One of the novel's most celebrated sentences, and one of the most discussed in Melville scholarship. The image is of the universe as a loom — the same image Ishmael uses in "The Mat-Maker" (Ch. 47) — with God weaving fate and Pip, abandoned in the infinite sea, glimpsing the mechanism from below. The "treadle" is the foot-pedal that drives the loom's operation. What Pip sees is not God's face but God's *foot* — the working part, the driving mechanism — and the sight of it, in its inhuman indifference, is what breaks him. Melville's framing is precise: "his shipmates called him mad" — but Ishmael says "man's insanity is heaven's sense." Pip has not lost his mind. He has seen something true that the human mind cannot hold and continue to function normally. This chapter is the turn at which Pip ceases to be a minor comic character and becomes one of the novel's moral centers.
-
-
-The Greek term for this state is *theia mania* — divine madness — discussed by Plato in the *Phaedrus* as the condition of prophets, oracles, and poets who receive direct contact with the divine. The god-touched person appears insane to ordinary observers because they are operating on a frequency human reason cannot access. Pip's "madness" is exactly this: he has been granted an oracle's vision and can no longer function in the ordinary world. Crucially, Melville has set this up structurally. Ch. 23–24 ("The Lee Shore" / "The Advocate") establish the novel's central choice: the open sea versus the safety of land, with Bulkington as the figure who chooses the terrifying deep over the false comfort of shore — "in landlessness alone resides the highest truth." Ahab is the extreme version of that choice, taken to destruction. Pip is the collateral victim of it: left behind in the sea Bulkington chose, he receives the truth Bulkington sought. And Ch. 70 ("The Sphynx") prefigures the revelation: Ahab demands the severed whale's head tell him "the secret thing that is in thee" — the sphinx refuses to answer. Pip, alone in the infinite ocean, gets the answer Ahab was looking for. It nearly destroys him. Ahab would have wanted it anyway.

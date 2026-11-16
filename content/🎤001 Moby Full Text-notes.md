@@ -2,12 +2,12 @@
 tags: [full-book, moby-dick, Melville, annotated]
 ---
 
+| PREVIOUS |  |  | [[🎤002 Moby Full Text Ch 2-notes\|NEXT]] |
+| --- | --- | --- | --- |
 
-[[🎤001 Moby Full Text-notes|PREVIOUS chapter]]                                               [[🎤002 Moby Full Text Ch 2-notes|NEXT chapter]] 
- 
 ## Contents
 - [[#CHAPTER 1. Loomings.]]
-- [[#Footnotes]]
+- [[#FOOTNOTES]]
 
   Aaron's classic response to the first four chapters, "I don’t know why people say this book is dry—it’s ALL ABOUT WATER!" ;)
   
@@ -46,18 +46,27 @@ Though I cannot tell why it was exactly that those stage managers, the Fates, pu
 Chief among these motives was the overwhelming idea of the great whale himself. Such a ***portentous and mysterious monster***[^32] roused all my curiosity. Then the wild and distant seas where he rolled his island bulk; the undeliverable, nameless perils of the whale; these, ***with all the attending marvels of a thousand Patagonian sights and sounds***,[^33] helped to sway me to my wish. With other men, perhaps, such things would not have been inducements; but as for me, I am tormented with an everlasting itch for things remote. I love to sail forbidden seas, and land on ***barbarous coasts***.[^34] Not ignoring what is good, **I am quick to perceive a horror, and could still be social with it—would they let me—since it is but well to be on friendly terms with all the inmates of the place one lodges in**. {{HA!}}
 
 By reason of these things, then, the whaling voyage was welcome; the great flood-gates of the wonder-world swung open, and in the wild conceits that swayed me to my purpose, two and two there floated into my inmost soul, endless processions of the whale, and, mid most of them all, one grand hooded phantom, like a snow hill in the air.
+
 [[#Contents]]
 
-[PREVIOUS chapter]([[MOBY/🎤000-MOBY START|🎤000-MOBY START]])                                                                                  [NEXT chapter]([[🎤002 Moby Full Text Ch 2-notes|🎤002]]) 
- 
+| PREVIOUS |  |  | [[🎤002 Moby Full Text Ch 2-notes\|NEXT]] |
+| --- | --- | --- | --- |
 
 ==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
 
---- 
+→ [[MOBY/index|Return to Moby-Dick Index]]
 
-→ [Return to Moby-Dick Index](🧠-Index_of_MOBY)
+---
 
-## Footnotes
+## FOOTNOTES
+
+ • JOKE NOTE: This is clearly the joke Melville is making. 
+	• Mystical: Some Pythagoreans believed beans were connected to the soul or reincarnation, possibly because bean plants were thought to contain human life-force or that beans were somehow porous to souls. 
+	• Political: In some Greek city-states, votes were cast with black or white beans—so abstaining from beans could mean abstaining from politics. 
+	• Medical: Some ancient thinkers thought beans were “unclean” or caused disturbing dreams. 
+	⸻ Melville’s Use of the Joke: “…head winds are far more prevalent than winds from astern (that is, if you never violate the Pythagorean maxim)” 
+	—He’s saying: • Normally, you’re upwind of your own trouble. • But on a ship, wind flows back from the sailors to the officers. • So if a sailor violates the bean-abstaining rule, it’s the Commodore on the quarterdeck who suffers! —Translation— If you eat beans, the Commodore’s gonna know.
+
 [^1]: Using the name Ishmael tells us a lot about our narrator before we begin. Origin: The biblical story of Abraham tells us that his wife, Sarah, couldn’t have a child. Instead he has a child with his bondservant, Hagar—one of the few non-main character women who are named in the Bible. That child is Ishmael. As the oldest, he should inherit everything from Abraham. But suddenly Sarah is blessed with a child, Isaac, and Ishmael and Hagar are summarily dismissed, making Ishamel the OG outcast.
 [^2]: Spleen-temper / ill-humor + melancholy or low spirits
 [^3]: hypos - hypochondria
@@ -97,14 +106,8 @@ By reason of these things, then, the whaling voyage was welcome; the great flood
 [^23]: Again, Whitman and his Yop! - so the universal thump is passed round“ everyone thumps on the ppl under them
 [^24]: two orchard thieves - Adam and Eve
 [^25]: fore-castle deck - pronounced “folk-sall”
-[^26]: head winds are far more prevalent than winds from astern (that is, if you never violate the Pythagorean maxim) 
-	—Pythagorean maxim – The phrase “don’t eat beans” comes from ancient Pythagorean teachings. Though its exact meaning is debated, Melville clearly uses it here to make a joke about bodily functions and naval hierarchy. On sailing ships, the wind flows from front to back—so officers on the quarterdeck breathe whatever the sailors on the forecastle emit. Melville folds a fart joke into a philosophical allusion—classic Moby-Dick. (SEE NOTE 27)
-[^27]: Elaboration on the Pythagorean Maxim: “Pythagorean maxim” — Don’t Eat Beans? Yes, in ancient sources, one of the more enigmatic rules attributed to Pythagoras and his followers was: “Abstain from beans.” Interpretations vary wildly: • Literal: Avoid eating beans because they cause flatulence—which would be especially relevant on a ship, where breezes travel from bow (forecastle) to stern (quarterdeck), meaning officers are downwind of common sailors. • This is clearly the joke Melville is making. 
-	• Mystical: Some Pythagoreans believed beans were connected to the soul or reincarnation, possibly because bean plants were thought to contain human life-force or that beans were somehow porous to souls. 
-	• Political: In some Greek city-states, votes were cast with black or white beans—so abstaining from beans could mean abstaining from politics. 
-	• Medical: Some ancient thinkers thought beans were “unclean” or caused disturbing dreams. 
-	⸻ Melville’s Use of the Joke: “…head winds are far more prevalent than winds from astern (that is, if you never violate the Pythagorean maxim)” 
-	—He’s saying: • Normally, you’re upwind of your own trouble. • But on a ship, wind flows back from the sailors to the officers. • So if a sailor violates the bean-abstaining rule, it’s the Commodore on the quarterdeck who suffers! —Translation— If you eat beans, the Commodore’s gonna know.
+[^26]: head winds are far more prevalent than winds from astern (that is, if you never violate the Pythagorean maxim) *—Pythagorean maxim – The phrase “don’t eat beans” comes from ancient Pythagorean teachings. Though its exact meaning is debated, Melville clearly uses it here to make a joke about bodily functions and naval hierarchy. On sailing ships, the wind flows from front to back—so officers on the quarterdeck breathe whatever the sailors on the forecastle emit. Melville folds a fart joke into a philosophical allusion—classic Moby-Dick.* (continues in note 27)
+[^27]: Elaboration on the Pythagorean Maxim: “Pythagorean maxim” — Don’t Eat Beans? Yes, in ancient sources, one of the more enigmatic rules attributed to Pythagoras and his followers was: “Abstain from beans.” Interpretations vary wildly: • Literal: Avoid eating beans because they cause flatulence—which would be especially relevant on a ship, where breezes travel from bow (forecastle) to stern (quarterdeck), meaning officers are downwind of common sailors. ***(see note above footnotes for complete joke)***
 [^28]: Fates = Goddesses who control human destiny and life. Clotho spins the thread of life, Lachesis determines its length and Atropos cuts it off.
 [^29]: “_Grand Contested Election for the Presidency of the United States._ “WHALING VOYAGE BY ONE ISHMAEL. “BLOODY BATTLE IN AFFGHANISTAN.” - LOOK UP Presidency, look up WHAT Battle in Afghanistan B/c NOTHING CHANGES - also the “bill” would be like a theater bill or a broadsheet of news…Ishmael traveling was on the roster, but a little thing for the world compared to the big things in the world.
 	—1848 PRES ELECT WAS CONTESTED - Zachary Taylor (Whig) defeated Lewis Cass (Democrat) at Martin Van Buren (Free Soil??!) - Taylor took office March 1849 (lots of turmoil with post-Mex-Am war additions to states mostly non-slave) 

@@ -2,11 +2,12 @@
 tags: [moby-dick, full-text, shownotes]
 ---
 
+| [[🎤001 Moby Full Text-notes\|PREVIOUS]] |  |  | [[🎤003 Moby Full Text Ch3-notes\|NEXT]] |
+| --- | --- | --- | --- |
 
-[[🎤001 Moby Full Text-notes|PREVIOUS chapter]]                                   [[🎤002 Moby Full Text Ch 2-notes|NEXT chapter]]
 ## Contents
 - [[#CHAPTER 2. The Carpet-Bag.]]
-- [[#Footnotes]]
+- [[#FOOTNOTES]]
 
 ## CHAPTER 2. The Carpet-Bag.
 
@@ -33,17 +34,19 @@ But what thinks Lazarus? Can he warm his blue hands by holding them up to the gr
 Now, that Lazarus should lie stranded there on the curbstone before the door of Dives, this is more wonderful than that an iceberg should be moored to one of the Moluccas.[^39] Yet Dives himself, he too lives like a Czar in an ice palace made of frozen sighs, and being a president of a temperance[^40] society, he only drinks the tepid tears of orphans.
 
 But no more of this blubbering now, we are going a-whaling, and there is plenty of that yet to come. Let us scrape the ice from our frosted feet, and see what sort of a place this “Spouter” may be.
+
 [[#Contents]]
 
-[[🎤001 Moby Full Text-notes|PREVIOUS chapter]]                                   [[🎤002 Moby Full Text Ch 2-notes|NEXT chapter]]
+| [[🎤001 Moby Full Text-notes\|PREVIOUS]] |  |  | [[🎤003 Moby Full Text Ch3-notes\|NEXT]] |
+| --- | --- | --- | --- |
 
 ==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
 
---- 
+→ [[MOBY/index|Return to Moby-Dick Index]]
 
-→ [Return to Moby-Dick Index](🧠-Index_of_MOBY)
+---
 
-# Footnotes
+## FOOTNOTES
 
 [^1]: This is pre-Civil War, thus the [carpet bag](https://en.wikipedia.org/wiki/Carpet_bag#:~:text=A%20carpet%20bag%20is%20a,used%20as%20handbags%20or%20purses.) doesn't carry the negative vibe of the "Carpetbagger."
 [^2]: I found this amazing graphic from Nick Palffy: http://www.powermobydick.com/Moby144.html it's the voyage of the Pequod - ***by chapter number!***

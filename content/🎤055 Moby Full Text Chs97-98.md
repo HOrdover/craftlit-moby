@@ -15,15 +15,13 @@ date modified: 2026, Aug, Tuesday, 6:01:07 pm
 title: "Notes that are not footnotes ;) "
 ---
 
-| [[🎤054 Moby Full Text Ch94-96\|PREVIOUS]] |     |     | NEXT |
-| ------------------------------------------- | --- | --- | ---- |
+| [[🎤054 Moby Full Text Chs94-96\|PREVIOUS]] |  |  | [[🎤056 Moby Full Text Ch99\|NEXT]] |
+| --- | --- | --- | --- |
 
 ## Contents
 
 [[#CHAPTER 97. The Lamp.]]
-
 [[#CHAPTER 98. Stowing Down and Clearing Up.]]
-
 [[#FOOTNOTES]]
 
 ---
@@ -59,6 +57,7 @@ But mark: aloft there, at the three mast heads, stand three men intent on spying
 Oh! the metempsychosis! Oh! Pythagoras,[^13] that in bright Greece, two thousand years ago, did die, so good, so wise, so mild; I sailed with thee along the Peruvian coast last voyage—and, foolish as I am, taught thee, a green simple boy, how to splice a rope!
 
 ---
+
 # Notes that are not footnotes ;) 
 ## Lamp Notes
 **Solar, lunar, and astral lamps were all real, named categories of early 19th-century oil lamps**, all descended from the 1780s Argand burner (the first lamp design with a hollow cylindrical wick that let air reach the flame for a brighter, steadier burn). By the time Melville was writing in 1851, "astral" and "solar" in particular were common household names — the kind of thing his readers would recognize instantly, the way we'd recognize "LED" vs. "halogen" today:
@@ -69,7 +68,7 @@ Oh! the metempsychosis! Oh! Pythagoras,[^13] that in bright Greece, two thousand
 
 So when Ishmael says the whaleman burns oil "unknown to solar, lunar, or astral contrivances ashore," he's not being poetically vague — he's naming three specific, purchasable commercial lamp products and saying whale oil, straight from the source, beats all of them. It's a very concrete brag dressed up as a lyrical one.
 
-**Sources you can cite on air or in show notes:**
+## IMAGES
 
 - Antique Lamp Supply, ["Identifying 19th Century Lamps"](https://antiquelampsupply.com/pages/identifying-19th-century-lamps)
 - ["Nineteenth-Century American Furniture and Other Decorative Arts, 1830–1914: Lighting"](http://19th-centuryamericandecorativearts.blogspot.com/2014/08/lighting-until-advent-of-electric.html) — this one's the best single source; it's specifically about the same window Melville was writing in
@@ -100,7 +99,19 @@ The standard unit of measure in whaling was the barrel, which contained 31½ gal
 **Weight is the more dramatic number, though.** Whale oil is a bit lighter than water — roughly 7.5 lbs per gallon — so a full six-barrel cask weighs somewhere around **1,400 lbs (about 640 kg / nearly two-thirds of a metric ton)**, not counting the weight of the wooden cask itself. That's the detail that actually explains the passage: Melville isn't exaggerating when he calls these things "enormous" and describes them "perilously scoot[ing] across the slippery deck" and needing to be "man-handled" by the crew on a pitching ship. A three-quarters-ton, half-liquid, half-empty barrel sliding loose on a wet deck in a rolling sea is a genuine crush hazard — this is why the passage reads almost like a workplace-safety warning dressed up as lyrical prose.
 
 **Source:** New Bedford Whaling Museum, "Whales and Hunting" —. [New Bedford Whaling Museum](https://www.whalingmuseum.org/research/research-resources/whaling-history/whales-and-hunting/)
-# FOOTNOTES
+
+[[#Contents]]
+
+| [[🎤054 Moby Full Text Chs94-96\|PREVIOUS]] |  |  | [[🎤056 Moby Full Text Ch99\|NEXT]] |
+| --- | --- | --- | --- |
+
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+
+→ [[MOBY/index|Return to Moby-Dick Index]]
+
+---
+
+## FOOTNOTES
 
 [^1]: **Aladdin's lamp:** The magic lamp from the story of Aladdin in *One Thousand and One Nights* — rubbed to summon a genie who grants wishes. The comparison is precise and generous: the whaleman's berth, flooded with whale-oil lamplight, is a lamp of infinite wish-fulfillment. Every other sailor at sea lives in darkness; the whaleman lives in the product of his own labor, self-illuminated. Ch. 97 is three paragraphs long but carries real structural weight as the tonal answer to Ch. 96's hellfire try-works: descend from that infernal darkness and find the forecastle glowing like a shrine.
 [^2]: unvitiated = pure and uncorrupted

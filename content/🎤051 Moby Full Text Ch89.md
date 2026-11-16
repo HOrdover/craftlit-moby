@@ -11,8 +11,8 @@ date created: 2026, Jun, Monday, 12:00:00 pm
 date modified: 2026, Jun, Monday, 12:00:00 pm
 ---
 
-| [[🎤052 Moby Full Text Chs90-91\|PREVIOUS]] |     |     | [[🎤051 Moby Full Text Ch89\|NEXT]] |
-| --------------------------------------- | --- | --- | ----------------------------------- |
+| [[🎤050 Moby Full Text Ch88\|PREVIOUS]] |  |  | [[🎤052 Moby Full Text Chs90-91\|NEXT]] |
+| --- | --- | --- | --- |
 
 ## Contents
 
@@ -59,7 +59,18 @@ What are the Rights of Man and the Liberties of the World but Loose-Fish? What a
 
 -----
 
-# FOOTNOTES
+[[#Contents]]
+
+| [[🎤050 Moby Full Text Ch88\|PREVIOUS]] |  |  | [[🎤052 Moby Full Text Chs90-91\|NEXT]] |
+| --- | --- | --- | --- |
+
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+
+→ [[MOBY/index|Return to Moby-Dick Index]]
+
+---
+
+## FOOTNOTES
 
 [^1]: **States-General:** The Dutch parliament, formally the *Staten-Generaal*, the governing body of the Dutch Republic (and still the name of the Netherlands’ parliament today). The Netherlands was the dominant whaling nation of the 17th century, and its 1695 whaling code was the only attempt by any government to formally codify whale-fishery law before the American fishermen developed their own unwritten customs.
 [^2]: **Justinian’s Pandects:** The [Digest or Pandects](https://en.wikipedia.org/wiki/Digest_(Roman_law)), compiled by order of the Byzantine Emperor Justinian I (r. 527–565 CE) and completed in 533 CE — a massive 50-book distillation of centuries of Roman juristic writings, covering property, contracts, obligations, inheritance, and family law. It forms the core of the *Corpus Juris Civilis* and remains the foundation of civil law systems across Europe and Latin America to this day. Melville’s joke: the two-sentence whaling code — “A Fast-Fish belongs to the party fast to it. A Loose-Fish is fair game” — surpasses this entire edifice of Western legal thought for “terse comprehensiveness.”

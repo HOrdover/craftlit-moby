@@ -14,9 +14,8 @@ date modified: 2026, Sep, Wednesday, 2:16:33 pm
 title: FOOTNOTES
 ---
 
-| [[🎤057 Moby Full Text Ch100-101\|PREVIOUS]] |     |     | NEXT |
-| -------------------------------------------- | --- | --- | ---- |
-|                                              |     |     |      |
+| [[🎤057 Moby Full Text Ch100-101\|PREVIOUS]] |  |  | [[🎤059 Moby Full Text Chs104-105\|NEXT]] |
+| --- | --- | --- | --- |
 
 https://countercraft.substack.com/p/your-novel-should-be-more-like-moby
 
@@ -101,9 +100,19 @@ There are forty and odd vertebrae in all, which in the skeleton are not locked t
 
 **Weaving Shed — Wikipedia (explains the industrial shed layout):**  
 [https://en.wikipedia.org/wiki/Weaving_shed](https://en.wikipedia.org/wiki/Weaving_shed)
+
+[[#Contents]]
+
+| [[🎤057 Moby Full Text Ch100-101\|PREVIOUS]] |  |  | [[🎤059 Moby Full Text Chs104-105\|NEXT]] |
+| --- | --- | --- | --- |
+
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+
+→ [[MOBY/index|Return to Moby-Dick Index]]
+
 ---
 
-# FOOTNOTES
+## FOOTNOTES
 
 ## Chapter 102
 

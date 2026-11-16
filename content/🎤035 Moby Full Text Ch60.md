@@ -8,8 +8,8 @@ date created: Monday, February 16th 2026, 10:19:49 am
 date modified: Wednesday, February 25th 2026, 3:15:32 pm
 ---
 
-| [[🎤034 Moby Full Text Chs58-59\|PREVIOUS]] |     |     | [[🎤036 Moby Full Text Chs 61-63\|NEXT chapter]] |
-| ------------------------------------------- | --- | --- | ------------------------------------------------ |
+| [[🎤034 Moby Full Text Chs58-59\|PREVIOUS]] |  |  | [[🎤036 Moby Full Text Chs 61-63\|NEXT]] |
+| --- | --- | --- | --- |
 
 You may want to refer to several videos for this one if you’re not watching. the video version of this episode. One that isn't mentioned but might be of interest is a [1940-49 video on whaling.](https://teamcraftlit.slack.com/archives/C08R9317ZF0/p1771786562434039) I
 
@@ -34,7 +34,7 @@ You may want to refer to several videos for this one if you’re not watching. t
 ## Contents
 
 [[#CHAPTER 60. The Line.]]
-[[#Footnotes]]
+[[#FOOTNOTES]]
 
 ## CHAPTER 60. The Line.
 
@@ -83,6 +83,15 @@ Again: as the profound calm which only apparently precedes and prophesies of the
 ![[Pasted image 20260223105611.jpg]]
 
 These guys would not make it home with a rope coiled like that!
+
+[[#Contents]]
+
+| [[🎤034 Moby Full Text Chs58-59\|PREVIOUS]] |  |  | [[🎤036 Moby Full Text Chs 61-63\|NEXT]] |
+| --- | --- | --- | --- |
+
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+
+→ [[MOBY/index|Return to Moby-Dick Index]]
 
 ---
 

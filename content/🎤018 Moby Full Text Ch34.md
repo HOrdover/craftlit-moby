@@ -2,12 +2,12 @@
 tags: [moby-dick, full-text, shownotes, Specksynder]
 ---
 
-| [[🎤017 Moby Full Text Ch33\|PREVIOUS chapter]] |     |     | [[🎤019 Moby Full Text Ch35\|NEXT chapter]] |
-| ----------------------------------------------- | --- | --- | ----------------------------------------- |
-|                                                 |     |     |                                           |
+| [[🎤017 Moby Full Text Ch33\|PREVIOUS]] |  |  | [[🎤019 Moby Full Text Ch35\|NEXT]] |
+| --- | --- | --- | --- |
+
 ## Contents
 [[#CHAPTER 34. The Cabin-Table.]]
-[[#Footnotes]]
+[[#FOOTNOTES]]
 
 ## BJStart 06:11;59
 ## CHAPTER 34. The Cabin-Table.
@@ -36,13 +36,18 @@ In this one matter, Ahab seemed no exception to most American whale captains, wh
 
 Back to [[#Contents]]
 
-| [[🎤017 Moby Full Text Ch33\|Previous]] |     |     | [[🎤019 Moby Full Text Ch35\|NEXT chapter]] |
-| --------------------------------------- | --- | --- | ----------------------------------------- |
+[[#Contents]]
 
- ==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+| [[🎤017 Moby Full Text Ch33\|PREVIOUS]] |  |  | [[🎤019 Moby Full Text Ch35\|NEXT]] |
+| --- | --- | --- | --- |
 
-→ [[MOBY/index|Return to Moby-Dick Index]]|
-# Footnotes
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+
+→ [[MOBY/index|Return to Moby-Dick Index]]
+
+---
+
+## FOOTNOTES
 
 [^1]: the term "Dough-Boy" is more than just the usual term for baker's assistant, but implies a below-decks pallor and an unnatural whiteness (whiteness again!). The cabin-scuttle would be the narrow hole down into the cabin. And the lee quarter-boat would be the boat hung over the ship's quarter, or sternward part of the side, on the leeward (protected from the wind) side. (Introduced in chapter 29.)
 [^2]: lee quarter-boat: Two whaleboats, one on each side, hang from the ship’s quarters (the sections of the sides near the stern). Ahab sits in the one that is at the time on the lee side, sheltered from the wind and using a sextant to take the standard noon sighting of the sun, which allows him to calculate the ship’s latitude.

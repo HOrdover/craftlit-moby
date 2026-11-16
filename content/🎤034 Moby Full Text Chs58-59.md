@@ -9,16 +9,18 @@ tags:
   - lowering
 date created: Monday, February 16th 2026, 10:21 am
 ---
+
 # NEXT WEEK I NEED TO HAVE SI!!!!
 
-| [[🎤032 Moby Full Text Chs52-54\|PREVIOUS]] |     |     | [[034 Moby Full Text Ch 58\|NEXT chapter]] |
-| ------------------------------------------- | --- | --- | ------------------------------------------ |
+| [[🎤033 Moby Full Text Chs55-57\|PREVIOUS]] |  |  | [[🎤035 Moby Full Text Ch60\|NEXT]] |
+| --- | --- | --- | --- |
+
 You may want to refer to **[the Pequod's Map](http://www.powermobydick.com/images/Path_of_Pequod_full.jpg)** for this one
 
 ## Contents
 [[#CHAPTER 58. Brit.]]
 [[#CHAPTER 59. Squid.]]
-[[#Footnotes]]
+[[#FOOTNOTES]]
 
 ## CHAPTER 58. Brit.[^1]
 
@@ -80,6 +82,18 @@ By some naturalists who have vaguely heard rumors of the mysterious creature, he
 ---
 ![[Pasted image 20260216114456.png]]
 (a) Giant Squid (ew), (b) Colossal Squid, FFS - those spikes ROTATE!!! 
+
+[[#Contents]]
+
+| [[🎤033 Moby Full Text Chs55-57\|PREVIOUS]] |  |  | [[🎤035 Moby Full Text Ch60\|NEXT]] |
+| --- | --- | --- | --- |
+
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+
+→ [[MOBY/index|Return to Moby-Dick Index]]
+
+---
+
 ## FOOTNOTES
 
 [^1]: Brit - not a kelp bed. Instead, a floating meadow of little crustaceans that Right Whales eat through their [baleen](https://youtube.com/shorts/tVmd4xwzqY4?si=IqQL109sUmWCdHT3).
@@ -101,4 +115,4 @@ By some naturalists who have vaguely heard rumors of the mysterious creature, he
 [^17]: his only food: The sperm whale does feed on large, deep-water squid, but not exclusively on the giant squid.
 [^18]: [Kraken](https://en.wikipedia.org/wiki/Kraken) - legendary Norwegian sea monster, many think the association is, indeed, to Giant Squids (which, seriously, are terrifying—particularly so with the [Colossal Squid](https://www.tepapa.govt.nz/discover-collections/read-watch-play/colossal-squid/anatomy-colossal-squid/arms-and-tentacles))
 [^19]: Bishop Pontoppodan: [Erik Pontoppidan](http://en.wikipedia.org/wiki/Erik_Pontoppidan) (1698-1764), bishop of Bergen, Norway, who wrote about krakens in his natural history of Norway and said their weere the size of a floating island.
-[^20]: [Anak](https://en.wikipedia.org/wiki/Anak) a biblical giant; According to the [Book of Numbers](https://en.wikipedia.org/wiki/Book_of_Numbers "Book of Numbers"), Anak was a forefather of the [Anakim](https://en.wikipedia.org/wiki/Anakim "Anakim"), a [Rephaite](https://en.wikipedia.org/wiki/Rephaite "Rephaite") tribe according to [Deuteronomy 2:11](https://bible.oremus.org/?passage=Deuteronomy%202:11&version=nrsv).  In their report, ten of the twelve Israelite spies associated the Anakim with the [Nephilim](https://en.wikipedia.org/wiki/Nephilim "Nephilim") of [Genesis 6:1–4](https://bible.oremus.org/?passage=Genesis%206:1%E2%80%934&version=nrsv). 
+[^20]: [Anak](https://en.wikipedia.org/wiki/Anak) a biblical giant; According to the [Book of Numbers](https://en.wikipedia.org/wiki/Book_of_Numbers), Anak was a forefather of the [Anakim](https://en.wikipedia.org/wiki/Anakim), a [Rephaite](https://en.wikipedia.org/wiki/Rephaite) tribe according to [Deuteronomy 2:11](https://bible.oremus.org/?passage=Deuteronomy%202:11&version=nrsv).  In their report, ten of the twelve Israelite spies associated the Anakim with the [Nephilim](https://en.wikipedia.org/wiki/Nephilim) of [Genesis 6:1–4](https://bible.oremus.org/?passage=Genesis%206:1%E2%80%934&version=nrsv). 

@@ -10,8 +10,8 @@ date created: Monday, April 27th 2026, 10:19:49 am
 date modified: Monday, April 27th 2026, 10:15:32 am
 ---
 
-| [[🎤042 Moby Full Text Ch74-75]] |     |     | [[🎤044 Moby Full Text Ch79-80\|NEXT]] |
-| -------------------------------- | --- | --- | -------------------------------------- |
+| [[🎤042 Moby Full Text Ch74-75\|PREVIOUS]] |  |  | [[🎤044 Moby Full Text Ch79-80\|NEXT]] |
+| --- | --- | --- | --- |
 
 [Silk Reeling](https://youtube.com/shorts/yJWg07Mm9ts?si=WH_DeyvnFeQpfyf2) video
 Where I learned how [wadding was used with a musket](https://youtu.be/xCrscZljkwc?si=KNhSDOGPOo6YjmLv)
@@ -85,7 +85,18 @@ But, peradventure, it may be sagaciously urged, how is this? We thought the tiss
 
 Now, had Tashtego perished in that head, it had been a very precious perishing; smothered in the very whitest and daintiest of fragrant spermaceti; coffined, hearsed, and tombed in the secret inner chamber and sanctum sanctorum[^27] of the whale. Only one sweeter end can readily be recalled—the delicious death of an Ohio honey-hunter, who seeking honey in the crotch of a hollow tree, found such exceeding store of it, that leaning too far over, it sucked him in, so that he died embalmed. How many, think ye, have likewise fallen into Plato’s honey head, and sweetly perished there?
 
-# Footnotes
+[[#Contents]]
+
+| [[🎤042 Moby Full Text Ch74-75\|PREVIOUS]] |  |  | [[🎤044 Moby Full Text Ch79-80\|NEXT]] |
+| --- | --- | --- | --- |
+
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+
+→ [[MOBY/index|Return to Moby-Dick Index]]
+
+---
+
+## FOOTNOTES
 
 [^1]: Indiamen: merchant ships used in trade with India
 [^2]: Wad - here's how I learned about [wadding for a gun](https://youtu.be/oIpLojP8WRw?si=e_6WnPdIAML603tg&t=71))

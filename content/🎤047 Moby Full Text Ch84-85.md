@@ -12,8 +12,8 @@ title: Footnotes
 date modified: Sunday, May 24th 2026, 4:23:25 pm
 ---
 
-| [[🎤046 Moby Full Text Ch82-83\|PREVIOUS]] |     |     | [[🎤048 Moby Full Text Ch86\|NEXT]] |     |
-| ------------------------------------------ | --- | --- | ----------------------------------- | --- |
+| [[🎤046 Moby Full Text Ch82-83\|PREVIOUS]] |  |  | [[🎤048 Moby Full Text Ch86\|NEXT]] |
+| --- | --- | --- | --- |
 
 ## Contents
 
@@ -69,9 +69,18 @@ Still, we can hypothesize, even if we cannot prove and establish. My hypothesis 
 
 And how nobly it raises our conceit of the mighty, misty monster, to behold him solemnly sailing through a calm tropical sea; his vast, mild head overhung by a canopy of vapor, engendered by his incommunicable contemplations, and that vapor—as you will sometimes see it—glorified by a rainbow, as if Heaven itself had put its seal upon his thoughts. For, d'ye see, rainbows do not visit the clear air; they only irradiate vapor. And so, through all the thick mists of the dim doubts in my mind, divine intuitions now and then shoot, enkindling my fog with a heavenly ray. And for this I thank God; for all have doubts; many deny; but doubts or denials, few along with them, have intuitions. Doubts of all things earthly, and intuitions of some things heavenly; this combination makes neither believer nor infidel, but makes a man who regards them both with equal eye.
 
+[[#Contents]]
+
+| [[🎤046 Moby Full Text Ch82-83\|PREVIOUS]] |  |  | [[🎤048 Moby Full Text Ch86\|NEXT]] |
+| --- | --- | --- | --- |
+
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+
+→ [[MOBY/index|Return to Moby-Dick Index]]
+
 ---
 
-# FOOTNOTES
+## FOOTNOTES
 
 [^1]: **Cleopatra's barges from Actium:** The [Battle of Actium](https://en.wikipedia.org/wiki/Battle_of_Actium) (31 BCE) was the decisive naval engagement between Octavian (later Augustus Caesar) and the combined forces of Mark Antony and Cleopatra VII. When Cleopatra's fleet unexpectedly broke from the battle and fled, Antony abandoned his own forces to follow her—sealing their defeat and Octavian's rise as Rome's first emperor. Melville's readers would have known the story from Shakespeare's *Antony and Cleopatra* as much as from history. The image of those magnificent, gilded barges fleeing in disordered rout makes a vivid (and darkly comic) parallel for panicked whales.
 [^2]: **Pitchpoling:** The technique of hurling a long, lightweight lance—approximately 10–12 feet, with a retrieving rope (the "warp") attached—at a fleeing whale that cannot be approached closely enough to harpoon in the conventional way. The lance was thrown in a high arc ("pitched") and was light enough to be retrieved and thrown again. Unlike the harpoon, which was meant to embed and hold, the lance was purely a killing weapon aimed at the whale's vital organs. It required exceptional balance and arm strength thrown from a violently moving boat.

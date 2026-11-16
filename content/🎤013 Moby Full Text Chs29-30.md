@@ -2,13 +2,13 @@
 tags: [moby-dick, full-text, shownotes, Ahab, Stubb, pipe, psychology, foreshadowing]
 ---
 
+| [[🎤012 Moby Full Text Chs26-28\|PREVIOUS]] |  |  | [[🎤014 Moby Full Text Ch31\|NEXT]] |
+| --- | --- | --- | --- |
 
-[[🎤012 Moby Full Text Chs26-28|PREVIOUS chapter]]                                  [[🎤014 Moby Full Text Ch31|NEXT chapter]]     
- 
 ## Contents
 - [[#CHAPTER 29. Enter Ahab; to Him, Stubb.]]
 - [[#CHAPTER 30. The Pipe.]]
-- [[#Footnotes]]
+- [[#FOOTNOTES]]
 
 ## 5:12:50
 ## CHAPTER 29. Enter Ahab; to Him, Stubb.[^1]
@@ -46,15 +46,16 @@ He tossed the still lighted pipe into the sea. The fire hissed in the waves; the
 
 [[#Contents]]
 
-[[🎤012 Moby Full Text Chs26-28|PREVIOUS chapter]]                                  [[🎤014 Moby Full Text Ch31|NEXT chapter]]     
- 
-  
+| [[🎤012 Moby Full Text Chs26-28\|PREVIOUS]] |  |  | [[🎤014 Moby Full Text Ch31\|NEXT]] |
+| --- | --- | --- | --- |
+
 ==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
 
-→ [Return to Moby-Dick Index](🧠-Index_of_MOBY)
+→ [[MOBY/index|Return to Moby-Dick Index]]
 
 ---
-# Footnotes
+
+## FOOTNOTES
 
 [^1]: This is supposed to be a stage direction - Ahab enters then Stubb goes to him. This will connect to [Ch. 33]([[Moby - Cross-chapter References]]) when we get there. It’s Melville adding to the Drama that is Ahab - Drama and stature as a tragic hero - like in a Greek Tragedy. Hubris and all. Or like Shakespeare, who is alluded to several times in this chapter. Stubb gets a big Hamlet-like monologue here that says as much about himself as about Ahab.
 [^2]: In Equador, the weather there is… well, the same weather as it always is. Apparently it was called “the City of Eternal Spring”...which isn’t the first thing I think of when “August” comes to mind, but… ¯\(ツ)/¯

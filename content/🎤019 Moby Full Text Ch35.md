@@ -3,14 +3,16 @@ tags: [moby-dick, full-text, shownotes, Specksynder]
 ---
 
 
+
 - PEQUOD MAP charted chapter by chapter
 - [YouTubers climb Masthead](https://youtu.be/_IrJ8YHpSQ0?t=1643&si=tC2RbLooqkCekQeF) but -- the kind you’d see on a naval vessel 
 
-| [[🎤018 Moby Full Text Ch34\|PREVIOUS chapter]] |     |     | [[🎤020 Moby Full Text Ch36\|NEXT chapter]] |
-| ----------------------------------------------- | --- | --- | ----------------------------------------- |
+| [[🎤018 Moby Full Text Ch34\|PREVIOUS]] |  |  | [[🎤020 Moby Full Text Ch36\|NEXT]] |
+| --- | --- | --- | --- |
+
 ## Contents
 [[#CHAPTER 35. The Mast-Head.]]
-[[#Footnotes]]
+[[#FOOTNOTES]]
 
 ## CHAPTER 35. The Mast-Head.
 
@@ -55,14 +57,18 @@ There is no life in thee, now, except that rocking life imparted by a gently rol
 - *Melville’s comic paraphrase of Scoresby’s description of his father’s crow’s-nest invention (vol. 2, ch. 4, 202-205) is not a parody, satire, or mockery (as Vincent urges, 130-135) but a good-humored, tongue-in-cheek tweaking of Scoresby’s over-attention to what is irrelevant or “charmingly circumstantial.” (See, for instance, “Arctic snow crystals” in Ch. 56.) Melville integrates direct quotes — “summit of the mast” and “resistance of the water” — into his paraphrase, which has Junior claiming his father’s invention as his own. Melville cannot resist adding amenities to the Scoresby invention by turning the top mast shelter for freezing lookouts into a cozy gentleman’s resort, equipped with umbrellas and a hip flask for warming the inner self. Equally amusing is the image of Scoresby “popping off” a few narwhals from his high perch in reference to Scoresby’s more solemn recording of the practice in a footnote. Humor aside, Melville maintains his “love [for] the brave, the honest, and learned Captain.” For Melville’s comic nicknames, see “Fogo Von Slack” (Ch. 92) and “Dr. Snodhead” (Ch. 102). For Scoresby as a source, see the entry for him in “Extracts.” See also additional citations in Chs. 32, 41, 55, 56, and 103.* (from Melville Electronic Library.Org
 Back to [[#Contents]]
 
-| [[🎤018 Moby Full Text Ch34\|Previous]] |     |     | [[🎤020 Moby Full Text Ch36\|NEXT chapter]] |
-| --------------------------------------- | --- | --- | ------------------------------------------- |
+[[#Contents]]
 
- ==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+| [[🎤018 Moby Full Text Ch34\|PREVIOUS]] |  |  | [[🎤020 Moby Full Text Ch36\|NEXT]] |
+| --- | --- | --- | --- |
 
-→ [[MOBY/index|Return to Moby-Dick Index]]|
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
 
-# Footnotes
+→ [[MOBY/index|Return to Moby-Dick Index]]
+
+---
+
+## FOOTNOTES
 
 [^1]: **Skysail-poles** are the highest segment of each mast supporting the sky-sails. These sails are only raised during good weather.
 [^2]: write about to figure out an issue

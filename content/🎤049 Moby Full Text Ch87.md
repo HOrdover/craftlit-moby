@@ -10,8 +10,8 @@ date created: 2026, Jun, Sunday, 12:00:00 pm
 date modified: 2026, Jun, Sunday, 12:00:00 pm
 ---
 
-| [[🎤048 Moby Full Text Ch86\|PREVIOUS]] |     |     | [[🎤052 Moby Full Text Chs90-91\|NEXT]] |
-| --------------------------------------- | --- | --- | ----------------------------------- |
+| [[🎤048 Moby Full Text Ch86\|PREVIOUS]] |  |  | [[🎤050 Moby Full Text Ch88\|NEXT]] |
+| --- | --- | --- | --- |
 
 ## Contents
 
@@ -105,7 +105,18 @@ The result of this lowering was somewhat illustrative of that sagacious saying i
 
 -----
 
-# FOOTNOTES
+[[#Contents]]
+
+| [[🎤048 Moby Full Text Ch86\|PREVIOUS]] |  |  | [[🎤050 Moby Full Text Ch88\|NEXT]] |
+| --- | --- | --- | --- |
+
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+
+→ [[MOBY/index|Return to Moby-Dick Index]]
+
+---
+
+## FOOTNOTES
 
 [^1]: **Peninsula of Malacca:** The Malay Peninsula, comprising the southern section of modern Thailand, peninsular Malaysia, and Singapore. MEL notes that Melville’s “Birmah” is Burma, now Myanmar; “Bally” is Bali. The whole opening geography is accurate — Melville knew his charts. The peninsula is separated from Sumatra by the Strait of Malacca, one of the world’s most strategically significant waterways from antiquity through the present.
 [^2]: **Sally-ports:** Openings in a fortification through which troops may make a sudden offensive charge (a “sally”). Melville is using the military architecture metaphor deliberately — the straits are gaps in Asia’s defensive wall, through which the “all-grasping western world” pours in.

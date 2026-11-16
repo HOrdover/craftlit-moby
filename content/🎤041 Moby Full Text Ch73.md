@@ -12,89 +12,15 @@ date created: Monday, April 6th 2026, 10:19:49 am
 date modified: Monday, April 6th 2026, 10:15:32 am
 ---
 
-| [[🎤040 Moby Full Text Ch72\|PREVIOUS]] |     |     | [[🎤042 Moby Full Text Ch74-75\|NEXT]] |
-| --------------------------------------- | --- | --- | -------------------------------------- |
-
-JK POST IN DISCORD - re: Sperm Whale Birth
-
-BACK TO EPISTOMOLOGY 
-
-Epistemology (ih-pis-tuh-MAH-luh-jee) is a big word that basically means 
-**"**==**thinking about thinking**==**"** or **"how do we know what we know?"** 
-
-It is a branch of philosophy, which is the study of big questions about life. Epistemology doesn't ask "Is the sky blue?" Instead, it asks: **"How do you know the sky is blue?"** 
-
-Here is how to break it down:
-1. What is Knowledge?
-Imagine you say, "I know there is a monster under my bed."
-
-- Is that _really_ knowledge?
-- Or is it just a belief?
-- Epistemology helps us figure out the difference between guessing and truly knowing something. 
-
-2. How Do We Get Knowledge?
-We get information in different ways, and epistemology investigates which ways are trustworthy. So "I know there is a monster under my bed"—HOW can you know if you know or if it's a belief.: 
-- **Using our senses:** You can LOOK (know the stove is hot because you felt it (or saw it was on).)
-- **Using logic/reasoning:** You can REASON - If monsters are real, surely there would be documented proof of their under-the-bed existence by now. There is no documented evidence, therefore it's logical to know they aren't real (know that just by thinking about it in your head.)
-- **Testimony (Others):** Everyone I know and trust TELLS me Monsters aren't real, plus no trustworthy, well-researched books claim to have proof they're real either...  (You know Paris is in France because a teacher or book told you.)
-
-3. The "Why" Questions (Justification)
-Epistemologists (the people who study this) want to know if you have **good reasons** for what you believe. 
-
-- If you say, "It is raining," can you show me a wet umbrella? That’s asking for **justification**.
-- If you say, "I believe it's going to rain because my knee itches," that is probably not strong evidence (not justification). 
-
-4. Why Does It Matter?
-Epistemology helps us be careful thinkers so we don't believe everything we hear. 
-It helps us:
-- Distinguish between real news and fake news.
-- Understand how science works (experiments and proof).
-- Decide if we can trust what we see in movies or video games. 
-
-**In short:** Epistemology is being a detective for your own brain, asking _"Are you sure about that?"_ and _"How can you prove it?"_.
-
-b/c to Ishmael, philosophy is personal therapy *(next week Spinoza vs Plato)*
-
-| Locke (1632-1704)           |                                                                              Kant (1724-1804) |
-| :-------------------------- | --------------------------------------------------------------------------------------------: |
-| Blank Slate (Tabula Rasa)   |                                                                     “transcendental idealist” |
-| We learn through experience | experiences, yes BUT mind uses *a priori* concepts to organize new (experiential) infornation |
-| Sensation/senses            |                                                                            Mind’s active role |
-
-- 1849-50 Melville Toured England Germany France and talked a LOTTA philosophy with a lotta experts.
-- Gamboge - ***do paint demo with all Gamboges you can find***- semi-transparent deep saffron to mustard yellow pigment
-- George Walker “Three Spaniards” 1800s publication - CODE FOR A COCK & BULL STORY
-- Beelzebub (see ch 50)
-- Trimming boat (vs trimming sails)
-
-POST
-They're only supposed to get Sperm Whales - why go after a Right Whale? - to balance the ship while they work.
-
-HOLY CRAP - whale going UNDER the Pequod!
-
-OAKUM to stuff in his boots (b/c hooves HA!)
-
-- Laplandish - Supernatural/Sami
-
-| right whale | sperm whale |
-| :---------- | ----------: |
-| Labord      |   starboard |
-
-Stubb says Soul = Silver watch (not even GOLD)
-
-BLAST HIM was D___n Him in British version
-
-EPISTEMOLOGY 
-
-END WITH PYTHON SONG
+| [[🎤040 Moby Full Text Ch72\|PREVIOUS]] |  |  | [[🎤042 Moby Full Text Ch74-75\|NEXT]] |
+| --- | --- | --- | --- |
 
 ## Contents
-
 [[#CHAPTER 73. Stubb and Flask kill a Right Whale; and Then Have a Talk over Him.]]
-
+[[#Non-footnote Notes]]
 [[#FOOTNOTES]]
 
-## ## CHAPTER 73. Stubb and Flask kill a Right Whale; and Then Have a Talk over Him.
+## CHAPTER 73. Stubb and Flask kill a Right Whale; and Then Have a Talk over Him.
 
 It must be borne in mind that all this time we have a Sperm Whale’s prodigious head hanging to the Pequod’s side. But we must let it continue hanging there a while till we can get a chance to attend to it. For the present other matters press, and the best we can do now for the head, is to pray heaven the tackles may hold.
 
@@ -185,6 +111,8 @@ Meantime, Fedallah was calmly eyeing the right whale’s head, and ever and anon
 
 ---
 
+## Non-footnote Notes
+
 “The English expression also appeared in the early 17th century. Its original forms were **_to talk of_** _a cock and_ _a_ **_bull_**, meaning **to tell a long rambling, idle story**, and **_a story of a cock and a bull_**, meaning **tedious, disconnected or misleading talk**.
 
 It is first attested in _The Anatomy of Melancholy_. What it is, with all the kinds causes, symptomes, prognostickes, & seuerall cures of it_ (first published in 1621), written by the English scholar Robert Burton (1577-1640) under the pen name of Democritus Junior:
@@ -199,11 +127,18 @@ https://wordhistories.net/2017/03/08/cock-and-bull/
 
 **LOCKE /KANT - more from Melville Electronic Library:** Locke’s head . . . Kant’s: The arguments of English empiricist John Locke 1632-1704, who held that human knowledge is produced by sense experience, were challenged by German idealist Immanuel Kant 1724-1804, for whom knowledge was shaped by innate forms of mind. Ishmael suggests that one is "sorely strained" to reconcile these concepts. At the end of the following chapter, the opposition is changed to Stoicism versus the Platonism of Baruch Spinoza 1632-1677. Melville had read these philosophers and had discussed contemporary philosophy in depth with experts during his 1849–50 tour of England, Germany, and France (see NN Journals).
 
-Table of [[#Contents]]
+[[#Contents]]
+
+| [[🎤040 Moby Full Text Ch72\|PREVIOUS]] |  |  | [[🎤042 Moby Full Text Ch74-75\|NEXT]] |
+| --- | --- | --- | --- |
+
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+
+→ [[MOBY/index|Return to Moby-Dick Index]]
 
 ---
 
-## FOOTNOTE
+## FOOTNOTES
 
 [^1]: Brit - as seen in Ch 45 *The Affidavit*, and Ch 58 *Brit*,  is the yellow plankton-y stuff floating on the water, eaten by Right Whales, etc.
 [^2]: Three rods: 18 feet

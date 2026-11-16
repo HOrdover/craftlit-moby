@@ -10,8 +10,8 @@ date created: 2026, May, Sunday, 8:13:21 pm
 date modified: 2026, Jun, Monday, 2:09:50 pm
 ---
 
-| [[🎤047 Moby Full Text Ch84-85\|PREVIOUS]] |     |     | [[media/604180ff-3f37-49da-8b25-5c4140ca4c97.jpg\|NEXT]] |
-| ------------------------------------------ | --- | --- | -------------------------------------------------------- |
+| [[🎤047 Moby Full Text Ch84-85\|PREVIOUS]] |  |  | [[🎤049 Moby Full Text Ch87\|NEXT]] |
+| --- | --- | --- | --- |
 
 ## Contents
 
@@ -58,9 +58,18 @@ Thou shalt see my back parts, my tail, he seems to say, but my face shall not be
 
 > §_Though all comparison in the way of general bulk between the whale and the elephant is preposterous, inasmuch as in that particular the elephant stands in much the same respect to the whale that a dog does to the elephant; nevertheless, there are not wanting some points of curious similitude; among these is the spout. It is well known that the elephant will often draw up water or dust in his trunk, and then elevating it, jet it forth in a stream._
 
+[[#Contents]]
+
+| [[🎤047 Moby Full Text Ch84-85\|PREVIOUS]] |  |  | [[🎤049 Moby Full Text Ch87\|NEXT]] |
+| --- | --- | --- | --- |
+
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+
+→ [[MOBY/index|Return to Moby-Dick Index]]
+
 ---
 
-# FOOTNOTES
+## FOOTNOTES
 
 [^1]: **The bird that never alights:** The [Bird of Paradise](https://en.wikipedia.org/wiki/Bird-of-paradise) (_Paradisaeidae_), tropical birds native to New Guinea and nearby islands. Early European specimens arrived in Europe already dried and with their feet removed for preservation, leading naturalists and poets for generations to believe the birds had no feet and therefore could never land — that they lived their entire lives on the wing, descending to earth only at death. This legend made them a stock image of unattainable celestial beauty in European poetry and natural philosophy. The poetic shorthand "the bird that never alights" would have been immediately recognizable to Melville's readers. Ishmael is modestly demoting himself from the celestial tradition — the soft antelope eye, the ethereal bird — to something more practical and unsung: a tail.
 [^2]: **Old Roman walls / thin course of tiles:** A real feature of Roman construction called _opus mixtum_ or _opus vittatum_ — alternating courses of brick (or tile) and cut stone that dramatically increase a wall's resistance to shear and lateral stress. The technique is visible in ruins throughout Europe and the Mediterranean. Melville's analogy is structurally precise: the whale's tail cross-fibers function exactly like those binding tile courses, turning a stack of layers into a unified, shock-resistant whole.
@@ -69,7 +78,7 @@ Thou shalt see my back parts, my tail, he seems to say, but my face shall not be
 [^5]: **Angelo:** [Michelangelo Buonarroti](https://en.wikipedia.org/wiki/Michelangelo) (1475–1564). The passage is a sly jab at soft, effeminate Renaissance painting of Christ — Melville's Michelangelo, who painted God the Father as a muscular elder in the Sistine Chapel, is contrasted favorably with the unnamed "Italian pictures" that render Jesus as delicate and submissive. For Melville, spiritual power and physical robustness go together. This is also quietly consistent with his resistance to passive, suffering Christianity throughout the novel.
 [^6]: God is buff. Jesus less so.
 [^7]: **Lobtailing:** When a whale lifts its flukes out of the water and slaps them repeatedly against the surface, creating an enormous report. Cetologists today still use the term. The exact behavioral purpose is debated — it may function as a warning, a communication signal, or simply play.
-[^8]: **Peaking flukes:** The behavior now commonly called "fluking" or a "fluke-up dive" — when a whale raises its entire tail stock and flukes vertically out of the water before a deep dive. In modern whale watching this is the iconic image; individual whales are identified by the unique patterns on the underside of their flukes, exactly as the Goodreads commenter in the Ch. 86 discussion noted about humpback whale ID (worth mentioning if it fits your B-block).
+[^8]: **Peaking flukes:** The behavior now commonly called "fluking" or a "fluke-up dive" — when a whale raises its entire tail stock and flukes vertically out of the water before a deep dive. In modern whale watching this is the iconic image; individual whales are identified by the unique patterns on the underside of their flukes.
 [^9]: **Darmonodes' elephant:** The source is [Plutarch's _Moralia_](https://en.wikipedia.org/wiki/Moralia), specifically the essay "Whether Water-Animals or Land-Animals are More Clever." In Plutarch's original, an elephant belonging to the grammarian Aristophanes of Alexandria would visit the flower market, gently take nosegays with its trunk, and present them to young women. The name "Darmonodes" is not in Plutarch — scholars think Melville either picked up the name from Montaigne (who retells the story), or conflated it with another classical reference. The identity of Darmonodes remains unresolved. "Zones" here means waistbands or girdles, not geographical zones — the elephant caressed the women's waists.
 [^10]: **Isaiah:** The [Book of Isaiah](https://www.blueletterbible.org/kjv/isa/6/1/s_685001), particularly the vision in chapter 6 where Isaiah sees the Lord enthroned, surrounded by seraphim (six-winged fiery archangels) crying "Holy, holy, holy." The paired reference — Dante's devils or Isaiah's archangels — is Melville's point about the indeterminacy of sublime experience: the same sight can be read as infernal or celestial depending entirely on your frame of mind.
 [^11]: **Persia, the home of the fire worshippers:** [Zoroastrianism](https://en.wikipedia.org/wiki/Zoroastrianism), the ancient Persian religion founded by the prophet Zoroaster, in which fire is the central sacred symbol of the divine. Fire temples kept eternal flames. Melville returns to Zoroastrianism repeatedly — it's one of the novel's persistent theological reference points, particularly around Ahab's relationship to fire.

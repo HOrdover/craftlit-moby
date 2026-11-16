@@ -11,8 +11,8 @@ date created: Sunday, February 8th 2026, 1:58:10 pm
 date modified: Monday, February 9th 2026, 2:06:32 pm
 ---
 
-| [[🎤032 Moby Full Text Chs52-54\|PREVIOUS]] |     |     | [[034 Moby Full Text Ch 58\|NEXT chapter]] |
-| ------------------------------------------- | --- | --- | ------------------------------------------ |
+| [[🎤032 Moby Full Text Chs52-54\|PREVIOUS]] |  |  | [[🎤034 Moby Full Text Chs58-59\|NEXT]] |
+| --- | --- | --- | --- |
 
 ## Contents
 
@@ -221,7 +221,18 @@ Jeremy Bentham in his box.
 
 And at a meeting
 
-# Footnotes
+[[#Contents]]
+
+| [[🎤032 Moby Full Text Chs52-54\|PREVIOUS]] |  |  | [[🎤034 Moby Full Text Chs58-59\|NEXT]] |
+| --- | --- | --- | --- |
+
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+
+→ [[MOBY/index|Return to Moby-Dick Index]]
+
+---
+
+## FOOTNOTES
 
 [^1]: Saladin: [Salah al-Din Yusuf Ibn Ayyub](http://en.wikipedia.org/wiki/Saladin) (c. 1138-1193), ruler of Egypt and Syria who recaptured Jerusalem from European Crusaders
 [^2]: [St. George:](http://en.wikipedia.org/wiki/St._George) a Roman soldier of the third century A.D. who is venerated as a martyr
@@ -238,7 +249,7 @@ And at a meeting
 [^13]: Hump, thus Richard
 [^14]: Just like dinosaur skeletons don't show us their skin (though some fossils do). We're a LITTLE more sophisticated now and can somewhat calculate how much weight the animals were carrying and where they carried it, but still...
 [^15]: Jeremy Bentham is famous for having his **own skeleton** preserved, dressed in his clothes, and displayed as an "auto-icon".  Upon his death in 1832, Bentham requested his body be dissected for scientific research and then preserved as an "auto-icon"—a seated, clothed figure intended to be present at meetings of his friends and followers.
-[^16]: Ambroise Louis Garneray (1783–1857), who had a career as a [corsair](http://en.wikipedia.org/wiki/French_corsairs "French corsairs") before becoming a painter and writer.
+[^16]: Ambroise Louis Garneray (1783–1857), who had a career as a [corsair](http://en.wikipedia.org/wiki/French_corsairs) before becoming a painter and writer.
 [^17]: chimney - the whale's spout
 [^18]: H. Durand: the French painter [Jean Baptiste Henri Durand-Brager](https://en.wikipedia.org/wiki/Jean-Baptiste_Henri_Durand-Brager) (1814-1879)
 [^19]: [Wapping:](http://en.wikipedia.org/wiki/Wapping) a part of London by the docks

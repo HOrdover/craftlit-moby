@@ -9,8 +9,8 @@ date created: Monday, May 4th 2026, 10:19:49 am
 date modified: Monday, May 4th 2026, 10:15:32 am
 ---
 
-| [[🎤043 Moby Full Text Ch76-78\|Previous]] |     |     | [[🎤045 Moby Full Text Ch81\|NEXT]] |
-| ------------------------------------------ | --- | --- | ----------------------------------- |
+| [[🎤043 Moby Full Text Ch76-78\|PREVIOUS]] |  |  | [[🎤045 Moby Full Text Ch81\|NEXT]] |
+| --- | --- | --- | --- |
 
 ## Contents
 
@@ -48,7 +48,18 @@ Apply this spinal branch of phrenology to the Sperm Whale. His cranial cavity is
 
 But leaving this hint to operate as it may with the phrenologists, I would merely assume the spinal theory for a moment, in reference to the Sperm Whale’s hump. This august hump, if I mistake not, rises over one of the larger vertebræ, and is, therefore, in some sort, the outer convex mould of it. From its relative situation then, I should call this high hump the organ of firmness or indomitableness in the Sperm Whale. And that the great monster is indomitable,[^28] you will yet have reason to know.
 
-# Footnotes
+[[#Contents]]
+
+| [[🎤043 Moby Full Text Ch76-78\|PREVIOUS]] |  |  | [[🎤045 Moby Full Text Ch81\|NEXT]] |
+| --- | --- | --- | --- |
+
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+
+→ [[MOBY/index|Return to Moby-Dick Index]]
+
+---
+
+## FOOTNOTES
 
 [^1]: [Physiognomist:](http://en.wikipedia.org/wiki/Physiognomy) a pseudo-scientist who seeks clues to a person's character by studying their face
 [^2]: [Phrenologist:](http://en.wikipedia.org/wiki/Phrenology) a pseudo-scientist who seeks clues to a person's character by studying the shape of their skull

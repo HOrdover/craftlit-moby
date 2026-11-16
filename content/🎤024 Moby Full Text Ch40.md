@@ -2,10 +2,8 @@
 tags: [moby-dick, full-text, shownotes, Specksynder]
 ---
 
-
-| [[🎤020 Moby Full Text Ch36\|Previous]] |     |     | [[🎤022 Moby Full Text Ch36\|NEXT chapter]] |
-| --------------------------------------- | --- | --- | ------------------------------------------- |
-
+| [[🎤023 Moby Full Text Ch39\|PREVIOUS]] |  |  | [[🎤025 Moby Full Text Ch41\|NEXT]] |
+| --- | --- | --- | --- |
 
 If you feel a Shanty in your bones: [***Whaling and Sailing Songs from the days of Moby Dick*** sung by Paul Clayton](https://youtu.be/rFwGD61Z_ZQ?si=q7ckipsiEaXxwBgT)
 
@@ -130,8 +128,18 @@ ALL. The squall! the squall! jump, my jollies! (_They scatter_.)
 
 PIP (_shrinking under the windlass_). Jollies? Lord help such jollies! Crish, crash! there goes the jib-stay![^46] Blang-whang! God! Duck lower, Pip, here comes the royal yard![^47] It’s worse than being in the whirled woods, the last day of the year! Who’d go climbing after chestnuts now? But there they go, all cursing, and here I don’t. Fine prospects to ’em; they’re on the road to heaven. Hold on hard! Jimmini, what a squall! But those chaps there are worse yet—they are your white squalls,[^48] they. White squalls? white whale, shirr! shirr! Here have I heard all their chat just now, and the white whale—shirr! shirr!—but spoken of once! and only this evening—it makes me jingle all over like my tambourine—that anaconda of an old man[^49] swore ’em in to hunt him! Oh, thou big white God aloft there somewhere in yon darkness, have mercy on this small black boy down here; preserve him from all men that have no bowels to feel fear!
 
+[[#Contents]]
+
+| [[🎤023 Moby Full Text Ch39\|PREVIOUS]] |  |  | [[🎤025 Moby Full Text Ch41\|NEXT]] |
+| --- | --- | --- | --- |
+
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+
+→ [[MOBY/index|Return to Moby-Dick Index]]
+
 ---
-# Footnotes
+
+## FOOTNOTES
 
 [^1]: Foresail: the principal sail on the mast nearest the front of a ship
 [^2]: The history of the song - oh my goodness! See below.

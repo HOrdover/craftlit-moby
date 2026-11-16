@@ -12,8 +12,8 @@ date created: Monday, March 30th 2026, 10:19:49 am
 date modified: Monday, March 30th 2026, 10:15:32 am
 ---
 
-| [[🎤039 Moby Full Text Ch71\|PREVIOUS]] |     |     | [[media/604180ff-3f37-49da-8b25-5c4140ca4c97.jpg\|NEXT]] |
-| --------------------------------------- | --- | --- | -------------------------------------------------------- |
+| [[🎤039 Moby Full Text Ch71\|PREVIOUS]] |  |  | [[🎤041 Moby Full Text Ch73\|NEXT]] |
+| --- | --- | --- | --- |
 
 ## Contents
 
@@ -74,9 +74,18 @@ When Stubb reappeared, he came with a dark flask in one hand, and a sort of tea-
 - **Safety Matches (1844):**: Invented by Gustaf Erik Pasch in Sweden, these improved safety by using red phosphorus. The key, stable ingredients were placed on the match head, but the necessary friction agent (red phosphorus) was placed _only_ on the side of the box, meaning they would not ignite accidentally, notes this SwedeninManila post on Facebook. 
 _Note: Before 1805, sulfur-tipped "spunks" were used not to _start_ a fire, but only to _transfer_ a flame from a fireplace_
 
---- 
+[[#Contents]]
 
-## Footnotes
+| [[🎤039 Moby Full Text Ch71\|PREVIOUS]] |  |  | [[🎤041 Moby Full Text Ch73\|NEXT]] |
+| --- | --- | --- | --- |
+
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+
+→ [[MOBY/index|Return to Moby-Dick Index]]
+
+---
+
+## FOOTNOTES
 
 [^1]: could have been an apron
 [^2]: socks complete the Highland look, Kilthose for warmth and here Queequeg wears socks for traction.

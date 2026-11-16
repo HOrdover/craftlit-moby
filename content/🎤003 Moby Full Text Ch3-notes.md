@@ -2,12 +2,12 @@
 tags: [moby-dick, full-text, shownotes]
 ---
 
+| [[🎤002 Moby Full Text Ch 2-notes\|PREVIOUS]] |  |  | [[🎤004 Moby Full Text Chs-4-5-6-7-8\|NEXT]] |
+| --- | --- | --- | --- |
 
-[[🎤002 Moby Full Text Ch 2-notes|PREVIOUS chapter]]                                  [[🎤004 Moby Full Text Chs-4-5-6-7-8|NEXT chapter]]     
- 
 ## Contents
 - [[#CHAPTER 3. The Spouter-Inn.]]
-- [[#Footnotes]]
+- [[#FOOTNOTES]]
 
 ## CHAPTER 3. The Spouter-Inn.
 {any emphasis added by Heather—mostly for ease of seeing footnotes}
@@ -48,13 +48,13 @@ I could not help it, but I began to feel suspicious of this “dark complexioned
 
 Supper over, the company went back to the bar-room, when, knowing not what else to do with myself, I resolved to spend the rest of the evening as a looker on.
 
-Presently a rioting noise was heard without. Starting up, the landlord cried, “That’s the Grampus’s crew. I seed her reported in the offing this morning; a **three years’ voyage**[^20], and a full ship. Hurrah, boys; now we’ll have the latest news from the Feegees.”
+Presently a rioting noise was heard without. Starting up, the landlord cried, “That’s the Grampus’s crew. I seed her reported in the offing this morning; a **three years’ voyage**,[^20] and a full ship. Hurrah, boys; now we’ll have the latest news from the Feegees.”
 
-A tramping of sea boots was heard in the entry; the door was flung open, and in rolled a wild set of mariners enough. Enveloped in their shaggy watch coats, and with their heads muffled in woollen comforters, all bedarned and ragged, and their beards stiff with icicles, they seemed an eruption of bears from Labrador. They had just landed from their boat, and this was the first house they entered. No wonder, then, that they made a straight wake for the whale’s mouth—the bar—when the wrinkled little old Jonah, there officiating, soon poured them out brimmers all round. One complained of a bad cold in his head, upon which Jonah mixed him a pitch-like potion of **gin and molasses**[^21], which he swore was a sovereign cure for all colds and catarrhs whatsoever, never mind of how long standing, or whether caught off the coast of Labrador, or on the weather side of an ice-island.
+A tramping of sea boots was heard in the entry; the door was flung open, and in rolled a wild set of mariners enough. Enveloped in their shaggy watch coats, and with their heads muffled in woollen comforters, all bedarned and ragged, and their beards stiff with icicles, they seemed an eruption of bears from Labrador. They had just landed from their boat, and this was the first house they entered. No wonder, then, that they made a straight wake for the whale’s mouth—the bar—when the wrinkled little old Jonah, there officiating, soon poured them out brimmers all round. One complained of a bad cold in his head, upon which Jonah mixed him a pitch-like potion of **gin and molasses**,[^21] which he swore was a sovereign cure for all colds and catarrhs whatsoever, never mind of how long standing, or whether caught off the coast of Labrador, or on the weather side of an ice-island.
 
 The liquor soon mounted into their heads, as it generally does even with the arrantest topers newly landed from sea, and they began capering about most obstreperously.
 
-I observed, however, that one of them held somewhat aloof, and though he seemed desirous not to spoil the hilarity of his shipmates by his own sober face, yet upon the whole he refrained from making as much noise as the rest. This man interested me at once; and since the sea-gods had ordained that he should soon become my shipmate (though but a **sleeping-partner**[^22] one, so far as this narrative is concerned), I will here venture upon a little description of him. He stood full six feet in height, with noble shoulders, and a chest like a **coffer-dam**[^23]. I have seldom seen such brawn in a man. His face was deeply brown and burnt, making his white teeth dazzling by the contrast; while in the deep shadows of his eyes floated some reminiscences that did not seem to give him much joy. His voice at once announced that he was a Southerner, and from his fine stature, I thought he must be one of those tall mountaineers from the Alleghanian Ridge in Virginia. When the revelry of his companions had mounted to its height, this man slipped away unobserved, and I saw no more of him till he became my comrade on the sea. In a few minutes, however, he was missed by his shipmates, and being, it seems, for some reason a huge favourite with them, they raised a cry of <span id="fn-bulkington">“Bulkington</span>! ***Bulkington!*** where’s Bulkington?” and darted out of the house in pursuit of him.
+I observed, however, that one of them held somewhat aloof, and though he seemed desirous not to spoil the hilarity of his shipmates by his own sober face, yet upon the whole he refrained from making as much noise as the rest. This man interested me at once; and since the sea-gods had ordained that he should soon become my shipmate (though but a **sleeping-partner**[^22] one, so far as this narrative is concerned), I will here venture upon a little description of him. He stood full six feet in height, with noble shoulders, and a chest like a **coffer-dam**.[^23] I have seldom seen such brawn in a man. His face was deeply brown and burnt, making his white teeth dazzling by the contrast; while in the deep shadows of his eyes floated some reminiscences that did not seem to give him much joy. His voice at once announced that he was a Southerner, and from his fine stature, I thought he must be one of those tall mountaineers from the Alleghanian Ridge in Virginia. When the revelry of his companions had mounted to its height, this man slipped away unobserved, and I saw no more of him till he became my comrade on the sea. In a few minutes, however, he was missed by his shipmates, and being, it seems, for some reason a huge favourite with them, they raised a cry of <span id="fn-bulkington">“Bulkington</span>! ***Bulkington!*** where’s Bulkington?” and darted out of the house in pursuit of him.
 It was now about nine o’clock, and the room seeming almost supernaturally quiet after *these* orgies, I began to congratulate myself upon a little plan that had occurred to me just previous to the entrance of the seamen.
 
 ![[Pasted image 20250813104242.png]]No man prefers to sleep two in a bed. In fact, you would a good deal rather not sleep with your own brother. I don’t know how it is, but people like to be private when they are sleeping. And when it comes to sleeping with an unknown stranger, in a strange inn, in a strange town, and that stranger a harpooneer, then your objections indefinitely multiply. Nor was there any earthly reason why I as a sailor should sleep two in a bed, more than anybody else; for sailors no more sleep two in a bed at sea, than bachelor Kings do ashore. To be sure they all sleep together in one apartment, but you have your own hammock, and cover yourself with your own blanket, and sleep in your own skin.
@@ -158,53 +158,53 @@ This being told to Queequeg, he at once complied, and again politely motioned me
 “Good night, landlord,” said I, “you may go.”
 
 I turned in, and never slept better in my life.
+
 [[#Contents]]
 
-[[🎤002 Moby Full Text Ch 2-notes|PREVIOUS chapter]]                                  [[🎤004 Moby Full Text Chs-4-5-6-7-8|NEXT chapter]]     
- 
+| [[🎤002 Moby Full Text Ch 2-notes\|PREVIOUS]] |  |  | [[🎤004 Moby Full Text Chs-4-5-6-7-8\|NEXT]] |
+| --- | --- | --- | --- |
 
 ==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
 
---- 
+→ [[MOBY/index|Return to Moby-Dick Index]]
 
-→ [Return to Moby-Dick Index](🧠-Index_of_MOBY)
+---
 
-# Footnotes
+## FOOTNOTES
 
-[^1]: Wainscots - wooden paneling below chair rail on walls
-![Oak Wainscot Kit - 24 lineal feet of wall](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_lutTDckuV6A-HeYCnlVfIZdw_2n_8LeDJKqjuyEW47aqyNgASvSQbQgD3iaIufNNtYI&usqp=CAU)
+[^1]: Wainscots - wooden paneling below chair rail on walls [Oak Wainscot Kit - 24 lineal feet of wall](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_lutTDckuV6A-HeYCnlVfIZdw_2n_8LeDJKqjuyEW47aqyNgASvSQbQgD3iaIufNNtYI&usqp=CAU)
 [^2]: Salem Witch Trials
 [^3]: Hyperboreans - in Greek Mythology, people who lived far to the north but apparently lived in a temperate climate (good to be them, I guess)
-[^4]: Leviathan - is a [sea serpent](https://en.m.wikipedia.org/wiki/Sea_serpent "Sea serpent") [demon](https://en.m.wikipedia.org/wiki/Demon "Demon")noted in theology and mythology. It is referenced in several books of the [Hebrew Bible](https://en.m.wikipedia.org/wiki/Hebrew_Bible "Hebrew Bible"), including [Psalms](https://en.m.wikipedia.org/wiki/Psalms "Psalms"), the [Book of Job](https://en.m.wikipedia.org/wiki/Book_of_Job "Book of Job"), the [Book of Isaiah](https://en.m.wikipedia.org/wiki/Book_of_Isaiah "Book of Isaiah"), and the [pseudepigraphical](https://en.m.wikipedia.org/wiki/Pseudepigrapha "Pseudepigrapha") [Book of Enoch](https://en.m.wikipedia.org/wiki/Book_of_Enoch "Book of Enoch"). Leviathan is often an embodiment of chaos, threatening to eat the damned when their lives are over. In the end, it is annihilated. Christian theologians identified Leviathan with the demon of the [deadly sin](https://en.m.wikipedia.org/wiki/Seven_deadly_sins "Seven deadly sins") _[envy](https://en.m.wikipedia.org/wiki/Envy "Envy")_.
-[^5]: Verb: **purposing** 1. [present](https://en.m.wiktionary.org/wiki/Appendix:Glossary#present_tense "Appendix:Glossary") [participle](https://en.m.wiktionary.org/wiki/Appendix:Glossary#participle "Appendix:Glossary") and [gerund](https://en.m.wiktionary.org/wiki/Appendix:Glossary#gerund "Appendix:Glossary") of _[purpose](https://en.m.wiktionary.org/wiki/purpose#English "purpose")_ Noun **purposing** (_plural_ **[purposings](https://en.m.wiktionary.org/wiki/purposings#English "purposings")**) 1. The act of forming a purpose.
-[^6]: Long-armed mower - scythe![Scythe - Wikipedia](https://upload.wikimedia.org/wikipedia/commons/b/b1/Scythe_user.png)
-[^7]: Javan - near Java in the Malay archipelago 
+[^4]: Leviathan - is a [sea serpent](https://en.m.wikipedia.org/wiki/Sea_serpent) [demon](https://en.m.wikipedia.org/wiki/Demon), noted in theology and mythology. It is referenced in several books of the [Hebrew Bible](https://en.m.wikipedia.org/wiki/Hebrew_Bible), including [Psalms](https://en.m.wikipedia.org/wiki/Psalms), the [Book of Job](https://en.m.wikipedia.org/wiki/Book_of_Job), the [Book of Isaiah](https://en.m.wikipedia.org/wiki/Book_of_Isaiah), and the [pseudepigraphical](https://en.m.wikipedia.org/wiki/Pseudepigrapha) [Book of Enoch](https://en.m.wikipedia.org/wiki/Book_of_Enoch). Leviathan is often an embodiment of chaos, threatening to eat the damned when their lives are over. In the end, it is annihilated. Christian theologians identified Leviathan with the demon of the [deadly sin](https://en.m.wikipedia.org/wiki/Seven_deadly_sins) _[envy](https://en.m.wikipedia.org/wiki/Envy)_.
+[^5]: Verb:  **purposing** — The act of forming a purpose.
+[^6]: Long-armed mower - scythe [Scythe - Wikipedia](https://upload.wikimedia.org/wikipedia/commons/b/b1/Scythe_user.png)
+[^7]: Javan - near Java in the Malay archipelago
 [^8]: Cape of Blanco - possibly the western cape of South Africa?
 [^9]: 1600-1700s
-[^10]: Corner anchored: likely a loose reference to reality - you could drop anchors “diagonally” bow and aft in challenging weather and/or in tight moorings where the extra security would be appreciated. So the building (the “ark) wasn’t well constructed and felt like it was only “tied down” at the corners. 
+[^10]: Corner anchored: likely a loose reference to reality - you could drop anchors “diagonally” bow and aft in challenging weather and/or in tight moorings where the extra security would be appreciated. So the building (the “ark) wasn’t well constructed and felt like it was only “tied down” at the corners.
 [^11]: Right whale’s head - maybe because dark, maybe because baleen/curtains, maybe because bumps/barnacles?![Right whale | Size, Diet, & Habitat | Britannica](https://cdn.britannica.com/61/73261-050-B8663765/whale.jpg?w=400&h=300&c=crop)
-[^12]: continuing the right whale thing, “in those jaws of swift destruction” is both whale’s “mouth” (the bar) and the potential “swift destruction” by liquor. Also, barkeep is NOT Peter Coffin, his name is Jonah. 
+[^12]: continuing the right whale thing, “in those jaws of swift destruction” is both whale’s “mouth” (the bar) and the potential “swift destruction” by liquor. Also, barkeep is NOT Peter Coffin, his name is Jonah.
 [^13]: Yeah…swift destruction
 [^14]: Footpads - pickpockets, thieves who focus on pedestrian
 [^15]: Skrimshander / skrimshaw - later Melville describes it in Ch 57: “Throughout the Pacific, and also in Nantucket, and New Bedford, and Sag Harbor, you will come across lively sketches of whales and whaling-scenes, graven by the fishermen themselves on Sperm Whale-teeth, or ladies’ busks wrought out of the Right Whale-bone, and other like skrimshander articles, as the whalemen call the numerous little ingenious contrivances they elaborately carve out of the rough material, in their hours of ocean leisure. Some of them have little boxes of dentistical-looking implements, specially intended for the skrimshandering business. But, in general, they toil with their jack-knives alone; and, with that almost omnipotent tool of the sailor, they will turn you out anything you please, in the way of a mariner’s fancy.”
 [^16]: carved all over… - graffiti carved into the wood
 [^17]: tallow candles - i.e., cheap, made of rendered beef fat, not great light, often smelled funky
-[^18]: winding sheet - wax that’s dripped down, around the candle / what a body is ‘wound’ in after death (apparently they looked the same) 
+[^18]: winding sheet - wax that’s dripped down, around the candle / what a body is ‘wound’ in after death (apparently they looked the same)
 [^19]: See section on 1850s silhouette: https://www.historicalemporium.com/mens-1850s-fashion.php
 [^20]: Yep - 3 years
 [^21]: Warm Gin and Molasses - yep. This is a thing - also warm Gin and lots of other things! Citrus especially. http://adultbar.com.au/cocktails/How-To-Make-A/Gin-And-Molasses
 [^22]: not a bunkmate, more like a silent partner in business - a partner who takes no visible part in the business.
 [^23]: A watertight structure from which repairs can be made on a ship below the waterline.
-[^24]: A Brown Study - A state of deep contemplation or rumination, as of a reverie, daydream, or meditation. It originally meant a melancholic or depressed mood or state (dating from at least the 1500s). 
+[^24]: A Brown Study - A state of deep contemplation or rumination, as of a reverie, daydream, or meditation. It originally meant a melancholic or depressed mood or state (dating from at least the 1500s).
 [^25]: COMMENCE “WHO’S ON FIRST?” ROUTINE
 [^26]: Done brown - cooked (common 19th C slang)
-[^27]: Farrago - confused mess 
+[^27]: Farrago - confused mess
 [^28]: Mt Hecla - (Hekla) volcano in Iceland
 [^29]: embalmed
-[^30]: There are [“shrunken heads” from Ecuador and Peru (tsantsas)](https://matson.psu.edu/tsantsas/) and there are tattooed and mummified heads [(Toi moko) that the Māori made](https://en.wikipedia.org/wiki/Toi_moko). 
+[^30]: There are [“shrunken heads” from Ecuador and Peru (tsantsas)](https://matson.psu.edu/tsantsas/) and there are tattooed and mummified heads [(Toi moko) that the Māori made](https://en.wikipedia.org/wiki/Toi_moko).
 [^31]: for a whale, to go under, to dive
 [^32]: a decorated board to place in front of a fireplace to keep drafts out
 [^33]: waterproof (duh)
 [^34]: we’d think of it as a top hat: https://en.wikipedia.org/wiki/Beaver_hat
 [^35]: Variations on a big sailors coat - all basically mean the same thing
-[^36]: It looks like several North American tribes had tomahawk-shaped pipes: https://www.google.com/search?client=safari&sca_esv=b5b85f1110a5fb0d&hl=en-us&q=tomahawk+shaped+pipe+1850&udm=2&fbs=ABzOT_CWdhQLP1FcmU5B0fn3xuWpA-dk4wpBWOGsoR7DG5zJBsxayPSIAqObp_AgjkUGqengxVrJ7hrmYmz7X2OZp_NIYfhIAjPnSJLO3GH6L0gKvuUU9jOm91_NGkSK1WJYVWjjHf1cMeOfIs5S2VkHB51zdvs5rEFgawK72NTjOMMeP0ZkzDJsLwBUA55RuQQ6_IgnTa_0Sg-ZSjc8BLe0lulqWQaGgA&sa=X&ved=2ahUKEwiruYWYz5GNAxWMpIkEHbj5G6MQtKgLegQIHRAB&biw=441&bih=573&dpr=2 so Queequeg is appropriating ;) 
+[^36]: It looks like several North American tribes had tomahawk-shaped pipes: https://www.google.com/search?client=safari&sca_esv=b5b85f1110a5fb0d&hl=en-us&q=tomahawk+shaped+pipe+1850&udm=2&fbs=ABzOT_CWdhQLP1FcmU5B0fn3xuWpA-dk4wpBWOGsoR7DG5zJBsxayPSIAqObp_AgjkUGqengxVrJ7hrmYmz7X2OZp_NIYfhIAjPnSJLO3GH6L0gKvuUU9jOm91_NGkSK1WJYVWjjHf1cMeOfIs5S2VkHB51zdvs5rEFgawK72NTjOMMeP0ZkzDJsLwBUA55RuQQ6_IgnTa_0Sg-ZSjc8BLe0lulqWQaGgA&sa=X&ved=2ahUKEwiruYWYz5GNAxWMpIkEHbj5G6MQtKgLegQIHRAB&biw=441&bih=573&dpr=2 so Queequeg is appropriating ;)

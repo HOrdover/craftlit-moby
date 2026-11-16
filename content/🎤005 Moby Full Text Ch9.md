@@ -2,12 +2,12 @@
 tags: [moby-dick, full-text, shownotes]
 ---
 
-
-[[🎤004 Moby Full Text Chs-4-5-6-7-8|PREVIOUS chapter]]                                  [[🎤006 Moby Full Text Chs10-12|NEXT chapter]]     
+| [[🎤004 Moby Full Text Chs-4-5-6-7-8\|PREVIOUS]] |  |  | [[🎤006 Moby Full Text Chs10-12\|NEXT]] |
+| --- | --- | --- | --- |
 
 ## Contents
 - [[#CHAPTER 9. The Sermon.]]
-- [[#Footnotes]]
+- [[#FOOTNOTES]]
 
 ## CHAPTER 9. The Sermon.
 
@@ -81,15 +81,18 @@ He dropped and fell away from himself for a moment; then lifting his face to the
 
 He said no more, but slowly waving a benediction, covered his face with his hands, and so remained kneeling, till all the people had departed, and he was left alone in the place.[^37]
 
-[[🎤004 Moby Full Text Chs-4-5-6-7-8|PREVIOUS chapter]]                                  [[🎤006 Moby Full Text Chs10-12|NEXT chapter]]     
+[[#Contents]]
 
-  
+| [[🎤004 Moby Full Text Chs-4-5-6-7-8\|PREVIOUS]] |  |  | [[🎤006 Moby Full Text Chs10-12\|NEXT]] |
+| --- | --- | --- | --- |
+
 ==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
 
-→ [Return to Moby-Dick Index](🧠-Index_of_MOBY)
+→ [[MOBY/index|Return to Moby-Dick Index]]
 
 ---
-# Footnotes
+
+## FOOTNOTES
 
 [^1]: This chapter is going to bounce between Ishmael telling you what Maple is doing/saying and the actual sermon Mapple gives. For this online text, I’ve italicized Mapple’s words and left Ishmael’s words as unformatted text.
 [^2]: Clinch - a wrestling move that makes it impossible for the clincher to be kicked or hit and the clinchee more-or-less powerless

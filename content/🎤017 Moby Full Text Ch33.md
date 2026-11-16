@@ -2,13 +2,14 @@
 tags: [moby-dick, full-text, shownotes, Specksynder]
 ---
 
-| [[🎤016 Moby Full Text Ch32pt2\|PREVIOUS chapter]] |     |     | [[018 Moby Full Text Ch 34\|NEXT chapter]] |
-| --------------------------------------------------- | --- | --- | ------------------------------------------ |
-|                                                     |     |     |                                            |
+| [[🎤016 Moby Full Text Ch32pt2\|PREVIOUS]] |  |  | [[🎤018 Moby Full Text Ch34\|NEXT]] |
+| --- | --- | --- | --- |
+
 ## BJ Time Code:  06:05:00
+
 ## Contents
 [[#CHAPTER 33 THE SPECKSYNDER.]]
-[[#Footnotes]]
+[[#FOOTNOTES]]
 
 PRE: So, the way the chapter flows is from **an old title that has lost its authority**, to the idea that **Ahab has authority separate from his official title**. The thesis is that **all the “usages” and “traditions” of the sea are nothing in the face of true power**.
 
@@ -45,18 +46,18 @@ Nor, perhaps, will it fail to be eventually perceived, that behind those forms a
 ### Ahab doesn’t give any “grand” vibes, so I (Ishmael) need to explain that we have to search for what makes him great
 But Ahab, my Captain, still moves before me in all his Nantucket grimness and shagginess; and in this episode touching Emperors and Kings, I must not conceal that I have only to do with a poor old whale-hunter like him; and, therefore, all outward majestical trappings and housings are denied me.[^19] Oh, Ahab! what shall be grand in thee, it must needs be plucked at from the skies, and dived for in the deep, and featured in the unbodied air!
 
-
 [[#Contents]]
 
-| [[🎤016 Moby Full Text Ch32pt2\|Previous]] |     |     | [[🎤017 Moby Full Text Ch33\|NEXT chapter]] |
-| ------------------------------------------- | --- | --- | ------------------------------------------- |
+| [[🎤016 Moby Full Text Ch32pt2\|PREVIOUS]] |  |  | [[🎤018 Moby Full Text Ch34\|NEXT]] |
+| --- | --- | --- | --- |
 
-  
 ==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
 
-→ [[MOBY/index|Return to Moby-Dick Index]]|
+→ [[MOBY/index|Return to Moby-Dick Index]]
 
-# Footnotes
+---
+
+## FOOTNOTES
 
 [^1]: Speck,  in Dutch/German/Yiddish (*schpeck*) means "fat" 
 [^2]: SpeckSNIder - this was an oops because *schneider* or *snyder* was a tailor (someone who cuts).

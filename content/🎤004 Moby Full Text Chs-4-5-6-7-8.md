@@ -2,8 +2,8 @@
 tags: [moby-dick, full-text, shownotes]
 ---
 
-
-[[🎤003 Moby Full Text Ch3-notes|PREVIOUS chapter]]                                  [[🎤005 Moby Full Text Ch9|NEXT chapter]]     
+| [[🎤003 Moby Full Text Ch3-notes\|PREVIOUS]] |  |  | [[🎤005 Moby Full Text Ch9\|NEXT]] |
+| --- | --- | --- | --- |
 
 ## Contents
 - [[#CHAPTER 4. The Counterpane.]]
@@ -11,7 +11,7 @@ tags: [moby-dick, full-text, shownotes]
 - [[#CHAPTER 6. The Street.]]
 - [[#CHAPTER 7. The Chapel.]]
 - [[#CHAPTER 8. The Pulpit.]]
-- [[#Footnotes]]
+- [[#FOOTNOTES]]
 
 {any emphasis is added by me, Heather}
 
@@ -32,7 +32,7 @@ Seeing, now, that there were no curtains to the window, and that the street bein
 The rest of his toilet was soon achieved, and he proudly marched out of the room, wrapped up in his great pilot monkey jacket, and sporting his harpoon like a marshal’s baton.
 
   [[#Contents]]
-  
+
 ## CHAPTER 5. Breakfast.
 
 I quickly followed suit, and descending into the bar-room accosted the grinning landlord very pleasantly. I cherished no malice towards him, though he had been skylarking[^17] with me not a little in the matter of my bedfellow.
@@ -53,10 +53,7 @@ But as for Queequeg—why, Queequeg sat there among them—at the head of the ta
 
 We will not speak of all Queequeg’s peculiarities here; how he eschewed coffee and hot rolls, and applied his undivided attention to beefsteaks, done rare. Enough, that when breakfast was over he withdrew like the rest into the public room, lighted his tomahawk-pipe, and was sitting there quietly digesting and smoking with his inseparable hat on, when I sallied out for a stroll.
 
-  
   [[#Contents]]
-  
-  
 
 ## CHAPTER 6. The Street.
 
@@ -79,7 +76,6 @@ In summer time, the town is sweet to see; full of fine maples—long avenues of 
 And the women of New Bedford, they bloom like their own red roses. But roses only bloom in summer; whereas the fine carnation of their cheeks is perennial as sunlight in the seventh heavens. Elsewhere match that bloom of theirs, ye cannot, save in Salem, where they tell me the young girls breathe such musk, their sailor sweethearts smell them miles off shore, as though they were drawing nigh the odorous Moluccas[^33] instead of the Puritanic sands.
   
   [[#Contents]]
-   
 
 ## CHAPTER 7. The Chapel.
 
@@ -104,7 +100,7 @@ But Faith, like a jackal, feeds among the tombs, and even from these dead doubts
 It needs scarcely to be told, with what feelings, on the eve of a Nantucket voyage, I regarded those marble tablets, and by the murky light of that darkened, doleful day read the fate of the whalemen who had gone before me. Yes, Ishmael, the same fate may be thine. But somehow I grew merry again. Delightful inducements to embark, fine chance for promotion, it seems—aye, a stove boat[^48] will make me an immortal by brevet.[^49] Yes, there is death in this business of whaling—a speechlessly quick chaotic bundling of a man into Eternity. But what then? *Methinks we have hugely mistaken this matter of Life and Death. Methinks that what they call my shadow here on earth is my true substance. Methinks that in looking at things spiritual, we are too much like oysters observing the sun through the water, and thinking that thick water the thinnest of air. Methinks my body is but the lees[^50] of my better being. In fact take my body who will, take it I say, it is not me. And therefore three cheers for Nantucket; and come a stove boat and stove body when they will, for stave my soul, Jove himself cannot.*[^51]
 
   [[#Contents]]
-  
+
 ## CHAPTER 8. The Pulpit.
 
 I had not been seated very long ere a man of a certain venerable robustness entered; immediately as the storm-pelted door flew back upon admitting him, a quick regardful eyeing of him by all the congregation, sufficiently attested that this fine old man was the chaplain. Yes, it was the famous Father Mapple,[^52] so called by the whalemen, among whom he was a very great favourite. He had been a sailor and a harpooneer[^53] in his youth, but for many years past had dedicated his life to the ministry. At the time I now write of, Father Mapple was in the hardy winter of a healthy old age; that sort of old age which seems merging into a second flowering youth, for among all the fissures of his wrinkles, there shone certain mild gleams of a newly developing bloom—the spring verdure peeping forth even beneath February’s snow. No one having previously heard his history, could for the first time behold Father Mapple without the utmost interest, because there were certain engrafted clerical peculiarities about him, imputable to that adventurous maritime life he had led. When he entered I observed that he carried no umbrella, and certainly had not come in his carriage, for his tarpaulin hat[^54] ran down with melting sleet, and his great pilot cloth jacket[^55] seemed almost to drag him to the floor with the weight of the water it had absorbed. However, hat and coat and overshoes were one by one removed, and hung up in a little space in an adjacent corner; when, arrayed in a decent suit, he quietly approached the pulpit.
@@ -115,26 +111,32 @@ The perpendicular parts of this side ladder, as is usually the case with swingin
 
 I pondered some time without fully comprehending the reason for this. Father Mapple enjoyed such a wide reputation for sincerity and sanctity, that I could not suspect him of courting notoriety by any mere tricks of the stage. No, thought I, there must be some sober reason for this thing; furthermore, it must symbolize something unseen. *Can it be, then, that by that act of physical isolation, he signifies his spiritual withdrawal for the time, from all outward worldly ties and connexions? Yes, for replenished with the meat and wine of the word, to the faithful man of God*, this pulpit, I see, is a self-containing stronghold—a lofty Ehrenbreitstein,[^60] with a perennial well of water within the walls.
 
-But the side ladder was not the only strange feature of the place, borrowed from the chaplain’s former sea-farings. Between the marble cenotaphs[^61] on either hand of the pulpit, the wall which formed its back was adorned with a large painting representing a gallant ship beating against a terrible storm off a lee coast[^63] of black rocks and snowy breakers. But high above the flying scud[^62] and dark-rolling clouds, there floated a little isle of sunlight, from which beamed forth an angel’s face; and this bright face shed a distinct spot of radiance upon the ship’s tossed deck, something like that silver plate now inserted into the Victory’s plank where Nelson fell.[^64] “Ah, noble ship,” the angel seemed to say, “beat on, beat on, thou noble ship, and bear a hardy helm; for lo! the sun is breaking through; the clouds are rolling off—serenest azure is at hand.”
+But the side ladder was not the only strange feature of the place, borrowed from the chaplain’s former sea-farings. Between the marble cenotaphs[^61] on either hand of the pulpit, the wall which formed its back was adorned with a large painting representing a gallant ship beating against a terrible storm off a lee coast[^62] of black rocks and snowy breakers. But high above the flying scud[^63] and dark-rolling clouds, there floated a little isle of sunlight, from which beamed forth an angel’s face; and this bright face shed a distinct spot of radiance upon the ship’s tossed deck, something like that silver plate now inserted into the Victory’s plank where Nelson fell.[^64] “Ah, noble ship,” the angel seemed to say, “beat on, beat on, thou noble ship, and bear a hardy helm; for lo! the sun is breaking through; the clouds are rolling off—serenest azure is at hand.”
 
 Nor was the pulpit itself without a trace of the same sea-taste that had achieved the ladder and the picture. Its panelled front was in the likeness of a ship’s bluff bows, and the Holy Bible rested on a projecting piece of scroll work, fashioned after a ship’s fiddle-headed[^65] beak.
 
 What could be more full of meaning?—for the pulpit is ever this earth’s foremost part; all the rest comes in its rear; the pulpit leads the world. From thence it is the storm of God’s quick wrath is first descried,[^66] and the bow must bear the earliest brunt. From thence it is the God of breezes fair or foul is first invoked for favourable winds. Yes, the world’s a ship on its passage out, and not a voyage complete; and the pulpit is its prow.
-[[#Contents]]
 
-[[🎤003 Moby Full Text Ch3-notes|PREVIOUS chapter]]                                  [[🎤005 Moby Full Text Ch9|NEXT chapter]]       
+[[#Contents]]
 
 ---
   **Homework:** read up on Jonah (perhaps even the [Reform Judiasm take on this Hebrew Prophet](https://reformjudaism.org/blog/running-away-returning-and-teaching-story-jonah#:~:text=We%20see%20in%20Jonah's%20flight,story%20to%20my%20boys!)).
-  
+
+[[#Contents]]
+
+| [[🎤003 Moby Full Text Ch3-notes\|PREVIOUS]] |  |  | [[🎤005 Moby Full Text Ch9\|NEXT]] |
+| --- | --- | --- | --- |
+
 ==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+
+→ [[MOBY/index|Return to Moby-Dick Index]]
+
+## Extended Quote
+This connects to notes 39-41: *It is perhaps no coincidence that the last of the cenotaphs observed by Ishmael in the Whaleman’s Chapel is dedicated to a captain named Ezekiel Hardy. In the contexts of burial and bereavement, the captain’s name conjures images of the Valley of Dry Bones that God reveals to Ezekiel the prophet. Despite its initially grim appearance, this biblical valley is a trope of optimism: the Lord shows Ezekiel how the power of the Holy Spirit can restore flesh and skin to the desiccated, scattered remains and breathe new life into lifeless bodies ([Ezek. 37:1–10](https://biblehub.com/ezekiel/37-1.htm)). The dry bones of the valley attest, not to the finality of loss, but to the miraculous power of the Lord to bring new life to the spiritually desolate. Melville, however, renders darker prophecies than Ezekiel. In his narrative, the prospect of resurrection is thwarted because Captain Hardy has left no bones to rejoin and return to the flesh. The bones of Melville’s Ezekiel lie not in a dry valley, but beneath the waters of the Pacific; the wherewithal for the performance of the miracle has been lost.*  —  John T. Matteson (2006). ‘[“Deadly Voids and Unbidden Infidelities”: Death, Memory and the Law in _Moby-Dick_](https://archive.org/details/ungraspablephant0000unse/page/124/mode/2up)’. In John Bryant, Mary K. Bercaw Edwards, and Timothy Marr, eds. _“Ungraspable Phantom”: Essays on Moby-Dick_, p. 124. Kent State University Press.   
 
 ---
 
-→ [Return to Moby-Dick Index](🧠-Index_of_MOBY)
-
-
-# Footnotes
+## FOOTNOTES
 
 [^1]: a bedspread; From Old French contrepointe based on Medieval Latin Culcita Puncta  ( "stitched cushioning")  the change in the ending was due to an association with Pane an archaic word for Cloth. (From the OED) I don't know if it changed meaning in the 19th century or if it was just Iowa, but my great-grandma's counterpane was quite thin. More like a dust-cover over the blanket or heavy quilt.
 [^2]: If Queequeg has Maori-style tatoos, this would be one heck of a labyrinth!
@@ -164,7 +166,7 @@ What could be more full of meaning?—for the pulpit is ever this earth’s fore
 [^26]: Broadway is in New York, Chestnut Street is in Philadelphia, Regent Street and Wapping are both in London, and Water Street is in Liverpool. 
 [^27]: Swallow's tails are really quite something. As are the coats (which only sort of look like swallow's tails. Mostly it was the cut-away front and the deep slit in the back combined that got them this name): 
 ![[Pasted image 20250602121750.png]] ![[Pasted image 20250602121943.png]]
-[^28]: Might be a sailing term, most likely a term for an unsophisticated country dude. (A **boomkin**, **bumkin**, or **bumpkin** is a short [spar](https://en.wikipedia.org/wiki/Spar_\(sailing\) "Spar (sailing)") that may project either fore or aft on a sailing vessel, depending on its function.)
+[^28]: Might be a sailing term, most likely a term for an unsophisticated country dude. (A **boomkin**, **bumkin**, or **bumpkin** is a short [spar](https://en.wikipedia.org/wiki/Spar_\(sailing\)) that may project either fore or aft on a sailing vessel, depending on its function.)
 [^29]: They're really good at keeping your hands warm, so not a smart thing to wear on the hottest summer days.
 [^30]: Big ol' buttons—big as a bell—and straps are the ones that would go under the foot to keep your trousers from riding up.
 [^31]: It's still pretty.
@@ -173,8 +175,7 @@ What could be more full of meaning?—for the pulpit is ever this earth’s fore
 [^34]: Not actual bearskin, this was a heavy twilled fabric woven from wool that still had the guard hairs in, so it looked a little speckled and fuzzy. It could also be brushed to raise the fibers making it kind of shaggy - which really would be great in inclement weather weather as it would take longer for your coat to get wet.
 [^35]: [Desolación Island,](http://en.wikipedia.org/wiki/Desolaci%C3%B3n_Island) part of the Tierra Del Fuego archipelago 
 [^36]: Off-shore Ground: an area of open water far off the northwest coast of South America, discovered in 1818 to be a good place for hunting sperm whales 
-[^37]: This connects to notes 39-41: *It is perhaps no coincidence that the last of the cenotaphs observed by Ishmael in the Whaleman’s Chapel is dedicated to a captain named Ezekiel Hardy. In the contexts of burial and bereavement, the captain’s name conjures images of the Valley of Dry Bones that God reveals to Ezekiel the prophet. Despite its initially grim appearance, this biblical valley is a trope of optimism: the Lord shows Ezekiel how the power of the Holy Spirit can restore flesh and skin to the desiccated, scattered remains and breathe new life into lifeless bodies ([Ezek. 37:1–10](https://biblehub.com/ezekiel/37-1.htm)). The dry bones of the valley attest, not to the finality of loss, but to the miraculous power of the Lord to bring new life to the spiritually desolate. Melville, however, renders darker prophecies than Ezekiel. In his narrative, the prospect of resurrection is thwarted because Captain Hardy has left no bones to rejoin and return to the flesh. The bones of Melville’s Ezekiel lie not in a dry valley, but beneath the waters of the Pacific; the wherewithal for the performance of the miracle has been lost.*  —  John T. Matteson (2006). ‘[“Deadly Voids and Unbidden Infidelities”: Death, Memory and the Law in _Moby-Dick_](https://archive.org/details/ungraspablephant0000unse/page/124/mode/2up)’. In John Bryant, Mary K. Bercaw Edwards, and Timothy Marr, eds. _“Ungraspable Phantom”: Essays on Moby-Dick_, p. 124. Kent State University Press.    
-
+[^37]: see extended quote note above Footnotes 
 [^38]: The [Seaman's Bethel ](https://downtownnb.org/seamens-bethel/)is real. The Pulpit was built to match the book—not the other way around. (Personally I like the design that Orson Welles preached from best). ![[Pasted image 20250602125057.png]] 
 [^39]: The families who have lost someone at sea never had a body to bury, to "say goodbye" to.
 [^40]: The missing bodies of the lost sailors; deadly hear meaning having to do with the dead.
@@ -199,8 +200,8 @@ What could be more full of meaning?—for the pulpit is ever this earth’s fore
 [^59]: Fortress, because Old Quebec City in the province of Quebec, Canada, is a fortified, walled city
 [^60]: Fortress on the Rhine: ![[Pasted image 20250602133346.png]]
 [^61]: The word "cenotaph" comes from the Greek "kenotaphion," which literally means "empty tomb". 
-[^62]: "flying scud" would most likely refer to a fast-sailing ship, particularly a clipper ship known for its speed. 
-[^63]: Lee coast: a shore downwind of the ship 
+[^62]: Lee coast: a shore downwind of the ship 
+[^63]: "flying scud" would most likely refer to a fast-sailing ship, particularly a clipper ship known for its speed. 
 [^64]: The Victory's plank where Nelson fell: British Vice-Admiral [Horatio Nelson](http://en.wikipedia.org/wiki/Horatio_Nelson) (1758-1805), a hero of the Napoleonic Wars, was killed on the deck of his ship, Victory, during the Battle of Trafalgar.
 [^65]: Fiddle-headed beak: a [decorative wooden scroll](http://xroads.virginia.edu/~MA01/Index/ships/billet/billet1.html) placed at the very front of a ship, in place of a figurehead 
 [^66]: Descried: caught sight of, noticed 

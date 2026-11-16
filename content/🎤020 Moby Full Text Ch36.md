@@ -2,9 +2,9 @@
 tags: [moby-dick, full-text, shownotes, Stubb]
 ---
 
+| [[🎤019 Moby Full Text Ch35\|PREVIOUS]] |  |  | [[🎤021 Moby Full Text Ch37\|NEXT]] |
+| --- | --- | --- | --- |
 
-| [[🎤019 Moby Full Text Ch35\|PREVIOUS chapter]] |     |     | [[🎤021 Moby Full Text Ch37\|NEXT chapter]] |
-| ----------------------------------------------- | --- | --- | -------------------------------------------- |
 ## Contents
 [[#CHAPTER 36. The Quarter-Deck.]]
 [[#FOOTNOTES]]
@@ -116,109 +116,68 @@ Silently obeying the order, the three harpooneers now stood with the detached ir
 Back to [[#Contents]]
 
 | [[🎤019 Moby Full Text Ch35]] |     |     | [[🎤021 Moby Full Text Ch37]] |
-| ----------------------------- | --- | --- | ------------------------------ |
 
- ==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+[[#Contents]]
 
-→ [[MOBY/index|Return to Moby-Dick Index]]|
+| [[🎤019 Moby Full Text Ch35\|PREVIOUS]] |  |  | [[🎤021 Moby Full Text Ch37\|NEXT]] |
+| --- | --- | --- | --- |
 
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
 
+→ [[MOBY/index|Return to Moby-Dick Index]]
+
+---
 
 ## FOOTNOTES
+
 ---
 
 [^1]: AhHA! Another theatrrcal CHAPTER!
 [^2]: Love Ahab as country gentleman
 [^3]: steady! Even on peg!
-
 [^4]: He’s leaving his artifacts
-
 [^5]: Yikes! His peg has left evidence on his face and vice versa
-
 [^6]: Fantastic image—wonder if it was typical/common usage at the time!??
-
 [^7]: Obsessive and unreasonable attachment to one’s own beliefs
-
 [^8]: Have we already heard this?
-
 [^9]: Reminder!
-
 [^10]: The horizon from whence the wind/storm/weather is blowing in
-
 [^11]: He’s starting with the easy stuff
-
 [^12]: Reminder
-
 [^13]: An Ecuadorian gold ONZA (ounce) worth 16 SPANISH silver dollars
-
 [^14]: What does it actually mean, this word?!
-
 [^15]: a heavy hammer with a steel or wooden head, used in shipbuilding.
-
 [^16]: God, this is Elon paying ppl to vote
-
 [^17]: Tash?!?! Alan knows his people—at least his Harpooneers. 
-
 [^18]: Wave his tail
-
 [^19]: In a squall= torn and flapping In the wind, jib=triangular sail that stretches from fore-topmast to jib boom. 
-
 [^20]: Atlantic and Pacific oceans—both sides of Americas
-
 [^21]: A tidal whirlpool of coat of Norway
-
 [^22]: A measure = a pewter utensil for a measured standard amount, here of watered down rum 
-
 [^23]: Remember—he’s brave, excellent Harpooneer, etc. also. Ethics!
-
 [^24]: BJ reads this angry—I hear it soft and cautious
-
 [^25]: Deeper explanation
-
 [^26]: 1-pound +1 shilling. Melville thinks it’s ¾” in diameter
-
 [^27]: TOTAL Shakespearean stage direction action here
-
 [^28]: Ascribing a motive to an “unthinking animal” is messing with Gods order of things: Romans 12:19—-vengeance is mine; I will repay, sayeth the lord. 
-
 [^29]: Um. Yikes
-
 [^30]: This
-
 [^31]: And this
-
 [^32]: And
-
 [^33]: Yikes
-
 [^34]: Woof
-
 [^35]: Alls fair in love and war?
-
 [^36]: More Shakespeare stage directions
-
 [^37]: Almost an apology. ALMOST. 
-
 [^38]: Is this the first time we see the Arabs?!?!?
-
 [^39]: Tawn=tan; Turkish =bloodthirsty per Greek war for independence fought when Melville was a kid
-
 [^40]: You cannot stand against them WHOLE CREW
-
 [^41]: Starbuck—You can’t hang back. Yer the bravest guy here!
-
 [^42]: Prepping for battle
-
 [^43]: To be or not to be…or maybe “is this a dagger I see before me”
-
 [^44]: Melville/Ishmael predicted this in ch 26–the “fall of valor In the soul “
-
 [^45]: WHAAAAAAATTTTT who dat?
-
 [^46]: Temporarily becalmed 
-
 [^47]: Wow!!!! THAT’S an image
-
 [^48]: Of grog
-
 [^49]: Wow. Life goes fast

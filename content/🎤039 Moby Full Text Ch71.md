@@ -9,8 +9,8 @@ date created: Monday, March 23rd 2026, 10:19:49 am
 date modified: Monday, March 23rd 2026, 10:15:32 am
 ---
 
-| [[🎤038 Moby Full Text Chs66-70\|PREVIOUS]] |     |     | [[40BD167B-E56E-418E-8D6F-8B0A06EB8CE9_4_5005_c.jpeg\|NEXT]] |
-| ------------------------------------------- | --- | --- | ------------------------------------------------------------ |
+| [[🎤038 Moby Full Text Chs66-70\|PREVIOUS]] |  |  | [[🎤040 Moby Full Text Ch72\|NEXT]] |
+| --- | --- | --- | --- |
 
 ## Contents
 
@@ -102,9 +102,19 @@ Shakers and Hasidic Jews do not have a direct historical or theological connecti
 - **Shared Physicality:** Both traditions share the goal of engaging the body, not just the mind, in worship.
 - **Different Origins:** Shaker movements grew from a desire for ecstatic, spirit-filled charismatic experiences, often in a group setting. Hasidic _shuckling_ is primarily a meditative technique focusing on intense personal concentration.
 - **No Historical Link:** The movements originated independently of each other. While the Shakers were considered "radicals" who broke from traditional Protestantism, Hasidic Judaism was a mystical movement focusing on emotional devotion within traditional Jewish law
+
+[[#Contents]]
+
+| [[🎤038 Moby Full Text Chs66-70\|PREVIOUS]] |  |  | [[🎤040 Moby Full Text Ch72\|NEXT]] |
+| --- | --- | --- | --- |
+
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+
+→ [[MOBY/index|Return to Moby-Dick Index]]
+
 ---
 
-# Footnotes
+## FOOTNOTES
 
 [^1]: Jearboam - Idol-worshiping king of Israel whom God punished for impiousness by withering his hand. His disastrous reign is narrated in 1 Kings 11–22, and his impiety is frequently alluded to elsewhere in the Hebrew Bible (Old Testament). He is in some ways analogous to the biblical Ahab, against whom Elijah prophesied (1 Kings). The prophet Ahijah correctly foresaw Jeroboam’s ultimate defeat, making him analogous to the other true prophets in Moby-Dick, such as Jonah (Ch. 9), Elijah (19, 21), Tistig (16), and Fedallah (117), and contrasted with the false prophets “Gabriel” (71) and Ahab (37).
 [^2]: [Squaring](http://en.wikipedia.org/wiki/Square_%28sailing%29) her yards: arranging the sails so that the wind was from directly behind the ship; squaring her yards . . . ranged abeam under the Pequod's lee: turning the yards and their sails to right angles with its hull, the Jeroboam sails downwind until it is parallel to and downwind of the Pequod.

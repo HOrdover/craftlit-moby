@@ -2,12 +2,14 @@
 tags: [moby-dick, full-text, shownotes, Stubb]
 ---
 
+
 VIDEO TIP:[Tatted lace bonnet and family life on a ship in the late 1800s](https://youtu.be/xTRbgQqwYCw?si=GgGhI2H8Q_EjJrVq)
 
 Harold Bloom video: https://youtu.be/xFt59_E_g5s?si=6Tl7uZRlaiyreiOz.  
 
-| [[🎤020 Moby Full Text Ch36\|Previous]] |     |     | [[🎤024 Moby Full Text Ch40\|NEXT]] |
-| --------------------------------------- | --- | --- | ---------------------------------- |
+| [[🎤022 Moby Full Text Chs38\|PREVIOUS]] |  |  | [[🎤024 Moby Full Text Ch40\|NEXT]] |
+| --- | --- | --- | --- |
+
 ## Contents
 [[#CHAPTER 39. First Night-Watch.]]
 [[#FOOTNOTES]]
@@ -30,14 +32,20 @@ A brave stave[^2] that—who calls? Mr. Starbuck? Aye, aye, sir—(_Aside_) he�
 Back to [[#Contents]]
 
 | [[🎤022 Moby Full Text Chs38]] |     |     | [[🎤024 Moby Full Text Ch40]] |
-| ------------------------------- | --- | --- | ------------------------------ |
 
- ==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+[[#Contents]]
 
-→ [[MOBY/index|Return to Moby-Dick Index]]|
+| [[🎤022 Moby Full Text Chs38\|PREVIOUS]] |  |  | [[🎤024 Moby Full Text Ch40\|NEXT]] |
+| --- | --- | --- | --- |
 
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
 
-# FOOTNOTES
+→ [[MOBY/index|Return to Moby-Dick Index]]
+
+---
+
+## FOOTNOTES
+
 ---
 
 [^1]: The word "mogul" has two main etymologies: one referring to a powerful person, and the other to the bumps on a ski slope. The "powerful person" meaning comes from Mughal, the Persian and Arabic word for Mongol, named after the wealthy Mughal Empire in India that was founded by descendants of Mongol leaders like Genghis Khan. 

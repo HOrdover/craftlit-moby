@@ -12,8 +12,8 @@ date created: 2026, Jul, Tuesday, 4:40:53 pm
 date modified: 2026, Jul, Friday, 2:16:58 pm
 ---
 
-| [[🎤053 Moby Full Text Ch92-93\|PREVIOUS]] |     |     | NEXT |
-| ------------------------------------------- | --- | --- | ---- |
+| [[🎤053 Moby Full Text Chs92-93\|PREVIOUS]] |  |  | [[🎤055 Moby Full Text Chs97-98\|NEXT]] |
+| --- | --- | --- | --- |
 
 ## Contents
 
@@ -21,8 +21,6 @@ date modified: 2026, Jul, Friday, 2:16:58 pm
 [[#CHAPTER 95. The Cassock.]]
 [[#CHAPTER 96. The Try-Works.]]
 [[#FOOTNOTES]]
-
-
 
 ## CHAPTER 94. A Squeeze of the Hand.
 
@@ -96,56 +94,39 @@ But even Solomon, he says, "the man that wandereth out of the way of understandi
 
 There is a wisdom that is woe; but there is a woe that is madness. And there is a Catskill eagle[^23] in some souls that can alike dive down into the blackest gorges, and soar out of them again and become invisible in the sunny spaces. And even if he for ever flies within the gorge, that gorge is in the mountains; so that even in his lowest swoop the mountain eagle is still higher than other birds upon the plain, even though they soar.
 
+[[#Contents]]
+
+| [[🎤053 Moby Full Text Chs92-93\|PREVIOUS]] |  |  | [[🎤055 Moby Full Text Chs97-98\|NEXT]] |
+| --- | --- | --- | --- |
+
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+
+→ [[MOBY/index|Return to Moby-Dick Index]]
+
 ---
 
-# FOOTNOTES
+## FOOTNOTES
 
 [^1]: **Constantine's bath:** The Baths of Constantine — one of the great imperial public bathhouses of ancient Rome, built by Emperor Constantine I (r. 306–337 CE) on the Quirinal Hill. The Roman *thermae* were vast communal bathing complexes with cold, warm, and hot pools, and the largest of them could accommodate thousands of bathers simultaneously. Melville uses it as a shorthand for a large, communal, warm, pleasurable immersion — which is precisely what the spermaceti tub becomes.
-
 [^2]: **Old Paracelsan superstition that sperm is of rare virtue in allaying the heat of anger:** Melville connects the calming effect of working with spermaceti to alchemical tradition — Paracelsus (1493–1541) and his followers believed that substances derived from living things carried residual vital properties that could influence the body and emotions. Spermaceti was used medicinally through the 18th century as an emollient and wound treatment; the "superstition" that it cooled anger and passion was part of this broader humoral-alchemical framework. The joke also works on the literal level: Ishmael has forgotten Ahab's oath, which is the most dangerous anger on the ship. The sperm literally dissolves it, temporarily.
-
-[^3]: **Long rows of angels in paradise, each with his hands in a jar of spermaceti:** One of the most celebrated images in the novel — and one of the funniest. The chapter has been building toward genuine transcendence, and Melville lands it here in a vision that is simultaneously absurd and genuinely beautiful. Angels in paradise doing what Ishmael just did: squeezing spermaceti with one another in communal, sensory, blissful labor. This is Melville's answer to Ahab's hellfire vision of the try-works two chapters later — here is what heaven looks like. Worth B-block time: the chapter enacts the experience it describes. Reading it, you actually feel the warmth and the slowness.
-
+[^3]: **Long rows of angels in paradise, each with his hands in a jar of spermaceti:** One of the most celebrated images in the novel — and one of the funniest. The chapter has been building toward genuine transcendence, and Melville lands it here in a vision that is simultaneously absurd and genuinely beautiful. Angels in paradise doing what Ishmael just did: squeezing spermaceti with one another in communal, sensory, blissful labor. This is Melville's answer to Ahab's hellfire vision of the try-works two chapters later — here is what heaven looks like. 
 [^4]: **Berkshire marble:** Marble quarried in Berkshire County, Massachusetts — the same region where Melville was living and writing *Moby-Dick* at Arrowhead in Pittsfield. Berkshire marble is white to grey, fine-grained, and was widely used in New England building and sculpture in the 19th century. It's a quietly domestic, local image in the middle of the Pacific Ocean.
-
 [^5]: **Louis le Gros:** [Louis VI of France](https://en.wikipedia.org/wiki/Louis_VI_of_France) (1081–1137), called "the Fat" (*le Gros*) — one of the most corpulent kings in French history, known for his appetite and his prodigious physical bulk. Melville is imagining what a prime cut of this particular royal carcass might have tasted like — it's a spectacularly tasteless joke delivered with complete deadpan, comparing whale flesh to a king of France.
-
 [^6]: **Slobgollion:** A word Melville presents as original to the whalemen — and it apparently was. No earlier documented use of "slobgollion" appears in the literature outside of whaling contexts. It joins "gally," "nipper," "drugg," and "waif" as part of Melville's sustained argument (see the "gally" footnote in Ch. 87) that working-class maritime vocabulary preserves a living, inventive linguistic tradition that polite society misses or dismisses.
-
-## Chapter 95
-
 [^7]: **That unaccountable cone:** MEL is explicit here: this is the whale's penis. Melville never names it directly — he approaches the subject "darkly," as he says of the biblical text he's about to cite, through allusion and euphemism. The strategy is characteristically Melvillian: say the outrageous thing by not saying it, trusting your reader to follow, and using the indirection itself as a form of comedy. Modern readers sometimes miss the joke; 19th-century readers who caught it would have found it either very funny or very offensive.
-
 [^8]: **Queen Maachah and King Asa:** [1 Kings 15:11–13](https://www.blueletterbible.org/kjv/1ki/15/13/s_302013) — "And Asa did that which was right in the eyes of the Lord... And also Maachah his mother, even her he removed from being queen, because she had made an idol in a grove; and Asa destroyed her idol, and burnt it by the brook Kidron." MEL's annotation notes that the idol in question was a *phallic* idol — the biblical text handles it obliquely ("an idol in a grove"), but commentators had long identified it as such. Melville is pointing to a biblical passage that itself treats the subject "darkly" — exactly what he is doing in Ch. 95. He is imitating scripture's own decorum while winking about what both texts are actually describing.
-
 [^9]: **Grandissimus:** The sailors' term for the whale's penis — "the great one" or "the greatest one," from Latin *grandis* (great) with the superlative suffix. MEL confirms this is the term as used in the actual fishery, not Melville's invention. The word is deployed with maximum dignity and minimum explanation.
-
 [^10]: **Bible leaves:** The term the mates shout at the mincer to cut the blubber as thinly as possible — thin slices render their oil more quickly and completely in the try-works. The phrase works on two levels: literal (thin as Bible paper, the thinnest paper most people handled regularly) and satirical (the mincer, in his cassock, standing at his pulpit, cutting Bible leaves, is a complete clerical parody). Melville includes this as his own footnote in the text.
-
 [^11]: **Archbishoprick:** Melville's spelling — with the anatomical pun on "prick" — is deliberate. MEL cites scholar Dennis Berthold's argument that the final lines of Ch. 95 may contain an allusion to Archbishop John Hughes of New York, who was a polarizing figure in 1850–51 for his support of Catholic institutional power at a moment of intense anti-Catholic sentiment. Whether or not the specific allusion holds, the punning title is entirely intentional: the whole chapter builds to this word, and Melville knew exactly what he was doing.
-
-## Chapter 96
-
 [^12]: **Try-works:** The brick furnace and iron try-pots built permanently into the deck of a sperm whaling ship, used to render blubber into oil at sea. The innovation of at-sea rendering was what made long-voyage sperm whaling commercially viable — rather than salting blubber and carrying it home to render (as the Greenland right whale fishery did, with the results Ishmael described in Ch. 92), Southern whalers could render, cask, and store the finished oil on the same voyage. The try-works sat on a water-filled metal tray to prevent the wooden deck from catching fire. They were fired first with wood, then fed with the rendered blubber "fritters" — the whale burning in its own fat, as Ishmael notes.
-
 [^13]: **All bodies gliding along the cycloid will descend from any point in precisely the same time:** A real mathematical fact — the [tautochrone property](https://en.wikipedia.org/wiki/Tautochrone_curve) of the cycloid, proved by Christiaan Huygens in 1659. A cycloid is the curve traced by a point on the rim of a rolling circle. On a cycloidal surface, a ball released from any point will reach the bottom in the same time, regardless of starting height. Melville presents Ishmael having this genuine mathematical insight while polishing a try-pot with a circular soapstone — it's a perfect Melvillian moment: profound geometry discovered during menial labor in an iron pot on a whale ship.
-
 [^14]: **A plethoric burning martyr:** MEL documents that the British Bentley edition removed this phrase — "plethoric burning martyr" was considered verging on blasphemy, with its implied comparison of the burning whale to Christian martyrs burned at the stake. "Plethoric" (meaning an excess of blood, pathologically full-blooded) was also considered objectionable. The American edition keeps both the image and the word. This is one of the cleaner examples of British editorial censorship in the novel.
-
 [^15]: **Greek fire:** [Greek fire](https://en.wikipedia.org/wiki/Greek_fire) — the incendiary weapon developed by the Byzantine Empire, first used in the 7th century CE, which burned on water and could not be extinguished. Its exact formula remains unknown; it was probably based on naphtha or petroleum with quicklime and other additives. It was deployed from ships through bronze siphons and was one of the most feared naval weapons of the medieval Mediterranean. The image of the Pequod's rigging lit by the try-works as if by Greek fire makes the ship itself into a Byzantine weapon — burning, unquenchable, sailing through darkness toward destruction.
-
 [^16]: **Canaris / the Hydriote fire ships:** [Konstantinos Kanaris](https://en.wikipedia.org/wiki/Konstantinos_Kanaris) (c. 1793–1877), the celebrated Greek naval hero of the Greek War of Independence (1821–1829). A native of the island of Psara, he became famous for his fire-ship attacks on the Ottoman fleet — most notably in June 1822, when he stealthily brought a fire ship alongside the Ottoman flagship at Chios, set it ablaze, and destroyed it along with its admiral and hundreds of crew. Hydra and Psara were the great fire-ship islands of the Greek war. Melville's European and American readers would have recognized Canaris immediately as a romantic hero of a cause that had attracted enormous sympathy in the West, including Lord Byron. The burning Pequod driving on through midnight darkness is Canaris's fire ship bearing down on the Turkish fleet — beautiful, terrible, and doomed.
-
 [^17]: **Brought by the lee:** A sailing emergency in which the wind suddenly shifts to the opposite side of the sails, violently throwing the boom across the deck and threatening to capsize the vessel. It is one of the most dangerous accidental maneuvers on a sailing ship. Ishmael, hypnotized by the try-works fire, has fallen asleep at the helm and turned himself around — he is steering blind, facing the wrong direction, the ship rushing toward catastrophe. The physical near-disaster is also the chapter's central metaphor: stare into the fire too long and you lose your direction entirely.
-
 [^18]: **Virginia's Dismal Swamp:** The [Great Dismal Swamp](https://en.wikipedia.org/wiki/Great_Dismal_Swamp), a vast swampy wilderness spanning the Virginia–North Carolina border — roughly 112,000 acres of dense forest, peat bog, and dark water. It was a notorious refuge for escaped enslaved people before and during the Civil War era, and a place of genuine danger and myth. Melville lists it alongside the Campagna and the Sahara as things the sun illuminates but cannot cure — places the light falls on that remain dark.
-
 [^19]: **Rome's accursed Campagna:** The [Roman Campagna](https://en.wikipedia.org/wiki/Roman_Campagna) — the flat, marshy plain surrounding Rome, which in Melville's era was notorious for *malaria* (literally "bad air"), poverty, and desolation. Once the agricultural heartland of the Roman Empire, it had become largely depopulated and disease-ridden by the medieval period and remained so into the 19th century. The contrast between Rome's imperial grandeur and the malarial wasteland surrounding it was a stock image of romantic pessimism.
-
 [^20]: **Ecclesiastes is the fine hammered steel of woe:** MEL's annotation: "Jesus, as prefigured in Isaiah 53.3, is the Man of Sorrows. The book of Ecclesiastes is attributed to King Solomon. Steel, hard yet flexible, can be hammered into a fine sword that will bend without breaking." [Ecclesiastes](https://www.blueletterbible.org/kjv/ecc/1/2/s_660002) opens: "Vanity of vanities, saith the Preacher, vanity of vanities; all is vanity." Melville quotes "All is vanity" in full caps — it is the novel's thesis statement about consciousness and meaning, held against Ahab's monomania, and it is Ishmael's deepest anchor. The book of Ecclesiastes — which claims that all human striving, wisdom, and achievement is *hevel* (breath, vapor, vanity) — was Melville's book. He called Solomon "unchristian" as a compliment: Solomon knew too much to offer false comfort.
-
 [^21]: **Cowper, Young, Pascal, Rousseau:** Four writers associated with a melancholy or tragic view of human life. [William Cowper](https://en.wikipedia.org/wiki/William_Cowper) (1731–1800) — English poet, suffered severe depression and religious despair; author of "The Castaway" (see Ch. 93 footnote). [Edward Young](https://en.wikipedia.org/wiki/Edward_Young) (1683–1765) — English poet, author of *Night Thoughts*, a long meditation on death, grief, and immortality. [Blaise Pascal](https://en.wikipedia.org/wiki/Blaise_Pascal) (1623–1662) — French mathematician and philosopher, author of the *Pensées*, which meditate on human wretchedness and the need for faith. [Jean-Jacques Rousseau](https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau) (1712–1778) — Genevan philosopher who wrote *Reveries of a Solitary Walker* and other works from a position of paranoid isolation and personal suffering. Ishmael's point: the man who dismisses all of these as "sick men" and prefers cheerful Rabelais has not lived enough to know the truth. MEL also notes that Cowper appears in the "Extracts" section at the opening of the novel.
-
 [^22]: **"The man that wandereth out of the way of understanding shall remain in the congregation of the dead":** [Proverbs 21:16](https://www.blueletterbible.org/kjv/pro/21/16/s_649016). Melville attributes it to Solomon — who is traditionally the author of both Proverbs and Ecclesiastes. The verse lands as a warning: to give yourself up to the fire (Ahab's path) is to wander from understanding and remain among the dead. Ishmael knows this because he nearly demonstrated it at the tiller.
-
 [^23]: **A Catskill eagle:** The [Catskill Mountains](https://en.wikipedia.org/wiki/Catskill_Mountains) of New York state — a landscape Melville knew well. The eagle image is the chapter's final note and one of the novel's most quoted passages: some souls can dive into the deepest darkness and still soar out of it, and even in their lowest dive they are higher than ordinary birds in their highest flight. It is Melville's description of Ishmael — the consciousness that can look into the try-works fire, almost capsize the ship, and still find its way back to the compass. It is also, by contrast, a description of what Ahab cannot do: he enters the fire and cannot return.

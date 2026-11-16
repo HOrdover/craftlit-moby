@@ -9,14 +9,14 @@ date created: Monday, February 16th 2026, 10:19:49 am
 date modified: Monday, March 2nd 2026, 9:15:32 am
 ---
 
-| [[🎤036 Moby Full Text Chs 61-63\|PREVIOUS]] |     |     | [[media/0385a1dd-2db3-4143-b0bd-f573e1e4a4d8.jpg\|NEXT chapter]] |
-| -------------------------------------------- | --- | --- | ---------------------------------------------------------------- |
+| [[🎤036 Moby Full Text Chs 61-63\|PREVIOUS]] |  |  | [[🎤038 Moby Full Text Chs66-70\|NEXT]] |
+| --- | --- | --- | --- |
 
 ## Contents
 
 [[#CHAPTER 64. Stubb’s Supper.]]
 [[#CHAPTER 65. The Whale as a Dish.]]
-[[#Footnotes]]
+[[#FOOTNOTES]]
 
 ## CHAPTER 64. Stubb’s Supper.
 
@@ -154,10 +154,18 @@ It is not, perhaps, entirely because the whale is so excessively unctuous that l
 
 But Stubb, he eats the whale by its own light, does he? and that is adding insult to injury, is it? Look at your knife-handle, there, my civilized and enlightened gourmand dining off that roast beef, what is that handle made of?—what but the bones of the brother of the very ox you are eating? And what do you pick your teeth with, after devouring that fat goose? With a feather of the same fowl. And with what quill did the Secretary of the Society for the Suppression of Cruelty to Ganders[^17] formally indite his circulars? It is only within the last month or two that that society passed a resolution to patronize nothing but steel pens.
 
+[[#Contents]]
+
+| [[🎤036 Moby Full Text Chs 61-63\|PREVIOUS]] |  |  | [[🎤038 Moby Full Text Chs66-70\|NEXT]] |
+| --- | --- | --- | --- |
+
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+
+→ [[MOBY/index|Return to Moby-Dick Index]]
+
 ---
 
-## Footnotes
-# Footnotes
+## FOOTNOTES
 
 [^1]: Hang Ho: the [Grand Canal](http://en.wikipedia.org/wiki/Grand_Canal_%28China%29) in eastern China
 [^2]: https://image.made-in-china.com/2f0j00awJioqTdHQzt/China-Factory-Supplier-High-Purity-Lead-Ingot-99-99-Lead-Bar-Lead-Ingots.webp

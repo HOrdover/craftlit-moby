@@ -9,8 +9,8 @@ date created: Monday, March 16th 2026, 10:19:49 am
 date modified: Monday, March 16th 2026, 10:15:32 am
 ---
 
-| [[🎤037 Moby Full Text Chs64-65\|PREVIOUS]] |     |     | [[media/039b7c91-c39f-4567-a934-648038fbc1cd.png]] |
-| ------------------------------------------- | --- | --- | -------------------------------------------------- |
+| [[🎤037 Moby Full Text Chs64-65\|PREVIOUS]] |  |  | [[🎤039 Moby Full Text Ch71\|NEXT]] |
+| --- | --- | --- | --- |
 
 ## Contents
 
@@ -104,6 +104,15 @@ It was a black and hooded head; and hanging there in the midst of so intense a c
 “Three points on the starboard bow,[^35] sir, and bringing down her breeze[^36] to us!
 
 “Better and better, man. Would now St. Paul would come along that way, and to my breezelessness bring his breeze! O Nature, and O soul of man! how far beyond all utterance are your linked analogies! not the smallest atom stirs or lives on matter, but has its cunning duplicate in mind.”
+
+[[#Contents]]
+
+| [[🎤037 Moby Full Text Chs64-65\|PREVIOUS]] |  |  | [[🎤039 Moby Full Text Ch71\|NEXT]] |
+| --- | --- | --- | --- |
+
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+
+→ [[MOBY/index|Return to Moby-Dick Index]]
 
 ---
 

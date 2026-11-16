@@ -9,8 +9,8 @@ date created: Monday, April 13th 2026, 10:19:49 am
 date modified: Monday, April 13th 2026, 10:15:32 am
 ---
 
-| [[🎤041 Moby Full Text Ch73\|PREVIOUS]] |     |     | [[🎤043 Moby Full Text Ch76-78\|NEXT]] |
-| --------------------------------------- | --- | --- | -------------------------------------- |
+| [[🎤041 Moby Full Text Ch73\|PREVIOUS]] |  |  | [[🎤043 Moby Full Text Ch76-78\|NEXT]] |
+| --- | --- | --- | --- |
 
 Back to the folio of art
 
@@ -86,7 +86,18 @@ Can you catch the expression of the Sperm Whale’s there? It is the same he die
 
 ![[Pasted image 20260413140749.png]] *The Stoical Right Whale with it's frowny/serious mouth*
 
-## Footnotes
+[[#Contents]]
+
+| [[🎤041 Moby Full Text Ch73\|PREVIOUS]] |  |  | [[🎤043 Moby Full Text Ch76-78\|NEXT]] |
+| --- | --- | --- | --- |
+
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+
+→ [[MOBY/index|Return to Moby-Dick Index]]
+
+---
+
+## FOOTNOTES
 
 [^1]: Two eyes that can open and close like window sashes
 [^2]: [Euclid:](http://en.wikipedia.org/wiki/Euclid) an ancient Greek mathematician considered to be the father of geometry

@@ -2,14 +2,14 @@
 tags: [moby-dick, full-text, shownotes]
 ---
 
+| [[🎤008 Moby Full Text Ch16\|PREVIOUS]] |  |  | [[🎤010 Moby Full Text Chs20-22\|NEXT]] |
+| --- | --- | --- | --- |
 
-[[🎤008 Moby Full Text Ch16|PREVIOUS chapter]]                                  [[🎤010 Moby Full Text Chs20-22|NEXT chapter]]     
- 
 ## Contents
 - [[#CHAPTER 17. The Ramadan.]]
 - [[#CHAPTER 18. His Mark.]]
 - [[#CHAPTER 19. The Prophet.]]
-- [[#Footnotes]]
+- [[#FOOTNOTES]]
 
 *emphasis added by Heather*
 
@@ -211,15 +211,18 @@ I was resolved to satisfy myself whether this ragged Elijah was really dogging u
 
 Back up to [[#Contents]]
 
-[[🎤008 Moby Full Text Ch16|PREVIOUS chapter]]                                  [[🎤010 Moby Full Text Chs20-22|NEXT chapter]]     
- 
- 
+[[#Contents]]
+
+| [[🎤008 Moby Full Text Ch16\|PREVIOUS]] |  |  | [[🎤010 Moby Full Text Chs20-22\|NEXT]] |
+| --- | --- | --- | --- |
+
 ==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
 
-→ [Return to Moby-Dick Index](🧠-Index_of_MOBY)
+→ [[MOBY/index|Return to Moby-Dick Index]]
 
 ---
-# Footnotes
+
+## FOOTNOTES
 
 [^1]: I love that! Nice way to say 'boot licker'.
 [^2]: Have a stroke.

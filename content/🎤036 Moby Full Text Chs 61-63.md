@@ -11,19 +11,20 @@ date created: Monday, February 16th 2026, 10:19:49 am
 date modified: Monday, March 2nd 2026, 9:15:32 am
 ---
 
+
 [Special Rowing terminology and whale boat terms](https://www.whalingcityrowing.org/content.aspx?page_id=22&club_id=278864&module_id=749539)
 
 Nantuckett Whaling Museum docent [explains what happens in Ch 61](https://youtu.be/0GnqttfOCrw?si=djuunDy5vQv4_r5v&t=1146))
 
-| [[🎤035 Moby Full Text Ch60\|PREVIOUS]] |     |     | [[IMG_3036.jpeg\|NEXT chapter]] |
-| --------------------------------------- | --- | --- | ------------------------------- |
+| [[🎤035 Moby Full Text Ch60\|PREVIOUS]] |  |  | [[🎤037 Moby Full Text Chs64-65\|NEXT]] |
+| --- | --- | --- | --- |
 
 ## Contents
 
 [[#CHAPTER 61. Stubb Kills a Whale.]]
 [[#CHAPTER 62. The Dart.]]
 [[#CHAPTER 63. The Crotch.]]
-[[#Footnotes]]
+[[#FOOTNOTES]]
 
 ## CHAPTER 61. Stubb Kills a Whale.
 
@@ -113,9 +114,18 @@ Furthermore: you must know that when the second iron is thrown overboard, it the
 
 Consider, now, how it must be in the case of four boats all engaging one unusually strong, active, and knowing whale; when owing to these qualities in him, as well as to the thousand concurring accidents of such an audacious enterprise, eight or ten loose second irons may be simultaneously dangling about him. For, of course, each boat is supplied with several harpoons to bend on to the line should the first one be ineffectually darted without recovery. All these particulars are faithfully narrated here, as they will not fail to elucidate several most important, however intricate passages, in scenes hereafter to be painted
 
+[[#Contents]]
+
+| [[🎤035 Moby Full Text Ch60\|PREVIOUS]] |  |  | [[🎤037 Moby Full Text Chs64-65\|NEXT]] |
+| --- | --- | --- | --- |
+
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+
+→ [[MOBY/index|Return to Moby-Dick Index]]
+
 ---
 
-## Footnotes
+## FOOTNOTES
 
 [^1]: ”When you see a giant squid, soon you’ll see a Sperm Whale.”
 [^2]: burgher=I think the term was on Melville’s mind after chapter 60! ;) a well-to-do-ish (but not upperclass) town leader; Dutch term 

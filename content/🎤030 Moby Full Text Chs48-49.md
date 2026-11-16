@@ -8,13 +8,15 @@ tags:
   - Fedallah
 ---
 
+
 NANTUCKET WHALING MUSEUM VIDEO
 
 [Whaling Terminology Goldmine #1](https://www.oldweatherforum.org/viewtopic.php?t=260)
 [Whaling Terminology Goldmine #2](https://mysite.du.edu/~ttyler/ploughboy/Ashley%20whaling%20glossary.htm#Page_T) 
 
-| [[🎤029 Moby Full Text Chs45-47\|PREVIOUS]] |     |     | [[031 Moby Full Text Ch 50\|NEXT chapter]] |
-| ------------------------------------------- | --- | --- | ------------------------------------------ |
+| [[🎤029 Moby Full Text Chs45-47\|PREVIOUS]] |  |  | [[🎤031 Moby Full Text Chs50-51\|NEXT]] |
+| --- | --- | --- | --- |
+
 ## Contents
 *(emphasis added by Heather)*
 [[#CHAPTER 48. The First Lowering.]]
@@ -162,15 +164,18 @@ Now then, thought I, unconsciously rolling up the sleeves of my frock, here goes
 
 Back to [[#Contents]]
 
- ==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+[[#Contents]]
+
+| [[🎤029 Moby Full Text Chs45-47\|PREVIOUS]] |  |  | [[🎤031 Moby Full Text Chs50-51\|NEXT]] |
+| --- | --- | --- | --- |
+
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
 
 → [[MOBY/index|Return to Moby-Dick Index]]
 
-
- [[🎤029 Moby Full Text Chs45-47|PREVIOUS]]            [[031 Moby Full Text Ch 50\|NEXT chapter]] 
-
 ---
-# Footnotes
+
+## FOOTNOTES
 
 [^1]: Celerity: speed, haste
 [^2]: Bands:  ropes holding small whale boats to the ship

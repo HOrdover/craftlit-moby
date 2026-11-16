@@ -8,13 +8,14 @@ tags:
   - Fedallah
 ---
 
+
 [Capstan](https://youtu.be/Q8KbYXSCQTo?si=Yhp1n_hVQRR2gFqo): weighing anchor
 [Furling Sails](https://youtu.be/qYi6GTFKp1U?si=QZjTmCNbPsmroh9g)
 [storm, 'tgallant sail furled](https://youtu.be/VouKKOb0Ih8?si=xfuFpTTytCPt_Iyb)
 
+| [[🎤030 Moby Full Text Chs48-49\|PREVIOUS]] |  |  | [[🎤032 Moby Full Text Chs52-54\|NEXT]] |
+| --- | --- | --- | --- |
 
-| [[🎤030 Moby Full Text Chs48-49\|PREVIOUS]] |     |     | [[031 Moby Full Text Ch 50\|NEXT chapter]] |
-| ----------------------------------------- | --- | --- | ------------------------------------------ |
 ## Contents
 [[#CHAPTER 50. Ahab’s Boat and Crew. Fedallah.]]
 [[#CHAPTER 51. The Spirit-Spout.]]
@@ -103,15 +104,18 @@ Terrible old man! thought Starbuck with a shudder, sleeping in this gale, still 
 
 Back to [[#Contents]]
 
- ==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+[[#Contents]]
+
+| [[🎤030 Moby Full Text Chs48-49\|PREVIOUS]] |  |  | [[🎤032 Moby Full Text Chs52-54\|NEXT]] |
+| --- | --- | --- | --- |
+
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
 
 → [[MOBY/index|Return to Moby-Dick Index]]
 
-
- [[🎤030 Moby Full Text Chs48-49|PREVIOUS chapter]]            [[031 Moby Full Text Ch 50\|NEXT chapter]] 
-
 ---
-# Footnotes
+
+## FOOTNOTES
 
 [^1]: *Tamerlane’s soldiers often argued with tears in their eyes:* Tamerlane is the English name of the Great Khan Timur-i-Leng (Timur the Lame, 1336–1405), Mongol conqueror and subject of "Tamburlaine the Great" by Christopher Marlowe. (In [[🎤013 Moby Full Text Chs29-30|Ch. 30]], lame Ahab was a “Khan of the plank.”) Melville purchased Marlowe's The Dramatic Works just before writing Moby-Dick; however, the reference to tearful soldiers, which may be folk legend, does not appear in "Tamburlaine" nor in Poe’s poem “Tamerlane” (1827, 1845).
 [^2]: thole-pins: sets of two pegs in the gunwales that keep the oars in place while rowing 

@@ -2,12 +2,13 @@
 tags: [moby-dick, full-text, shownotes, Starbuck]
 ---
 
-| [[🎤021 Moby Full Text Ch37\|Previous chapter]] |     |     | [[🎤023 Moby Full Text Ch39\|NEXT chapter]] |
-| ------------------------------------------------ | --- | --- | ------------------------------------------- |
+| [[🎤021 Moby Full Text Ch37\|PREVIOUS]] |  |  | [[🎤023 Moby Full Text Ch39\|NEXT]] |
+| --- | --- | --- | --- |
+
 ## Contents
 [[#CHAPTER 38. Dusk.]]
+[[#Non-footnote Notes]]
 [[#FOOTNOTES]]
-
 
 ## CHAPTER 38. Dusk.
 
@@ -20,14 +21,15 @@ My soul is more than matched; she’s overmanned;[^1] and by a madman! Insuffera
 Oh, God! to sail with such a heathen crew that have small touch of human mothers in them! Whelped somewhere by the sharkish sea. The white whale is their demigorgon.[^11] Hark! the infernal orgies! that revelry is forward! mark the unfaltering silence aft! Methinks it pictures life.[^12] *Foremost through the sparkling sea shoots on the gay, embattled, bantering bow, but only to drag dark Ahab after it, where he broods within his sternward cabin, builded over the dead water of the wake, and further on,[^13] hunted by its wolfish gurglings.*[^14] The long howl thrills me through![^15] Peace! ye revellers, and set the watch![^16] Oh, life! ’tis in an hour like this, with soul beat down and held to knowledge,—as wild, untutored things are forced to feed[^17]—Oh, life! ’tis now that I do feel the latent horror in thee! but ’tis not me! that horror’s out of me![^18] and with the soft feeling of the human in me, yet will I try to fight ye, ye grim, phantom futures![^19] Stand by me, hold me, bind me, O ye blessed influences!
 Back to [[#Contents]]
 
-| [[🎤021 Moby Full Text Ch36]] |     |     | [[🎤023 Moby Full Text Ch39]] |
-| ----------------------------- | --- | --- | ----------------------------- |
+| [[🎤021 Moby Full Text Ch37\|PREVIOUS]] |  |  | [[🎤023 Moby Full Text Ch39\|NEXT]] |
+| --- | --- | --- | --- |
 
- ==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
+==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
 
-→ [[MOBY/index|Return to Moby-Dick Index]]|
+→ [[MOBY/index|Return to Moby-Dick Index]]
 
 ---
+
 ## Non-footnote Notes
 
 - c 1390 CHAUCER Clerk’s Tale 1.118 For thogh we slepe or wake, or rome, or ryde, Ay fleeth the tyme; it nil no [will no] man abyde. 
@@ -54,7 +56,8 @@ Though ye tether time and tide.
 Love and light ye canna hide. — Hislop. D. ii. 46.
 
 ---
-## Footnotes
+
+## FOOTNOTES
 
 [^1]: Interesting - his soul is a "she"! Is that normal? Like ships are always "she"?
 [^2]: *Ground arms* = stack weapons on the ground, for a drill; lay down arms AND —This is the first time Starbuck has had to face social maneuvering. He's used to reading a whale and responds appropriately. He's used to reading a crew and being a good First Mate. He is NOT used to being matched against a madman who is irrational. There are rules of life that are to be followed and suddenly he's working for a guy who has tossed the rule  book out the window.
@@ -66,7 +69,7 @@ Love and light ye canna hide. — Hislop. D. ii. 46.
 [^8]: *heaven insulting* = "judge not, let ye, yourself be judged LINK NEEDED"
 [^9]: *up heart* = lift up my heart
 [^10]: Ahab's has infected Starbuck with his depression. Starbuck doesn't have a means (a key) with which he can use to raise his spirits (the weight on a grandfather clock)
-[^11]: *demigorgon* =  demogorgon,  Derived from classical mythology, a demonic, primeval god in Spenser, Milton, Shelley, and others. It is not connected to Greek mythology, but the  name probably arises from an unknown copyist's misreading of a commentary by a fourth-century scholar, [Lactantius Placidus](https://en.wikipedia.org/wiki/Lactantius_Placidus "Lactantius Placidus"). The concept itself can be traced back to the original misread term [demiurge](https://en.wikipedia.org/wiki/Demiurge "Demiurge").
+[^11]: *demigorgon* =  demogorgon,  Derived from classical mythology, a demonic, primeval god in Spenser, Milton, Shelley, and others. It is not connected to Greek mythology, but the  name probably arises from an unknown copyist's misreading of a commentary by a fourth-century scholar, [Lactantius Placidus](https://en.wikipedia.org/wiki/Lactantius_Placidus). The concept itself can be traced back to the original misread term [demiurge](https://en.wikipedia.org/wiki/Demiurge).
 [^12]: There's Stubb and the crew up in the stern, ignorant, having a ball. And here I am—aware of what we've pledged to and thus miserable. *Methinks it pictures life* =always this is how it plays out—everyone else is able to fuggeddaboutit and have fun, while I'm left being smart and miserable. Apparently Ignorance truly IS bliss. 
 [^13]: Further back in the wake
 [^14]: Well, there's your problem! If Starbuck didn't have a heart / could not feel pity, he wouldn't be so miserable!
