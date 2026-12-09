@@ -31,7 +31,6 @@ date modified: 2026, Nov, Monday, 4:40:15 pm
 Sextant[^1]
 
 --- 
-
 ## CHAPTER 118. [The Quadrant](https://en.wikipedia.org/wiki/Quadrant_%28instrument%29).
 
 The season for the Line[^2] at length drew near; and every day when Ahab, coming from his cabin, cast his eyes aloft, the vigilant helmsman would ostentatiously handle his spokes,[^3] and the eager mariners quickly run to the braces,[^4] and would stand there with all their eyes centrally fixed on the nailed doubloon;[^5] impatient for the order to point the ship's prow for the equator. In good time the order came. It was hard upon high noon; and Ahab, seated in the bows of his high-hoisted boat, was about taking his wonted daily observation of the sun to determine his latitude.
