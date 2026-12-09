@@ -67,6 +67,17 @@ The lost life-buoy was now to be replaced; Starbuck was directed to see to it; b
 "Away! what possesses thee to this? Make a life-buoy of the coffin, and no more.--Mr. Stubb, Mr. Flask, come forward with me."
 
 "He goes off in a huff. The whole he can endure; at the parts he baulks. Now I don't like this. I make a leg for Captain Ahab, and he wears it like a gentleman; but I make a bandbox for Queequeg, and he won't put his head into it. Are all my pains to go for nothing with that coffin? And now I'm ordered to make a life-buoy of it. It's like turning an old coat; going to bring the flesh on the other side now. I don't like this cobbling sort of business--I don't like it at all; it's undignified; it's not my place. Let tinkers' brats do tinkerings; we are their betters. I like to take in hand none but clean, virgin, fair-and-square mathematical jobs, something that regularly begins at the beginning, and is at the middle when midway, and comes to an end at the conclusion; not a cobbler's job, that's at an end in the middle, and at the beginning at the end. It's the old woman's tricks to be giving cobbling jobs. Lord! what an affection all old women have for tinkers. I know an old woman of sixty-five who ran away with a bald-headed young tinker once. And that's the reason I never would work for lonely widow old women ashore, when I kept my job-shop in the Vineyard; they might have taken it into their lonely old heads to run off with me. But heigh-ho! there are no caps at sea but snow-caps. Let me see. Nail down the lid; caulk the seams; pay over the same with pitch; batten them down tight, and hang it with the snap-spring over the ship's stern. Were ever such things done before with a coffin? Some superstitious old carpenters, now, would be tied up in the rigging, ere they would do the job. But I'm made of knotty Aroostook hemlock;[^5] I don't budge. Cruppered with a coffin! Sailing about with a grave-yard tray! But never mind. We workers in woods make bridal-bedsteads and card-tables, as well as coffins and hearses. We work by the month, or by the job, or by the profit; not for us to ask the why and wherefore of our work, unless it be too confounded cobbling, and then we stash it if we can. Hem! I'll do the job, now, tenderly. I'll have me--let's see--how many in the ship's company, all told? But I've forgotten. Any way, I'll have me thirty separate, Turk's-headed life-lines, each three feet long hanging all round to the coffin. Then, if the hull go down, there'll be thirty lively fellows all fighting for one coffin, a sight not seen very often beneath the sun! Come hammer, caulking-iron, pitch-pot, and marling-spike! Let's to it."
+![Securing the Hull: The Critical Role of Caulking in Wooden Ship Integrity](https://static.wixstatic.com/media/041189_d8c0526ded804b21a203ac9ade883e1a~mv2.jpg/v1/fill/w_980,h_735,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/041189_d8c0526ded804b21a203ac9ade883e1a~mv2.jpg)
+
+![[Pasted image 20261209000547.png]]
+
+
+![Traditional Oakum Caulking | Sage Restoration | Canada USA](https://sagerestoration.com/cdn/shop/collections/Traditional-Oakum-Caulking-Deck.jpg?v=1580552157&width=2048)
+![[Pasted image 20261209000606.png]]
+![Inside Traditional Ship Caulking Tools and Techniques](https://static.wixstatic.com/media/041189_616b57d54de9470d885157e3e7d0e646~mv2.jpg/v1/fill/w_2500,h_2652,al_c/041189_616b57d54de9470d885157e3e7d0e646~mv2.jpg)
+![[Pasted image 20261209000613.png]]
+![Shipwright's Calking Seat, Containing a Mallet Head and 12 Steel ...](https://a.1stdibscdn.com/shipwrights-calking-seat-containing-a-mallet-head-and-12-steel-calking-tools-for-sale-picture-2/f_11902/f_269577721642514324948/190_master.jpg)
+![[Pasted image 20261209000617.png]]
 
 ## CHAPTER 127. The Deck.
 
@@ -96,7 +107,7 @@ Back, lad; I will be with ye again presently. He goes! Not this hand complies wi
 
 "Sing, sir? Do I sing? Oh, I'm indifferent enough, sir, for that; but the reason why the grave-digger made music must have been because there was none in his spade, sir. But the caulking mallet is full of it.[^10] Hark to it."
 
-"Aye, and that's because the lid there's a sounding-board; and what in all things makes the sounding-board is this--there's naught beneath. And yet, a coffin with a body in it rings pretty much the same, Carpenter. Hast thou ever helped carry a bier[^11], and heard the coffin knock against the churchyard gate, going in?
+"Aye, and that's because the lid there's a sounding-board; and what in all things makes the sounding-board is this--there's naught beneath. And yet, a coffin with a body in it rings pretty much the same, Carpenter. Hast thou ever helped carry a bier,[^11] and heard the coffin knock against the churchyard gate, going in?
 
 "Faith, sir, I've--"
 
