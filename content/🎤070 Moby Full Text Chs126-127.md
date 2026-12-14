@@ -74,7 +74,7 @@ The lost life-buoy was now to be replaced; Starbuck was directed to see to it; b
 
 
 ![[Pasted image 20261209000606.png]]
-![Inside Traditional Ship Caulking Tools and Techniques](https://static.wixstatic.com/media/041189_616b57d54de9470d885157e3e7d0e646~mv2.jpg/v1/fill/w_2500,h_2652,al_c/041189_616b57d54de9470d885157e3e7d0e646~mv2.jpg)
+ ![Inside Traditional Ship Caulking Tools and Techniques](https://static.wixstatic.com/media/041189_616b57d54de9470d885157e3e7d0e646~mv2.jpg/v1/fill/w_2500,h_2652,al_c/041189_616b57d54de9470d885157e3e7d0e646~mv2.jpg)
 ![[Pasted image 20261209000613.png]]
 ![Shipwright's Calking Seat, Containing a Mallet Head and 12 Steel ...](https://a.1stdibscdn.com/shipwrights-calking-seat-containing-a-mallet-head-and-12-steel-calking-tools-for-sale-picture-2/f_11902/f_269577721642514324948/190_master.jpg)
 ![[Pasted image 20261209000617.png]]
