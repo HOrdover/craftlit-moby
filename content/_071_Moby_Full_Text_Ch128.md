@@ -24,6 +24,7 @@ date modified: 2026-12-14, 12:00
 - **Jeremiah 31:15.** The prophet hears a voice in Ramah: "Rachel weeping for her children refused to be comforted." [Jeremiah 31:15](https://www.blueletterbible.org/kjv/jer/31/15/) God answers in verses 16-17 that there is hope for her children to return. [Jeremiah 31:16-17](https://www.blueletterbible.org/kjv/jer/31/16/)
 - **Matthew 2:16-18.** Herod orders the killing of the boys in Bethlehem, and Matthew applies Jeremiah's lament to that massacre. [Matthew 2:18](https://www.blueletterbible.org/kjv/mat/2/18/)
 - **Why this matters for Ch. 128.** Melville's ship is named for the mother who will not be comforted. Captain Gardiner's sons are the children who are not there. Ahab refuses the father's plea, and Ishmael is later rescued by this same ship in Ch. 135.
+- **Optional aside: the bridal veil.** In Genesis 29, Laban brings Leah to Jacob veiled, and the reader learns the trick only at dawn: "When morning came, there was Leah!" [Genesis 29:25](https://www.blueletterbible.org/kjv/gen/29/25/) [1] Many Jewish couples keep a veiling ceremony, the bedeken, in which the groom covers the bride's face before the chuppah. One explanation for the custom is that the groom confirms he has the right bride, which is the Laban story. A second is modesty, tied to Rebecca's veil in Genesis 24 [2]. Present the Laban origin as one explanation, not settled fact. The bedeken is mainly an Ashkenazi custom [3]. Sources (A/B block only; deleted before release): [1] Sefaria, "Married the Wrong Sister? Next Time, Try Bedeken!" https://sefaria.org.il/sheets/450147 [2] Wikipedia, "Badeken" https://en.wikipedia.org/wiki/Badeken [3] MyJewishLearning, "Ask the Expert: Veiled Bride" https://www.myjewishlearning.com/article/ask-the-expert-veiled-bride/
 - **Irony to name on air.** Gardiner's last appeal is the Golden Rule. Ahab's answer is "I will not do it," and he gives the Rachel's captain nothing.
 
 **Suggested spoken opener (read aloud, roughly 90 seconds):**
@@ -54,7 +55,7 @@ date modified: 2026-12-14, 12:00
 
 Next day, a large ship, the Rachel, was descried, bearing directly down upon the Pequod, all her spars thickly clustering with men. At the time the Pequod was making good speed through the water; but as the broad-winged windward stranger shot nigh to her, the boastful sails all fell together as blank bladders that are burst, and all life fled from the smitten hull.
 
-"Bad news; she brings bad news," muttered the old Manxman. But ere her commander, who, with trumpet to mouth, stood up in his boat; ere he could hopefully hail, Ahab's voice was heard.
+"Bad news; she brings bad news," muttered the **old Manxman**[^11]. But ere her commander, who, with trumpet to mouth, stood up in his boat; ere he could hopefully hail, Ahab's voice was heard.
 
 "Hast seen the White Whale?"
 
@@ -102,7 +103,15 @@ Have notes to add?
 → [[MOBY/index|Return to Moby-Dick Index]]
 
 ---
+## Midrash
+Where to read more online:
 
+- **TheTorah.com**, Hagith Sivan, "Rachel Weeps in Ramah: Of All the Patriarchs, God Listens Only to Her" (2019), a scholarly overview: [https://www.thetorah.com/article/rachel-weeps-in-ramah-of-all-the-patriarchs-god-listens-only-to-her](https://www.thetorah.com/article/rachel-weeps-in-ramah-of-all-the-patriarchs-god-listens-only-to-her)
+- **Sefaria**, a source sheet with Eicha Rabbah petichta 24 and Jacob's burial of Rachel, in Hebrew and English: [https://www.sefaria.org.il/sheets/21019](https://www.sefaria.org.il/sheets/21019)
+- **Sefaria**, "Rachel Crying on the Heights," a source sheet on the Ramah verse: [https://sefaria.org/sheets/595084](https://sefaria.org/sheets/595084)
+- **JTS**, "Between Rachel and Jeremiah," a short essay on both midrashim: [https://www.jtsa.edu/torah/between-rachel-and-jeremiah/](https://www.jtsa.edu/torah/between-rachel-and-jeremiah/)
+- **Torah in Motion**, a Tisha B'Av source sheet on "Rachel Weeps for Her Children" in Eikhah Rabbah: [https://torahinmotion.org/sites/default/files/Torah%20in%20Motion%20Tisha%20B%27Av%202025%20source%20sheet.pdf](https://torahinmotion.org/sites/default/files/Torah%20in%20Motion%20Tisha%20B%27Av%202025%20source%20sheet.pdf)
+- **Biblical Archaeology Society**, "A Midrash on Rachel and the Exiles," an excerpt from Lamentations Rabbah: [https://library.biblicalarchaeology.org/sidebar/a-midrash-on-rachel-and-the-exiles/](https://library.biblicalarchaeology.org/sidebar/a-midrash-on-rachel-and-the-exiles/)
 ## FOOTNOTES
 
 ---
@@ -116,3 +125,4 @@ Have notes to add?
 [^8]: Rachel's weeping for her children comes from [Jeremiah 31:15](https://www.blueletterbible.org/kjv/jer/31/15/). Matthew applies the same lament to the massacre of the children in Bethlehem: [Matthew 2:18](https://www.blueletterbible.org/kjv/mat/2/18/).
 [^9]: Ishmael, the sole survivor, is later picked up by the Rachel, which has kept searching for its missing boat. See Chapter 135, The Epilogue.
 [^10]: Ahab has a son - which is *sort of* newsy - **Ch. 16 ("The Ship"):** Peleg tells Ishmael that Ahab's wife is "not three voyages wedded," and that "by that sweet girl that old man has a child." **Ch. 26:** The narrator describes Ahab's "far-away domestic memories of his young Cape wife and child," which he says bend him from his rugged nature.
+[^11]: The Manxman was also our source for what the sound was that sounded like people wailing (oooh, maybe it wasn't seals!!!).
