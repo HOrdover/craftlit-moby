@@ -12,7 +12,7 @@ date created: 2026, Nov, Monday, 4:40:15 pm
 date modified: 2026, Nov, Monday, 4:40:15 pm
 ---
 
-| [[🎤064 Moby Full Text Chs116-117\|PREVIOUS]] |  |  | [[Moby Full Text Ch119\|NEXT]] |
+| [[🎤064 Moby Full Text Chs116-117\|PREVIOUS]] |  |  | [[🎤066 Moby Full Text Ch119\|NEXT]] |
 | --- | --- | --- | --- |
 
 ## Contents
@@ -64,7 +64,7 @@ Standing between the knight-heads,[^26] Starbuck watched the Pequod's tumultuous
 
 [[#Contents]]
 
-| [[🎤064 Moby Full Text Chs116-117\|PREVIOUS]] |  |  | [[Moby Full Text Ch119\|NEXT]] |
+| [[🎤064 Moby Full Text Chs116-117\|PREVIOUS]] |  |  | [[🎤066 Moby Full Text Ch119\|NEXT]] |
 | --- | --- | --- | --- |
 
 Have notes to add? Add them to the A/B block above.

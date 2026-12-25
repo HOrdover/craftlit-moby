@@ -10,8 +10,6 @@ tags:
 date created: Monday, February 16th 2026, 10:21 am
 ---
 
-# NEXT WEEK I NEED TO HAVE SI!!!!
-
 | [[🎤033 Moby Full Text Chs55-57\|PREVIOUS]] |  |  | [[🎤035 Moby Full Text Ch60\|NEXT]] |
 | --- | --- | --- | --- |
 
@@ -48,8 +46,6 @@ But not only is the sea such a foe to man who is an alien to it, but it is also 
 
 ***Consider all this; and then turn to this green, gentle, and most docile earth; consider them both, the sea and the land; and do you not find a strange analogy to something in yourself?*** For as this appalling ocean surrounds the verdant land, so in the soul of man there lies one insular[^13] Tahiti, full of peace and joy, but encompassed by all the horrors of the half known life. God keep thee! Push not off from that isle, thou canst never return!
 
-    
-
 ## CHAPTER 59. Squid.
 
 Slowly wading through the meadows of brit, the Pequod still held on her way north-eastward towards the island of Java;[^14] a gentle air impelling her keel, so that in the surrounding serenity her three tall tapering masts mildly waved to that languid breeze, as three mild palms on a plain. And still, at wide intervals in the silvery night, the lonely, alluring jet would be seen.
@@ -77,7 +73,6 @@ Whatever superstitions the sperm whalemen in general have connected with the sig
 There seems some ground to imagine that the great Kraken[^18] of Bishop Pontoppodan[^19] may ultimately resolve itself into Squid. The manner in which the Bishop describes it, as alternately rising and sinking, with some other particulars he narrates, in all this the two correspond. But much abatement is necessary with respect to the incredible bulk he assigns it.
 
 By some naturalists who have vaguely heard rumors of the mysterious creature, here spoken of, it is included among the class of cuttle-fish, to which, indeed, in certain external respects it would seem to belong, but only as the Anak[^20] of the tribe.
-
 
 ---
 ![[Pasted image 20260216114456.png]]

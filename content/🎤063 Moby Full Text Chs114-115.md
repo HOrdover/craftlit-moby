@@ -14,7 +14,7 @@ date created: 2026, Oct, Monday, 4:20:00 pm
 date modified: 2026, Oct, Monday, 4:20:00 pm
 ---
 
-| PREVIOUS |  |  | [[🎤064 Moby Full Text Ch116-117\|NEXT]] |
+| [[🎤062 Moby Full Text Chs111-113\|PREVIOUS]] |  |  | [[🎤064 Moby Full Text Chs116-117\|NEXT]] |
 | --- | --- | --- | --- |
 
 ## Contents
@@ -105,7 +105,7 @@ And thus, while the one ship went cheerily before the breeze, the other stubborn
 
 [[#Contents]]
 
-| PREVIOUS |  |  | [[🎤064 Moby Full Text Ch116-117\|NEXT]] |
+| [[🎤062 Moby Full Text Chs111-113\|PREVIOUS]] |  |  | [[🎤064 Moby Full Text Chs116-117\|NEXT]] |
 | --- | --- | --- | --- |
 
 ==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==

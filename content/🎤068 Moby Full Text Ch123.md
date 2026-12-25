@@ -13,7 +13,7 @@ date created: 2026, Nov, Monday, 11:46:34 AM
 date modified: 2026, Nov, Monday, 11:46:34 AM
 ---
 
-| [[🎤067 Moby Full Text Chs120-122 | PREVIOUS]] |     |     | [[_069_Moby_Full_Text_Ch124 | NEXT]] |
+| [[🎤067 Moby Full Text Chs120-122\|PREVIOUS]] |     |     | [[🎤069_Moby_Full_Text_Ch124-125\|NEXT]] |
 | --------------------------------- | ---------- | --- | --- | --------------------------- | ------ |
 |                                   |            |     |     |                             |        |
 
@@ -58,7 +58,7 @@ The yet levelled musket shook like a drunkard's arm against the panel; Starbuck 
 
 [[#Contents]]
 
-| [[_067_Moby_Full_Text_Ch120-122|PREVIOUS]] |  |  | [[_069_Moby_Full_Text_Ch124|NEXT]] |
+| [[🎤067 Moby Full Text Chs120-122\|PREVIOUS]] |  |  | [[🎤069_Moby_Full_Text_Ch124-125\|NEXT]] |
 | --- | --- | --- | --- |
 
 Have notes to add?

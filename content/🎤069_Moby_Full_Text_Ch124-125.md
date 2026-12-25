@@ -14,7 +14,7 @@ date created: 2026, Nov, Monday, 4:43:42 PM
 date modified: 2026, Nov, Monday, 4:43:42 PM
 ---
 
-| [[_068_Moby_Full_Text_Ch123|PREVIOUS]] |  |  | [[_070_Moby_Full_Text_Ch126|NEXT]] |
+| [[🎤068 Moby Full Text Ch123\|PREVIOUS]] |  |  | [[🎤070 Moby Full Text Chs126-127\|NEXT]] |
 | --- | --- | --- | --- |
 
 ## Contents
@@ -177,7 +177,7 @@ Snap! the overstrained line sagged down in one long festoon; the tugging log was
 
 [[#Contents]]
 
-| [[_068_Moby_Full_Text_Ch123|PREVIOUS]] |  |  | [[_070_Moby_Full_Text_Ch126|NEXT]] |
+| [[🎤068 Moby Full Text Ch123\|PREVIOUS]] |  |  | [[🎤070 Moby Full Text Chs126-127\|NEXT]] |
 | --- | --- | --- | --- |
 
 Have notes to add?

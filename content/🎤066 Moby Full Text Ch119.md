@@ -13,7 +13,7 @@ date created: 2026, Nov, Monday
 date modified: 2026, Nov, Monday
 ---
 
-| [[_065_Moby_Full_Text_Ch118\|PREVIOUS]] |  |  | [[_067_Moby_Full_Text_Ch120\|NEXT]] |
+| [[🎤065_Moby_Full_Text_Ch118\|PREVIOUS]] |  |  | [[🎤067 Moby Full Text Chs120-122\|NEXT]] |
 | --- | --- | --- | --- |
 CLOUD TANK FX/STORM CLOUDS: https://www.youtube.com/watch?v=u3El7Wadr_c&list=PLtNczP4H6qdWEnr2uZ5sn9EvksQqQUK6I
 WOTW STORM: https://youtu.be/ttZRXCuYaKc?si=KE9Uk7NI3C_WvktZ 
@@ -174,7 +174,7 @@ As in the hurricane that sweeps the plain, men fly the neighborhood of some lone
 
 - [[#Contents]]
 
-| [[_065_Moby_Full_Text_Ch118\|PREVIOUS]] |  |  | [[_067_Moby_Full_Text_Ch120\|NEXT]] |
+| [[🎤065_Moby_Full_Text_Ch118\|PREVIOUS]] |  |  | [[🎤067 Moby Full Text Chs120-122\|NEXT]] |
 | --- | --- | --- | --- |
 
 Have notes to add? Leave them on the episode page.

@@ -10,9 +10,8 @@ date created: 2026-12-14, 12:00
 date modified: 2026-12-14, 12:00
 ---
 
-| [[🎤070 Moby Full Text Chs126-127\|PREVIOUS]] |     |     | NEXT (ep. 72 pending) |
+| [[🎤070 Moby Full Text Chs126-127\|PREVIOUS]] |     |     | [[🎤072 Moby Full Text Chs129-130\|NEXT]] |
 | --------------------------------------------- | --- | --- | --------------------- |
-
 
 ## Contents
 
@@ -65,7 +64,7 @@ But by her still halting course and winding, woeful way, you plainly saw that th
 
 [[#Contents]]
 
-| [[🎤070 Moby Full Text Chs126-127\|PREVIOUS]] |  |  | NEXT (ep. 72 pending) |
+| [[🎤070 Moby Full Text Chs126-127\|PREVIOUS]] |  |  | [[🎤072 Moby Full Text Chs129-130\|NEXT]] |
 | --- | --- | --- | --- |
 
 Have notes to add?

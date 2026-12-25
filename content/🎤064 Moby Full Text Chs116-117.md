@@ -13,7 +13,7 @@ date created: 2026, Oct, Monday
 date modified: 2026, Oct, Monday
 ---
 
-| [[🎤063 Moby Full Text Chs114-115\|PREVIOUS]] |  |  | NEXT |
+| [[🎤063 Moby Full Text Chs114-115\|PREVIOUS]] |  |  | [[🎤065_Moby_Full_Text_Ch118\|NEXT]] |
 | --- | --- | --- | --- |
 
 [[Macbeth Act IV, scene 1|Macbeth IV,i text]]
@@ -79,7 +79,7 @@ Both were silent again, as one man.[^28]  The grey dawn came on, and the slumber
 
 [[#Contents]]
 
-| [[🎤063 Moby Full Text Chs114-115\|PREVIOUS]] |  |  | NEXT |
+| [[🎤063 Moby Full Text Chs114-115\|PREVIOUS]] |  |  | [[🎤065_Moby_Full_Text_Ch118\|NEXT]] |
 | --- | --- | --- | --- |
 
 ==Have notes to add? Email me [heather@craftlit.com](mailto:heather@craftlit.com) or call 1-206-350-1642 or use [speakpipe.com/craftlit](https://speakpipe.com/craftlit).==
