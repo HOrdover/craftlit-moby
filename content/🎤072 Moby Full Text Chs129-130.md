@@ -23,10 +23,6 @@ date modified: 2026-12-21
 
 ---
 
-
-
----
-
 ## CHAPTER 129. The Cabin.
 
 The Cabin.
