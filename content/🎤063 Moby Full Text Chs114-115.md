@@ -23,32 +23,6 @@ date modified: 2026, Oct, Monday, 4:20:00 pm
 - [[#CHAPTER 115. The Pequod Meets The Bachelor.]]
 - [[#FOOTNOTES]]
 
-## A BLOCK - PRE CHAPTER
-
-114--Good grief there's some beautiful language here. Consider reading along with BJ. Open with slow, drifty, no-work-to-do paragraph, lazy and Emersonian.
-
-Listen for a Melvillian take on the ages of man—"what walks on four legs in the morning..." riddle
-
-Starbuck is gazing down DOWN INTO THE GOLDEN WATER - those flecks of gold that catch the sun's rays.
-
-## B BLOCK - POST-CHAPTER TALK
-
-—**Ch. 114: Why Gilder -Guilder is a Dutch coin, used until 2002 money (like dubloon)?  or Gilding the lily guilder with all the golden sun on the waves etc? Is God the gilder? If so, what's up with Ahab "tarnishing it"
-
-Calm is not the same as safe.** Ishmael's sea is soothing, but the chapter argues that calm is temporary: "calms crossed by storms, a storm for every calm." Ahab sees gold in the water, and his breath tarnishes it. He can't be soothed. Starbuck believes in a sea he can't fully understand, and Stubb swears to his own jollity.
-
-Let faith oust fact - Starbuck is the anti-cetology sailor
-
-*An old word for a bag or pouch. Melville identifies the "poke" here as the stomach skin of the whale, stretched as a drumhead over the try-pots. Some annotators hear a bawdy double meaning in the word (the "poke or bag" reading); I have not verified that reading against a source, so treat it as optional and hedge on air.
-
-—**Ch. 115: The jolly ship and the gloomy one.** The Bachelor's commander calls out "Come aboard!" with a bottle in the air; Ahab answers "Hast seen the White Whale?" The Bachelor is a full ship, homeward bound. Ahab says: "call me an empty ship, and outward-bound." Ask listeners which ship they would rather be on, and why.
-
-—**Ch. 115: The sand in the vial.** Ahab takes a vial of Nantucket soundings from his pocket as the Bachelor sails home. The chapter ends on that image: Ahab holds his home in a bottle and sails away from it. Hedge on air; this is a reading, not a sourced claim.
-
-—**Ch. 115: Flag the language.** The Long Island passage uses a period term for Black sailors, and the "olive-hued girls" line treats Polynesian women as exotic property of the crew. Name both on air, plainly, and do not smooth either over. The chapter's gaiety is also the gaiety of a crew whose labor and dignity the text overlooks.
-
-—**Ch. 115: The Bachelor's name.** A bachelor is an unmarried man, and the ship's name makes a joke of its jolly, unattached crew. This is one possible reading, not a sourced annotation.
-
 ---
 
 ## CHAPTER 114. The Gilder.
