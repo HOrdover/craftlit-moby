@@ -12,17 +12,13 @@ date created: 2026, Dec, Tuesday, 12:05:46 PM
 date modified: 2026, Dec, Tuesday, 12:05:46 PM
 ---
 
-| [[🎤072 Moby Full Text Chs129-130\|PREVIOUS]] |  |  | [[_074_Moby_Full_Text_Ch132\|NEXT]] |
+| [[🎤072 Moby Full Text Chs129-130\|PREVIOUS]] |  |  | [[_074_Moby_Full_Text_Ch132 1\|NEXT]] |
 | --- | --- | --- | --- |
 
 ## Contents
 
 - [[#CHAPTER 131. The Pequod Meets The Delight.]]
 - [[#FOOTNOTES]]
-
----
-
-
 
 ---
 
@@ -56,7 +52,7 @@ As Ahab now glided from the dejected Delight, the strange life-buoy hanging at t
 
 [[#Contents]]
 
-| [[🎤072 Moby Full Text Chs129-130\|PREVIOUS]] |  |  | [[_074_Moby_Full_Text_Ch132\|NEXT]] |
+| [[🎤072 Moby Full Text Chs129-130\|PREVIOUS]] |  |  | [[_074_Moby_Full_Text_Ch132 1\|NEXT]] |
 | --- | --- | --- | --- |
 
 Have notes to add?

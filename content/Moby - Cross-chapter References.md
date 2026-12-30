@@ -56,6 +56,23 @@ tags: [Oft' Needed References]
 - Episode 027—[[🎤027 Moby Full Text Chs42-43|Chapter 42]]—The Whiteness of the Whale and Hark
 - Episode 028—
 
+- Episode 073—[[🎤073 Moby Full Text Ch131|Chapter 131]]—The Delight; the life-buoy coffin is still in view
+	- Queequeg's coffin (the life-buoy) goes back to [[🎤061 Moby Full Text Chs109-110|Chapter 110, "Queequeg in His Coffin"]] and [[🎤070 Moby Full Text Chs126-127|Chapter 126, "The Life-Buoy"]]
+	- Perth's forge and the "not yet forged" harpoon point back to [[🎤062 Moby Full Text Chs111-113|Chapters 112–113]] (The Blacksmith, The Forge)
+- Episode 074—[[_074_Moby_Full_Text_Ch132 1|Chapter 132]]—The Symphony
+	- "Fate is the handspike" returns to the necessity/free will/chance passage in [[🎤029 Moby Full Text Chs45-47|Chapter 47, "The Mat-Maker"]]
+- Episode 075—[[_075_Moby_Full_Text_Ch133 1|Chapter 133]]—The Chase, First Day
+	- "Fate reserved the doubloon for me" goes back to [[🎤056 Moby Full Text Ch99|Chapter 99, "The Doubloon"]]
+	- "open-doored marble tomb" echoes the coffin and tomb imagery in [[🎤061 Moby Full Text Chs109-110|Chapter 110]] and [[🎤070 Moby Full Text Chs126-127|Chapter 126]]
+- Episode 076—[[_076_Moby_Full_Text_Ch134 1|Chapter 134]]—The Chase, Second Day
+	- "The Parsee" (Fedallah) and his hearse prophecy go back to [[🎤064 Moby Full Text Chs116-117|Chapter 117, "The Whale Watch"]]
+- Episode 077—[[_077_Moby_Full_Text_Ch135-Epilogue 1|Chapter 135 + Epilogue]]—The Chase, Third Day
+	- "Hemp only can kill me!" and the two hearses return to [[🎤064 Moby Full Text Chs116-117|Chapter 117]]
+	- "Drive, drive in your nails" and the Iron Crown of Lombardy go back to [[🎤021 Moby Full Text Ch37|Chapter 37]]
+	- The Rachel returns to [[🎤071 Moby Full Text Ch128|Chapter 128, "The Pequod Meets The Rachel"]]
+	- The Job epigraph and "Job's whale" point back to [[🎤025 Moby Full Text Ch41|Chapter 41, "Moby Dick"]]
+	- The coffin life-buoy in the Epilogue returns to [[🎤061 Moby Full Text Chs109-110|Chapter 110]] and [[🎤070 Moby Full Text Chs126-127|Chapter 126]]
+
 ---
  <a href='https://www.free-counters.org/'>powered by Free-Counters.org</a> <script type='text/javascript' src='https://www.freevisitorcounters.com/auth.php?id=3a836571bf527a15ef6121fbbdda37292ed45bd9'></script>
 <script type="text/javascript" src="https://www.freevisitorcounters.com/en/home/counter/1376368/t/1"></script>
